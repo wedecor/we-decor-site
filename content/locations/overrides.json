@@ -198,5 +198,21 @@
   "nagarbhavi": {
     "heroTagline": "West Bengaluru Home & Hall Celebrations in Nagarbhavi",
     "waPrefill": "Hi We Decor! I need event decoration in Nagarbhavi. Occasion: _____. Date: _____."
+  },
+  "sanjaynagar": {
+    "heroTagline": "Event Decorators in Sanjaynagar, North Bengaluru",
+    "waPrefill": "Hi We Decor! I need event decoration in Sanjaynagar. Occasion: _____. Date: _____."
+  },
+  "frazer-town": {
+    "heroTagline": "Nikah, Haldi & Home Decor in Frazer Town",
+    "waPrefill": "Hi We Decor! I need event decoration in Frazer Town. Occasion: _____. Date: _____."
+  },
+  "sadashivanagar": {
+    "heroTagline": "Home & Garden Celebrations in Sadashivanagar",
+    "waPrefill": "Hi We Decor! I need event decoration in Sadashivanagar. Occasion: _____. Date: _____."
+  },
+  "mahalakshmi-layout": {
+    "heroTagline": "Family Function Decorators in Mahalakshmi Layout",
+    "waPrefill": "Hi We Decor! I need event decoration in Mahalakshmi Layout. Occasion: _____. Date: _____."
   }
 }

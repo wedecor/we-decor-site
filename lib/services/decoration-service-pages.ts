@@ -61,7 +61,10 @@ export type HighIntentServiceSlug =
   | 'bridal-shower-decoration'
   | 'housewarming-decoration'
   | 'baat-pakki-decoration'
-  | 'shukrana-decoration';
+  | 'shukrana-decoration'
+  | 'half-saree-decoration'
+  | 'bridal-entry-decoration'
+  | 'flower-garlands-bouquets';
 
 export type DecorationServiceSlug = LegacyDecorationServiceSlug | HighIntentServiceSlug;
 
@@ -127,7 +130,8 @@ export type DecorationServicePageConfig = {
   storyParagraphs: string[];
   highlights: ServiceHighlight[];
   gallery: GalleryImage[];
-  testimonial: { quote: string; attribution: string };
+  /** Real client quote only. Omit rather than invent one; the page then shows the Google rating. */
+  testimonial?: { quote: string; attribution: string };
   trustSignals: string[];
   waPrefill: string;
   coreServiceId?: string;

@@ -225,6 +225,26 @@ export const LOCALITY_PAGE_META: Record<string, LocalityPageMeta> = {
     description:
       'Event decorators in Kumaraswamy Layout for birthdays, farewells & home celebrations near DSCE. 4.9★ from 82 reviews. From ₹3,000. Free site visit.',
   },
+  sanjaynagar: {
+    pageAngle: 'Home Functions and Hall Stages Off New BEL Road',
+    description:
+      'Event decorators in Sanjaynagar for birthdays, haldi & naming ceremonies at homes and halls. 4.9★ (82 reviews). From ₹3,000. Free site visit.',
+  },
+  'frazer-town': {
+    pageAngle: 'Nikah, Shukrana and Family Functions Around Mosque Road',
+    description:
+      'Event decorators in Frazer Town for nikah, walima, haldi & home functions near Mosque Road. 4.9★ from 82 reviews. Florals from ₹5,000. Free visit.',
+  },
+  sadashivanagar: {
+    pageAngle: 'Bungalow Lawns and Quiet Home Celebrations Near Sankey Tank',
+    description:
+      'Event decorators in Sadashivanagar for engagements, anniversaries & lawn parties at bungalows near Sankey Tank. 4.9★ (82 reviews). Free site visit.',
+  },
+  'mahalakshmi-layout': {
+    pageAngle: 'Kalyana Mantapa and Home Functions in Mahalakshmi Layout',
+    description:
+      'Event decorators in Mahalakshmi Layout for seemantham, haldi & birthdays at homes and mantapas. 4.9★ from 82 reviews. From ₹3,000, often next day.',
+  },
   nagarbhavi: {
     pageAngle: 'University-Belt Halls Around Nagarbhavi Circle',
     description:

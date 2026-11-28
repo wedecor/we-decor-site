@@ -105,6 +105,24 @@ const SERVICES_CATALOG = [
     summary: 'Serene ivory, jasmine, and brass urli focal setups for Shukrana family prayers.',
   },
   {
+    name: 'Half Saree Function Decoration',
+    price: 'From ₹5,000',
+    path: '/services/half-saree-decoration',
+    summary: 'Fresh floral backdrops, a decorated seat and entrance for half saree ceremonies.',
+  },
+  {
+    name: 'Bridal Entry & Doli Decoration',
+    price: 'From ₹5,000',
+    path: '/services/bridal-entry-decoration',
+    summary: 'Phoolon ki chadar, floral doli and aisle flowers for the bride’s entry.',
+  },
+  {
+    name: 'Flower Garlands & Bouquets',
+    price: 'From ₹1,500',
+    path: '/services/flower-garlands-bouquets',
+    summary: 'Wedding varmala, welcome garlands and bouquets made fresh to order.',
+  },
+  {
     name: 'Engagement, Roka & Baat Pakki Stage Decoration',
     price: 'From ₹5,000',
     path: '/services/engagement-decoration',

@@ -23,7 +23,7 @@ export const FEATURED_LOCALITIES: readonly InternalLink[] = [
   { href: '/locations/jayanagar', name: 'Jayanagar' },
 ] as const;
 
-/** Every published locality page (all 50 in AREAS). Enforced by tests/unit/locality-links.test.ts. */
+/** Every published locality page (all 54 in AREAS). Enforced by tests/unit/locality-links.test.ts. */
 export const ALL_LOCALITY_LINKS: readonly InternalLink[] = [
   { href: '/locations/arekere', name: 'Arekere' },
   { href: '/locations/ashok-nagar', name: 'Ashok Nagar' },
@@ -38,6 +38,7 @@ export const ALL_LOCALITY_LINKS: readonly InternalLink[] = [
   { href: '/locations/chamrajpet', name: 'Chamrajpet' },
   { href: '/locations/domlur', name: 'Domlur' },
   { href: '/locations/electronic-city', name: 'Electronic City' },
+  { href: '/locations/frazer-town', name: 'Frazer Town' },
   { href: '/locations/girinagar', name: 'Girinagar' },
   { href: '/locations/gottigere', name: 'Gottigere' },
   { href: '/locations/hanumanthanagar', name: 'Hanumanthanagar' },
@@ -53,6 +54,7 @@ export const ALL_LOCALITY_LINKS: readonly InternalLink[] = [
   { href: '/locations/konanakunte', name: 'Konanakunte' },
   { href: '/locations/koramangala', name: 'Koramangala' },
   { href: '/locations/kumaraswamy-layout', name: 'Kumaraswamy Layout' },
+  { href: '/locations/mahalakshmi-layout', name: 'Mahalakshmi Layout' },
   { href: '/locations/malleshwaram', name: 'Malleshwaram' },
   { href: '/locations/marathahalli', name: 'Marathahalli' },
   { href: '/locations/mathikere', name: 'Mathikere' },
@@ -63,7 +65,9 @@ export const ALL_LOCALITY_LINKS: readonly InternalLink[] = [
   { href: '/locations/rajajinagar', name: 'Rajajinagar' },
   { href: '/locations/richmond-town', name: 'Richmond Town' },
   { href: '/locations/rt-nagar', name: 'RT Nagar' },
+  { href: '/locations/sadashivanagar', name: 'Sadashivanagar' },
   { href: '/locations/sahakarnagar', name: 'Sahakarnagar' },
+  { href: '/locations/sanjaynagar', name: 'Sanjaynagar' },
   { href: '/locations/sarjapur-road', name: 'Sarjapur Road' },
   { href: '/locations/shanti-nagar', name: 'Shanti Nagar' },
   { href: '/locations/thyagarajanagar', name: 'Thyagarajanagar' },
@@ -115,6 +119,9 @@ export const RELATED_DECORATION_SERVICES = [
   { href: '/services/housewarming-decoration', label: 'Housewarming & Griha Pravesh Decorations' },
   { href: '/services/baat-pakki-decoration', label: 'Baat Pakki Decorations' },
   { href: '/services/shukrana-decoration', label: 'Shukrana Decorations' },
+  { href: '/services/half-saree-decoration', label: 'Half Saree Function Decorations' },
+  { href: '/services/bridal-entry-decoration', label: 'Bridal Entry & Doli Decorations' },
+  { href: '/services/flower-garlands-bouquets', label: 'Flower Garlands & Bouquets' },
 ] as const;
 
 const LABEL_BY_HREF = Object.fromEntries(
@@ -174,6 +181,7 @@ export const RELATED_SERVICES_BY_PATH: Record<string, readonly string[]> = {
     '/services/haldi-decoration',
     '/services/wedding-setup',
     '/services/engagement-decoration',
+    '/services/flower-garlands-bouquets',
   ],
   '/services/baby-shower-decoration': [
     '/services/home-decoration',
@@ -208,6 +216,7 @@ export const RELATED_SERVICES_BY_PATH: Record<string, readonly string[]> = {
     '/services/wedding-setup',
     '/services/floral-decoration',
     '/services/car-decoration',
+    '/services/bridal-entry-decoration',
   ],
   '/services/car-decoration': [
     '/services/wedding-setup',
@@ -219,6 +228,7 @@ export const RELATED_SERVICES_BY_PATH: Record<string, readonly string[]> = {
     '/services/birthday-decoration',
     '/services/home-decoration',
     '/services/floral-decoration',
+    '/services/half-saree-decoration',
   ],
   '/services/reception-decoration': [
     '/services/wedding-setup',
@@ -268,6 +278,24 @@ export const RELATED_SERVICES_BY_PATH: Record<string, readonly string[]> = {
     '/services/home-decoration',
     '/services/floral-decoration',
   ],
+  '/services/half-saree-decoration': [
+    '/services/naming-ceremony-decoration',
+    '/services/haldi-decoration',
+    '/services/floral-decoration',
+    '/services/home-decoration',
+  ],
+  '/services/bridal-entry-decoration': [
+    '/services/wedding-setup',
+    '/services/nikah-decoration',
+    '/services/reception-decoration',
+    '/services/floral-decoration',
+  ],
+  '/services/flower-garlands-bouquets': [
+    '/services/floral-decoration',
+    '/services/wedding-setup',
+    '/services/car-decoration',
+    '/services/nikah-decoration',
+  ],
 };
 
 /**
@@ -290,7 +318,7 @@ export const NEARBY_LOCALITY_SLUGS: Record<string, readonly string[]> = {
   'btm-layout': ['arekere', 'banashankari', 'bilekahalli', 'hsr-layout', 'jp-nagar'],
   domlur: ['indiranagar', 'koramangala', 'marathahalli', 'ulsoor', 'whitefield'],
   'electronic-city': ['bannerghatta-road', 'begur', 'bellandur', 'hsr-layout', 'sarjapur-road'],
-  hebbal: ['mathikere', 'rt-nagar', 'sahakarnagar', 'yelahanka', 'yeshwanthpur'],
+  hebbal: ['mathikere', 'rt-nagar', 'sahakarnagar', 'yelahanka', 'sanjaynagar'],
   'hsr-layout': ['begur', 'btm-layout', 'electronic-city', 'koramangala', 'sarjapur-road'],
   indiranagar: ['bangalore', 'domlur', 'koramangala', 'marathahalli', 'ulsoor'],
   jayanagar: ['banashankari', 'basavanagudi', 'btm-layout', 'thyagarajanagar', 'wilson-garden'],
@@ -303,14 +331,14 @@ export const NEARBY_LOCALITY_SLUGS: Record<string, readonly string[]> = {
   ],
   'kanakapura-road': ['banashankari', 'isro-layout', 'konanakunte', 'uttarahalli', 'vasanthapura'],
   koramangala: ['bellandur', 'btm-layout', 'domlur', 'hsr-layout', 'indiranagar'],
-  malleshwaram: ['mathikere', 'peenya', 'rajajinagar', 'richmond-town', 'vijayanagar'],
+  malleshwaram: ['mathikere', 'peenya', 'rajajinagar', 'vijayanagar', 'sadashivanagar'],
   marathahalli: ['bellandur', 'domlur', 'indiranagar', 'sarjapur-road', 'whitefield'],
   mathikere: ['hebbal', 'malleshwaram', 'peenya', 'rajajinagar', 'rt-nagar'],
   peenya: ['malleshwaram', 'mathikere', 'rajajinagar', 'vijayanagar', 'yeshwanthpur'],
-  rajajinagar: ['malleshwaram', 'mathikere', 'nagarbhavi', 'vijayanagar', 'yeshwanthpur'],
+  rajajinagar: ['malleshwaram', 'mathikere', 'vijayanagar', 'yeshwanthpur', 'mahalakshmi-layout'],
   'richmond-town': ['ashok-nagar', 'bangalore', 'shanti-nagar', 'ulsoor', 'wilson-garden'],
-  'rt-nagar': ['hebbal', 'mathikere', 'sahakarnagar', 'yelahanka', 'yeshwanthpur'],
-  sahakarnagar: ['hebbal', 'mathikere', 'rt-nagar', 'yelahanka', 'yeshwanthpur'],
+  'rt-nagar': ['hebbal', 'mathikere', 'sahakarnagar', 'yelahanka', 'sanjaynagar'],
+  sahakarnagar: ['hebbal', 'mathikere', 'rt-nagar', 'yelahanka', 'sanjaynagar'],
   'sarjapur-road': [
     'bannerghatta-road',
     'bellandur',
@@ -318,7 +346,7 @@ export const NEARBY_LOCALITY_SLUGS: Record<string, readonly string[]> = {
     'hsr-layout',
     'marathahalli',
   ],
-  ulsoor: ['ashok-nagar', 'bangalore', 'domlur', 'indiranagar', 'richmond-town'],
+  ulsoor: ['ashok-nagar', 'domlur', 'indiranagar', 'richmond-town', 'frazer-town'],
   vijayanagar: ['basavanagudi', 'girinagar', 'hanumanthanagar', 'nagarbhavi', 'rajajinagar'],
   whitefield: ['bellandur', 'domlur', 'marathahalli', 'sahakarnagar', 'yelahanka'],
   yelahanka: ['hebbal', 'rt-nagar', 'sahakarnagar', 'whitefield', 'yeshwanthpur'],
@@ -375,6 +403,10 @@ export const NEARBY_LOCALITY_SLUGS: Record<string, readonly string[]> = {
   ],
   gottigere: ['hulimavu', 'begur', 'arekere', 'bannerghatta-road', 'puttenahalli'],
   begur: ['hulimavu', 'gottigere', 'electronic-city', 'bilekahalli', 'hsr-layout'],
+  sanjaynagar: ['hebbal', 'rt-nagar', 'sahakarnagar', 'mathikere', 'sadashivanagar'],
+  'frazer-town': ['ulsoor', 'indiranagar', 'shanti-nagar', 'richmond-town', 'rt-nagar'],
+  sadashivanagar: ['malleshwaram', 'mathikere', 'sanjaynagar', 'rt-nagar', 'hebbal'],
+  'mahalakshmi-layout': ['rajajinagar', 'yeshwanthpur', 'malleshwaram', 'peenya', 'vijayanagar'],
   nagarbhavi: ['vijayanagar', 'girinagar', 'rajajinagar', 'banashankari'],
 };
 
@@ -419,6 +451,7 @@ export const SERVICE_LOCALITIES_BY_PATH: Record<string, readonly InternalLink[]>
     { href: '/locations/hanumanthanagar', name: 'Hanumanthanagar home haldi' },
     { href: '/locations/thyagarajanagar', name: 'Thyagarajanagar haldi setups' },
     { href: '/locations/katriguppe', name: 'Katriguppe ceremony décor' },
+    { href: '/locations/sanjaynagar', name: 'Haldi decoration in Sanjaynagar' },
   ],
   '/services/engagement-decoration': [
     { href: '/locations/indiranagar', name: 'Engagement decoration in Indiranagar' },
@@ -491,6 +524,7 @@ export const SERVICE_LOCALITIES_BY_PATH: Record<string, readonly InternalLink[]>
     { href: '/locations/padmanabhanagar', name: 'Padmanabhanagar seemantham décor' },
     { href: '/locations/girinagar', name: 'Girinagar baby shower setups' },
     { href: '/locations/nagarbhavi', name: 'Nagarbhavi cradle & shower décor' },
+    { href: '/locations/mahalakshmi-layout', name: 'Seemantham decoration in Mahalakshmi Layout' },
   ],
   '/services/floral-decoration': [
     { href: '/locations/jayanagar', name: 'Floral decoration in Jayanagar' },
@@ -513,6 +547,7 @@ export const SERVICE_LOCALITIES_BY_PATH: Record<string, readonly InternalLink[]>
     { href: '/locations/isro-layout', name: 'ISRO Layout milestone dinners' },
     { href: '/locations/wilson-garden', name: 'Wilson Garden anniversary décor' },
     { href: '/locations/shanti-nagar', name: 'Shanti Nagar celebration styling' },
+    { href: '/locations/sadashivanagar', name: 'Sadashivanagar anniversary décor' },
   ],
   '/services/proposal-decoration': [
     { href: '/locations/koramangala', name: 'Proposal decoration in Koramangala' },
@@ -535,6 +570,8 @@ export const SERVICE_LOCALITIES_BY_PATH: Record<string, readonly InternalLink[]>
     { href: '/locations/shanti-nagar', name: 'Shanti Nagar nikah decoration' },
     { href: '/locations/wilson-garden', name: 'Wilson Garden ceremony setups' },
     { href: '/locations/kumaraswamy-layout', name: 'Kumaraswamy Layout nikah décor' },
+    { href: '/locations/frazer-town', name: 'Nikah decoration in Frazer Town' },
+    { href: '/locations/rt-nagar', name: 'RT Nagar nikah decoration' },
   ],
   '/services/home-decoration': [
     { href: '/locations/jp-nagar', name: 'Home decoration in JP Nagar' },
@@ -610,6 +647,7 @@ export const SERVICE_LOCALITIES_BY_PATH: Record<string, readonly InternalLink[]>
     { href: '/locations/btm-layout', name: 'BTM Layout Valima stages' },
     { href: '/locations/wilson-garden', name: 'Wilson Garden Shukrana florals' },
     { href: '/locations/bangalore', name: 'Celebrations in Bangalore' },
+    { href: '/locations/frazer-town', name: 'Walima stages in Frazer Town' },
   ],
   '/services/mehndi-decoration': [
     { href: '/locations/indiranagar', name: 'Mehndi decoration in Indiranagar' },
@@ -657,6 +695,27 @@ export const SERVICE_LOCALITIES_BY_PATH: Record<string, readonly InternalLink[]>
     { href: '/locations/wilson-garden', name: 'Wilson Garden family setups' },
     { href: '/locations/ashok-nagar', name: 'Ashok Nagar Shukrana decor' },
   ],
+  '/services/half-saree-decoration': [
+    { href: '/locations/mahalakshmi-layout', name: 'Half saree function in Mahalakshmi Layout' },
+    { href: '/locations/basavanagudi', name: 'Basavanagudi half saree decoration' },
+    { href: '/locations/jayanagar', name: 'Jayanagar family functions' },
+    { href: '/locations/rajajinagar', name: 'Rajajinagar half saree setups' },
+    { href: '/locations/banashankari', name: 'Banashankari ceremony décor' },
+  ],
+  '/services/bridal-entry-decoration': [
+    { href: '/locations/frazer-town', name: 'Bridal entry in Frazer Town' },
+    { href: '/locations/rt-nagar', name: 'RT Nagar wedding entry décor' },
+    { href: '/locations/shanti-nagar', name: 'Shanti Nagar nikah entry' },
+    { href: '/locations/jayanagar', name: 'Jayanagar wedding entry' },
+    { href: '/locations/whitefield', name: 'Whitefield bridal entry' },
+  ],
+  '/services/flower-garlands-bouquets': [
+    { href: '/locations/sadashivanagar', name: 'Garlands and bouquets in Sadashivanagar' },
+    { href: '/locations/sanjaynagar', name: 'Sanjaynagar flower garlands' },
+    { href: '/locations/basavanagudi', name: 'Basavanagudi wedding garlands' },
+    { href: '/locations/malleshwaram', name: 'Malleshwaram varmala' },
+    { href: '/locations/jp-nagar', name: 'JP Nagar bouquets' },
+  ],
 };
 
 /** Rotating explore-block localities per page key (sitewide coverage). */
@@ -673,6 +732,7 @@ export const EXPLORE_LOCALITIES_BY_PAGE: Record<string, readonly InternalLink[]>
     { href: '/locations/hanumanthanagar', name: 'Hanumanthanagar celebrations' },
     { href: '/locations/puttenahalli', name: 'Décor in Puttenahalli' },
     { href: '/locations/wilson-garden', name: 'Wilson Garden events' },
+    { href: '/locations/frazer-town', name: 'Frazer Town functions' },
   ],
   'services-hub': [
     { href: '/locations/marathahalli', name: 'Marathahalli' },
@@ -686,6 +746,7 @@ export const EXPLORE_LOCALITIES_BY_PAGE: Record<string, readonly InternalLink[]>
     { href: '/locations/thyagarajanagar', name: 'Thyagarajanagar decorations' },
     { href: '/locations/isro-layout', name: 'Events around ISRO Layout' },
     { href: '/locations/shanti-nagar', name: 'Celebrate in Shanti Nagar' },
+    { href: '/locations/sanjaynagar', name: 'Celebrate in Sanjaynagar' },
   ],
   pricing: [
     { href: '/locations/malleshwaram', name: 'Malleshwaram' },
@@ -699,6 +760,8 @@ export const EXPLORE_LOCALITIES_BY_PAGE: Record<string, readonly InternalLink[]>
     { href: '/locations/chamrajpet', name: 'Chamrajpet setups' },
     { href: '/locations/bilekahalli', name: 'Parties in Bilekahalli' },
     { href: '/locations/girinagar', name: 'Décor in Girinagar' },
+    { href: '/locations/sadashivanagar', name: 'Sadashivanagar celebrations' },
+    { href: '/locations/mahalakshmi-layout', name: 'Mahalakshmi Layout functions' },
   ],
   reviews: [
     { href: '/locations/btm-layout', name: 'BTM Layout' },

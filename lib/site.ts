@@ -93,6 +93,9 @@ export const SERVICE_PATHS = {
   'housewarming-decoration': '/services/housewarming-decoration',
   'baat-pakki-decoration': '/services/baat-pakki-decoration',
   'shukrana-decoration': '/services/shukrana-decoration',
+  'half-saree-decoration': '/services/half-saree-decoration',
+  'bridal-entry-decoration': '/services/bridal-entry-decoration',
+  'flower-garlands-bouquets': '/services/flower-garlands-bouquets',
   decoration: '/services/decoration',
 } as const;
 

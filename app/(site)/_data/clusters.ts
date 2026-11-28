@@ -68,7 +68,15 @@ export const CLUSTERS: Cluster[] = [
     title: 'North Bangalore',
     blurb:
       'Lakeside layouts and major business parks — great for baby showers, birthdays and office events.',
-    areaSlugs: ['hebbal', 'yelahanka', 'rt-nagar', 'sahakarnagar', 'yeshwanthpur'],
+    areaSlugs: [
+      'hebbal',
+      'yelahanka',
+      'rt-nagar',
+      'sahakarnagar',
+      'yeshwanthpur',
+      'sanjaynagar',
+      'sadashivanagar',
+    ],
     mentions: ['Jakkur', 'Thanisandra', 'Hennur', 'Babusaheb Palya', 'Kothanur'],
   },
   {
@@ -86,6 +94,7 @@ export const CLUSTERS: Cluster[] = [
       'chamrajpet',
       'wilson-garden',
       'shanti-nagar',
+      'frazer-town',
     ],
     mentions: ['Brigade Road', 'Residency Road', 'Shivajinagar', 'HAL 2nd & 3rd Stage'],
   },
@@ -102,6 +111,7 @@ export const CLUSTERS: Cluster[] = [
       'mathikere',
       'kanakapura-road',
       'nagarbhavi',
+      'mahalakshmi-layout',
     ],
     mentions: ['Basaveshwaranagar', 'Nandini Layout', 'Magadi Road'],
   },

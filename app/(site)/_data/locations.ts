@@ -701,6 +701,44 @@ export const AREAS: Area[] = [
     heroTagline: 'West Bengaluru Home & Hall Celebrations in Nagarbhavi',
     waPrefill: 'Hi We Decor! I need event decoration in Nagarbhavi. Occasion: _____. Date: _____.',
   },
+  {
+    slug: 'sanjaynagar',
+    name: 'Sanjaynagar',
+    vibe: 'leafy residential',
+    landmarks: ['Sanjaynagar Main Road', 'New BEL Road', 'Ashwath Nagar'],
+    venueTypes: ['apartments', 'independent homes', 'community halls'],
+    heroTagline: 'Event Decorators in Sanjaynagar, North Bengaluru',
+    waPrefill: 'Hi We Decor! I need event decoration in Sanjaynagar. Occasion: _____. Date: _____.',
+  },
+  {
+    slug: 'frazer-town',
+    name: 'Frazer Town',
+    vibe: 'old Bangalore heritage',
+    landmarks: ['Mosque Road', 'Coles Park', 'Promenade Road'],
+    venueTypes: ['independent homes', 'function halls', 'community halls'],
+    heroTagline: 'Nikah, Haldi & Home Decor in Frazer Town',
+    waPrefill: 'Hi We Decor! I need event decoration in Frazer Town. Occasion: _____. Date: _____.',
+  },
+  {
+    slug: 'sadashivanagar',
+    name: 'Sadashivanagar',
+    vibe: 'quiet upscale residential',
+    landmarks: ['Sankey Tank', 'Bhashyam Circle', 'Mekhri Circle'],
+    venueTypes: ['independent homes', 'villas', 'private clubs'],
+    heroTagline: 'Home & Garden Celebrations in Sadashivanagar',
+    waPrefill:
+      'Hi We Decor! I need event decoration in Sadashivanagar. Occasion: _____. Date: _____.',
+  },
+  {
+    slug: 'mahalakshmi-layout',
+    name: 'Mahalakshmi Layout',
+    vibe: 'traditional family layout',
+    landmarks: ['Mahalakshmi Layout Temple', 'Nandini Layout', 'West of Chord Road'],
+    venueTypes: ['independent homes', 'apartments', 'kalyana mantapas'],
+    heroTagline: 'Family Function Decorators in Mahalakshmi Layout',
+    waPrefill:
+      'Hi We Decor! I need event decoration in Mahalakshmi Layout. Occasion: _____. Date: _____.',
+  },
 ];
 export const AREAS_WITH_DESCRIPTIONS: Area[] = AREAS.map((a) => ({
   ...a,

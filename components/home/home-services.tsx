@@ -68,6 +68,9 @@ const additionalServiceLinks = [
   { label: 'Terrace & Rooftop Decor', href: '/services/terrace-decoration' },
   { label: 'Cabana Tent & Balloon Setup', href: '/services/tent-balloon-setup' },
   { label: 'Shukrana Home Setups', href: '/services/shukrana-decoration' },
+  { label: 'Half Saree Function Decor', href: '/services/half-saree-decoration' },
+  { label: 'Bridal Entry & Doli Decor', href: '/services/bridal-entry-decoration' },
+  { label: 'Flower Garlands & Bouquets', href: '/services/flower-garlands-bouquets' },
   { label: 'Stage & Backdrop Styling', href: '/services/decoration' },
 ] as const;
 

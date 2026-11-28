@@ -299,6 +299,66 @@ export const BLOG_POSTS: BlogPost[] = [
       'How to Get an Exact Quote: Compare starting prices for all 25 celebrations on /pricing, or send 2–3 photos of your living room wall or clubhouse along with your ceremony date on WhatsApp for a transparent quote.',
     ],
   },
+  {
+    slug: 'half-saree-function-decoration-bangalore',
+    title: 'Half Saree Function Decoration in Bangalore (From ₹5,000)',
+    description:
+      'Practical guide to Half Saree & Langa Voni ceremony decor in Bangalore — marigold & jasmine backdrops, seating, lighting, and home setups from ₹5,000.',
+    datePublished: '2026-11-28',
+    readingTimeMinutes: 6,
+    authorName: 'We Decor Events',
+    featuredImage: '/services/haldi.webp',
+    relatedServiceHref: '/services/half-saree-decoration',
+    relatedServiceLabel: 'Half Saree Function Decorations',
+    tags: ['half saree', 'langa voni', 'home decoration', 'floral', 'bangalore'],
+    paragraphs: [
+      'A Half Saree (Langa Voni / Vonis) ceremony in Bangalore blends traditional South Indian morning rituals with family portrait moments at home, in a community hall, or at a temple-adjacent choultry. Custom setups start from ₹5,000 and focus on fresh floral backdrops, comfortable seating, and clean framing for elders and guests.',
+      'Traditional Floral Backdrop & Colour Palette: Fresh yellow and orange marigolds, white jasmine strings, mango-leaf torans, and lotus or brass urli accents frame the ceremony naturally. Explore /services/half-saree-decoration and /services/floral-decoration for backdrop widths suited to living rooms, party halls, and kalyana mandapas.',
+      'Ceremony Seating & Blessing Zone: Leave clear space in front of the backdrop for the ritual chair or decorated swing, plus a side table for thamboolam plates, lamps, and gifts. Keeping cables tucked behind the backdrop frame keeps group photos uncluttered.',
+      'Entrance Toran & Home Protection: For apartment living rooms and independent houses in Jayanagar, Basavanagudi, Malleshwaram, Rajajinagar, RT Nagar, and Whitefield, we use freestanding weighted frames and zero-drill mounting so painted walls stay untouched. See /services/home-decoration for apartment-safe options.',
+      'Booking & Honest Quote: Compare starting prices on /pricing or share your venue photos and ceremony date via /contact for an itemized quote.',
+    ],
+  },
+  {
+    slug: 'bridal-entry-doli-varmala-garlands-bangalore',
+    title: 'Bridal Entry, Doli & Varmala Garlands Guide (Bangalore 2026)',
+    description:
+      'Plan a floral phoolon ki chadar bridal entry, doli styling, and fresh varmala or welcome garlands in Bangalore — timings, flower choices, and booking tips.',
+    datePublished: '2026-11-28',
+    readingTimeMinutes: 6,
+    authorName: 'We Decor Events',
+    featuredImage: '/services/engagement.webp',
+    relatedServiceHref: '/services/bridal-entry-decoration',
+    relatedServiceLabel: 'Bridal Entry & Doli Decorations',
+    tags: ['bridal entry', 'doli', 'varmala', 'flower garlands', 'bangalore'],
+    paragraphs: [
+      'The bridal entry and varmala exchange are two of the most photographed moments at any Bangalore wedding. Coordinating your phoolon ki chadar, walkway florals, and fresh wedding garlands through one team keeps the flower palette consistent and avoids last-minute delivery delays.',
+      'Phoolon Ki Chadar & Floral Doli Styling: A balanced phoolon ki chadar uses lightweight jasmine strands, roses, or baby’s breath so brothers or cousins can hold it comfortably at eye level without blocking the bride’s face. See /services/bridal-entry-decoration for walkway framing, petal cones, and doli styling.',
+      'Varmala, Welcome Haar & Bridal Bouquets: Fresh rose, orchid, carnation, and jasmine varmalas are made close to your muhurtham or nikah hour so petals stay crisp. Explore /services/flower-garlands-bouquets for couple garlands, elder welcome haar, and matching hand-tied bouquets.',
+      'Timing With Your Photographer & Stage Setup: Confirm your entry aisle width and lighting temperature with your photographer before the procession starts. When you book garlands alongside /services/wedding-setup, we colour-match the varmala directly to your stage florals.',
+      'How to Order in Bengaluru: Send your event date, garland count, and venue locality (from Basavanagudi and JP Nagar to RT Nagar, Hebbal, and Whitefield) via /contact or check /pricing to get started.',
+    ],
+  },
+  {
+    slug: 'housewarming-griha-pravesh-reception-decor-bangalore',
+    title: 'Griha Pravesh & Reception Stage Decor in Bangalore (From ₹5,000)',
+    description:
+      'Practical Bangalore guide to early-morning Griha Pravesh flower torans, puja backdrops, and evening wedding reception stage decoration from ₹5,000.',
+    datePublished: '2026-11-28',
+    readingTimeMinutes: 6,
+    authorName: 'We Decor Events',
+    featuredImage: '/home-preview/reception.webp',
+    relatedServiceHref: '/services/housewarming-decoration',
+    relatedServiceLabel: 'Housewarming & Griha Pravesh',
+    tags: ['housewarming', 'griha pravesh', 'reception stage', 'floral', 'bangalore'],
+    paragraphs: [
+      'Early-morning Griha Pravesh ceremonies and evening wedding receptions sit at opposite ends of the clock in Bangalore, yet both depend on punctual load-in and fresh flowers that hold up through the function. Custom floral setups for both start from ₹5,000.',
+      'Griha Pravesh & Puja Doorway Florals (From ₹5,000): Dawn muhurthams require fresh mango-leaf, marigold, and jasmine main-door torans, staircase or foyer accents, and a neat puja backdrop installed before guests arrive. Explore /services/housewarming-decoration and /services/floral-decoration for apartment-safe setups with zero wall nails.',
+      'Evening Wedding Reception Stage Design: For convention halls, hotel ballrooms, and Shadi Mahals across Bangalore, explore /services/reception-decoration for wide floral arches, warm 3200K portrait lighting, couple seating, and matching banquet entrance arches.',
+      'Coordinating Society & Hall Access Windows: Share society MyGate vendor passes or banquet hall load-in hours a day ahead so our crew completes rigging cleanly before your muhurtham or reception entry.',
+      'Transparent Pricing & Booking: Review starting rates on /pricing or send your venue photos and date through /contact for a clear, itemized quote.',
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {

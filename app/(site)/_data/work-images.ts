@@ -530,6 +530,9 @@ const SERVICE_FALLBACK_OCCASIONS: Record<string, readonly string[]> = {
   'housewarming-decoration': ['Haldi', 'Wedding'],
   'baat-pakki-decoration': ['Engagement', 'Proposal'],
   'shukrana-decoration': ['Wedding', 'Reception'],
+  'half-saree-decoration': ['Haldi', 'Engagement'],
+  'bridal-entry-decoration': ['Wedding', 'Reception'],
+  'flower-garlands-bouquets': ['Wedding', 'Engagement'],
 };
 
 export const workForService = (slug: string): WorkImage[] => {

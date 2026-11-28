@@ -31,9 +31,9 @@ const RENDERED_EXPLORE_KEYS = [
 ];
 
 describe('locality internal links', () => {
-  it('publishes 50 locality pages', () => {
-    expect(slugs).toHaveLength(50);
-    expect(slugSet.size).toBe(50);
+  it('publishes 54 locality pages', () => {
+    expect(slugs).toHaveLength(54);
+    expect(slugSet.size).toBe(54);
   });
 
   it('ALL_LOCALITY_LINKS lists exactly the published pages, with matching names', () => {
@@ -95,7 +95,7 @@ describe('locality internal links', () => {
     expect(missing).toEqual([]);
   });
 
-  it('fallback explore rotation (service pages) draws from all 50 pages', () => {
+  it('fallback explore rotation (service pages) draws from all 54 pages', () => {
     const rotated = getExploreLocalitiesFor('service-some-unlisted-key');
     expect(rotated).toHaveLength(6);
     for (const l of rotated) expect(slugSet.has(slugOf(l.href))).toBe(true);

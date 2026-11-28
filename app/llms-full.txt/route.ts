@@ -61,6 +61,9 @@ export async function GET() {
 | Housewarming & Griha Pravesh Florals | ₹5,000 | New apartments, villas, offices | ${base}/services/housewarming-decoration |
 | Baat Pakki Home Decoration | ₹5,000 | Apartments, living rooms, clubhouses | ${base}/services/baat-pakki-decoration |
 | Shukrana Home Prayer Setup | ₹5,000 | Homes, apartments, community halls | ${base}/services/shukrana-decoration |
+| Half Saree Function Decoration | ₹5,000 | Homes, community halls, mantapas | ${base}/services/half-saree-decoration |
+| Bridal Entry & Doli Decoration | ₹5,000 | Banquet halls, function halls, lawns | ${base}/services/bridal-entry-decoration |
+| Flower Garlands & Bouquets | ₹1,500 | Delivered across Bangalore | ${base}/services/flower-garlands-bouquets |
 | Terrace & Rooftop Decoration | ₹5,000 | Apartment terraces, villa rooftops, penthouses | ${base}/services/terrace-decoration |
 | Cabana Tent & Balloon Setup | ₹5,000 | Living rooms, balconies, terraces, lawns | ${base}/services/tent-balloon-setup |
 | Corporate Event & Office Decor | ₹5,000 | Tech parks, office floors, conference halls | ${base}/services/corporate-decoration |

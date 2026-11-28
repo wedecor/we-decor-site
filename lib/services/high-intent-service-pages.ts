@@ -4437,4 +4437,226 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         },
       ],
     },
+    'half-saree-decoration': {
+      slug: 'half-saree-decoration',
+      title: 'Half Saree Function Decoration in Bangalore — Home & Hall Setups',
+      description:
+        'Half saree (langa voni) function decoration in Bangalore — fresh floral backdrops, seating and entrance for homes and halls. 4.9★ rated. Free site visit.',
+      serviceType: 'Half saree function decoration',
+      ogImage: SERVICE_IMAGES.haldi,
+      eyebrow: 'Half saree function · Bangalore',
+      headline: 'Half Saree Function Decoration in Bangalore',
+      subheadline:
+        'Fresh flower backdrops, a seat for the girl, and a welcoming entrance for half saree (langa voni) ceremonies at home or in a hall.',
+      storyTitle: 'Planned around the ceremony, not a template',
+      storyParagraphs: [
+        'A half saree function is a family ceremony first, and the décor should make room for it. The girl sits at the centre with elders around her for the blessings, so we keep the floor clear and put the flowers behind and beside the seat, not in the way.',
+        'At home, that usually means a marigold and jasmine backdrop with a low seat and a small entrance toran. In a hall, we add a stage, side stands and a photo corner. Send us a photo of the room and the guest count, and we will suggest what fits.',
+      ],
+      highlights: [
+        {
+          title: 'Fresh flower backdrop',
+          description:
+            'Marigold, jasmine and rose in traditional colours, or pastels if you prefer.',
+        },
+        {
+          title: 'Seat for the girl',
+          description: 'A decorated chair or low seat with space around it for the elders.',
+        },
+        {
+          title: 'Entrance and toran',
+          description: 'A floral toran or small arch at the door so guests know where to go.',
+        },
+        {
+          title: 'Home or hall',
+          description:
+            'Freestanding frames at home, nothing nailed to walls. Full stage in a hall.',
+        },
+      ],
+      gallery: [
+        img('haldi', 2, 'Fresh marigold floral backdrop by We Decor in Bangalore'),
+        img('engagement', 2, 'Floral stage and seating by We Decor in Bangalore'),
+        img('haldi', 4, 'Traditional floral setup at a Bangalore home by We Decor'),
+      ],
+      trustSignals: ['Fresh flowers', 'Free site visit', '4.9★ Google rating'],
+      waPrefill:
+        'Hi We Decor! I need half saree function decoration in Bangalore. Date: _____. Area: _____.',
+      idealOccasions: [
+        'Half saree / langa voni ceremony',
+        'Ritu kala samskara',
+        'Coming-of-age family functions',
+      ],
+      suitableVenues: [
+        'Homes and apartments',
+        'Community halls',
+        'Kalyana mantapas',
+        'Temple halls',
+      ],
+      faqs: [
+        {
+          question: 'How much does half saree function decoration cost in Bangalore?',
+          answer:
+            'Fresh floral setups start from ₹5,000 for a home backdrop and seat. Hall stages cost more because they are bigger and need more flowers. We give a fixed price after the free site visit.',
+        },
+        {
+          question: 'Can you decorate at home without damaging the walls?',
+          answer:
+            'Yes. We use freestanding frames and stands, so nothing is nailed or taped to your walls. We also lay a sheet under the flowers if you want to protect the floor.',
+        },
+        {
+          question: 'Do you use traditional colours or can it be pastel?',
+          answer:
+            'Either. Many families choose yellow and orange marigold with jasmine. Others prefer pink, peach or white. Tell us the colour of the half saree and we can match the flowers to it.',
+        },
+        {
+          question: 'How early should we book?',
+          answer:
+            'For a home function, a few days is usually enough. For a hall function in a busy month, book one to two weeks ahead so the flowers and the date are confirmed.',
+        },
+      ],
+    },
+    'bridal-entry-decoration': {
+      slug: 'bridal-entry-decoration',
+      title: 'Bridal Entry & Doli Decoration in Bangalore — Floral Phoolon Ki Chadar',
+      description:
+        'Bridal entry decoration in Bangalore — floral doli, phoolon ki chadar canopy and aisle flowers for weddings, nikah and receptions. 4.9★ rated. Free site visit.',
+      serviceType: 'Bridal entry and doli decoration',
+      ogImage: SERVICE_IMAGES.engagement,
+      eyebrow: 'Bridal entry · Doli · Bangalore',
+      headline: 'Bridal Entry & Doli Decoration in Bangalore',
+      subheadline:
+        'A floral doli, a phoolon ki chadar carried over the bride, and flowers along the aisle, planned so the entry looks good in photos and runs on time.',
+      storyTitle: 'The walk from the door to the stage',
+      storyParagraphs: [
+        'The bridal entry is short, but it is one of the most photographed moments of the day. We plan it with you: where the bride starts, how long the aisle is, who carries the chadar or doli, and where the photographer stands.',
+        'Options include a fresh flower phoolon ki chadar held by family members, a decorated doli, petal paths, and floral stands along the aisle. We bring everything to the venue and set it up before the guests arrive.',
+      ],
+      highlights: [
+        {
+          title: 'Phoolon ki chadar',
+          description: 'A canopy of fresh flowers carried over the bride by family members.',
+        },
+        {
+          title: 'Floral doli',
+          description: 'A decorated doli for the bride’s entry or vidaai, sized for the venue.',
+        },
+        {
+          title: 'Aisle flowers',
+          description: 'Petal paths and floral stands that lead the eye to the stage.',
+        },
+        {
+          title: 'Planned with your photographer',
+          description: 'We agree the route and timing so the entry is captured properly.',
+        },
+      ],
+      gallery: [
+        img('wedding', 1, 'Wedding stage and floral décor by We Decor in Bangalore'),
+        img('engagement', 3, 'Fresh flower arrangement by We Decor in Bangalore'),
+        img('wedding', 2, 'Floral wedding setup by We Decor in Bangalore'),
+      ],
+      trustSignals: ['Fresh flowers', 'Free site visit', '4.9★ Google rating'],
+      waPrefill:
+        'Hi We Decor! I need bridal entry / doli decoration in Bangalore. Date: _____. Venue: _____.',
+      idealOccasions: [
+        'Wedding bridal entry',
+        'Nikah and walima entry',
+        'Reception entry',
+        'Vidaai',
+      ],
+      suitableVenues: ['Banquet halls', 'Function halls', 'Lawns', 'Hotels'],
+      faqs: [
+        {
+          question: 'What is a phoolon ki chadar and do you provide it?',
+          answer:
+            'It is a sheet or canopy of fresh flowers held over the bride by four family members as she walks to the stage. Yes, we make it with fresh flowers and deliver it to the venue on the day.',
+        },
+        {
+          question: 'How much does bridal entry decoration cost in Bangalore?',
+          answer:
+            'Floral work starts from ₹5,000. The final price depends on whether you want a chadar, a doli, aisle flowers or all three, and the flowers you choose. We confirm the price after a free site visit.',
+        },
+        {
+          question: 'Can you add the bridal entry to our stage decoration?',
+          answer:
+            'Yes. Most families book it together with the stage, so the flowers and colours match. Mention it when you send your stage details.',
+        },
+        {
+          question: 'Do you decorate the doli for vidaai as well?',
+          answer:
+            'Yes. Tell us the venue and how the doli will be carried, and we will size the decoration so it is easy to lift and still looks full in photos.',
+        },
+      ],
+    },
+    'flower-garlands-bouquets': {
+      slug: 'flower-garlands-bouquets',
+      title: 'Wedding Garlands & Flower Bouquets in Bangalore — Varmala, Haar & Bouquets',
+      description:
+        'Fresh flower garlands and bouquets in Bangalore — wedding varmala, welcome haar, car flowers and bouquets for functions. Made to order. 4.9★ rated.',
+      serviceType: 'Flower garlands and bouquets',
+      ogImage: SERVICE_IMAGES.haldi,
+      eyebrow: 'Garlands & bouquets · Bangalore',
+      headline: 'Wedding Garlands & Flower Bouquets in Bangalore',
+      subheadline:
+        'Fresh varmala for the couple, welcome garlands for guests, and bouquets for stage and gifting, made to order for your date.',
+      storyTitle: 'Made fresh for the day',
+      storyParagraphs: [
+        'Garlands and bouquets are made close to the event so the flowers stay fresh. Tell us how many you need, the colours, and the time of the function, and we will plan the making and delivery around it.',
+        'You can order them on their own, or add them to a decoration booking so the varmala and bouquets match the stage flowers.',
+      ],
+      highlights: [
+        {
+          title: 'Wedding varmala',
+          description:
+            'Rose, carnation, orchid or jasmine garlands for the couple, in your colours.',
+        },
+        {
+          title: 'Welcome garlands',
+          description: 'Garlands for chief guests, elders and family at weddings and functions.',
+        },
+        {
+          title: 'Bouquets',
+          description: 'Hand-tied bouquets for the stage, guests of honour or gifting.',
+        },
+        {
+          title: 'Matched to your décor',
+          description: 'Order with a stage booking and we use the same flowers and colours.',
+        },
+      ],
+      gallery: [
+        img('engagement', 4, 'Fresh flower work by We Decor in Bangalore'),
+        img('haldi', 6, 'Marigold and jasmine floral work by We Decor in Bangalore'),
+        img('wedding', 3, 'Floral wedding décor by We Decor in Bangalore'),
+      ],
+      trustSignals: ['Made to order', 'Fresh flowers', '4.9★ Google rating'],
+      waPrefill:
+        'Hi We Decor! I need flower garlands / bouquets in Bangalore. Quantity: _____. Date: _____.',
+      idealOccasions: [
+        'Weddings and nikah',
+        'Engagements',
+        'Receptions',
+        'Pujas and housewarmings',
+      ],
+      faqs: [
+        {
+          question: 'Can I order only garlands or bouquets without decoration?',
+          answer:
+            'Yes. Send us the quantity, type, colours, date and delivery address on WhatsApp and we will reply with a price.',
+        },
+        {
+          question: 'How far in advance should I order a wedding varmala?',
+          answer:
+            'A few days ahead is usually enough. For special flowers like orchids, or large quantities of welcome garlands, give us a week so we can source them.',
+        },
+        {
+          question: 'Will the garlands stay fresh for the function?',
+          answer:
+            'We make them close to the event and deliver them on the day. Keep them in a cool place away from direct sun until the ceremony.',
+        },
+        {
+          question: 'Can you match the varmala to the stage flowers?',
+          answer:
+            'Yes. If we are also decorating the stage, we use the same flowers and colours for the varmala and bouquets.',
+        },
+      ],
+    },
   };

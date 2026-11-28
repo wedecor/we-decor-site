@@ -3,6 +3,7 @@
  * Import from here only — do not hardcode ₹ amounts or fixed-bundle language elsewhere.
  */
 
+export const GARLAND_START_INR = 1500;
 export const CAR_START_INR = 2500;
 export const BALLOON_START_INR = 3000;
 export const FLORAL_START_INR = 5000;
@@ -35,7 +36,7 @@ export type PricingPackage = {
   slug: string;
   name: string;
   category: PricingCategory;
-  priceFrom: 2500 | 3000 | 5000;
+  priceFrom: 1500 | 2500 | 3000 | 5000;
   description: string;
   servicePageHref: string;
 };
@@ -134,6 +135,24 @@ export const PRICING_PACKAGES: readonly PricingPackage[] = [
     description:
       'Serene ivory backdrops, fragrant jasmine strands, and brass urlis for home prayer and thanksgiving dinners.',
     servicePageHref: '/services/shukrana-decoration',
+  },
+  {
+    slug: 'half-saree-decoration',
+    name: 'Half Saree Function Decoration',
+    category: 'Weddings & Ceremonies',
+    priceFrom: FLORAL_START_INR,
+    description:
+      'Fresh marigold and jasmine backdrops, a decorated seat and entrance toran for half saree ceremonies at home or in a hall.',
+    servicePageHref: '/services/half-saree-decoration',
+  },
+  {
+    slug: 'bridal-entry-decoration',
+    name: 'Bridal Entry & Doli Decoration',
+    category: 'Weddings & Ceremonies',
+    priceFrom: FLORAL_START_INR,
+    description:
+      'Fresh flower phoolon ki chadar, decorated doli and aisle petals for the bride’s entry.',
+    servicePageHref: '/services/bridal-entry-decoration',
   },
   {
     slug: 'floral-decoration',
@@ -260,6 +279,15 @@ export const PRICING_PACKAGES: readonly PricingPackage[] = [
     description:
       'Paint-safe fresh rose, orchid, and ribbon bonnet arrangements installed at your doorstep.',
     servicePageHref: '/services/car-decoration',
+  },
+  {
+    slug: 'flower-garlands-bouquets',
+    name: 'Wedding Garlands & Flower Bouquets',
+    category: 'Weddings & Ceremonies',
+    priceFrom: GARLAND_START_INR,
+    description:
+      'Fresh wedding varmala, welcome garlands, and hand-tied bouquets made to order across Bengaluru.',
+    servicePageHref: '/services/flower-garlands-bouquets',
   },
   {
     slug: 'corporate-decoration',

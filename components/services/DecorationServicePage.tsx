@@ -13,6 +13,7 @@ import { SERVICE_PAGE_FAQS } from '@/lib/content/service-faq';
 import { workForService } from '@/app/(site)/_data/work-images';
 import { diversifyWorkImages, workTiles } from '@/lib/work-tiles';
 import LocationGallery from '@/components/LocationGallery';
+import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/local-seo/constants';
 
 /**
  * Occasions and venues were rows of pill chips — decoration standing in for
@@ -603,15 +604,23 @@ export default function DecorationServicePage({ config }: Props) {
         <div className="lux-container max-w-3xl text-center">
           <p className="lux-eyebrow mb-3">Reviews</p>
           <h2 className="lux-heading-sm mb-8">What hosts say</h2>
-          <p className="font-display text-5xl text-lux-gold/25 mb-6" aria-hidden>
-            &ldquo;
-          </p>
-          <blockquote className="font-display text-2xl md:text-[1.75rem] leading-[1.35] text-lux-ivory">
-            {config.testimonial.quote}
-          </blockquote>
-          <cite className="mt-8 block text-sm text-lux-muted not-italic tracking-wide">
-            — {config.testimonial.attribution}
-          </cite>
+          {config.testimonial ? (
+            <>
+              <p className="font-display text-5xl text-lux-gold/25 mb-6" aria-hidden>
+                &ldquo;
+              </p>
+              <blockquote className="font-display text-2xl md:text-[1.75rem] leading-[1.35] text-lux-ivory">
+                {config.testimonial.quote}
+              </blockquote>
+              <cite className="mt-8 block text-sm text-lux-muted not-italic tracking-wide">
+                — {config.testimonial.attribution}
+              </cite>
+            </>
+          ) : (
+            <p className="font-display text-2xl md:text-[1.75rem] leading-[1.35] text-lux-ivory">
+              Rated {GOOGLE_RATING}★ from {GOOGLE_REVIEW_COUNT} Google reviews.
+            </p>
+          )}
           <p className="mt-10">
             <Link href="/reviews" className="text-lux-gold text-sm font-medium hover:underline">
               Read more client reviews →

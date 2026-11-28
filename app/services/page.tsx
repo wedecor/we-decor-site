@@ -91,6 +91,9 @@ const moreDecorations = [
   { href: '/services/housewarming-decoration', label: 'Housewarming & Griha Pravesh' },
   { href: '/services/baat-pakki-decoration', label: 'Baat Pakki Decorations' },
   { href: '/services/shukrana-decoration', label: 'Shukrana Decorations' },
+  { href: '/services/half-saree-decoration', label: 'Half Saree Function Decorations' },
+  { href: '/services/bridal-entry-decoration', label: 'Bridal Entry & Doli Decorations' },
+  { href: '/services/flower-garlands-bouquets', label: 'Flower Garlands & Bouquets' },
 ] as const;
 
 /** Services we coordinate through trusted Bangalore partners */

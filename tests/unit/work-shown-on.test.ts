@@ -21,11 +21,11 @@ function gridKey(slug: string): string {
 describe('workShownOn locality grids', () => {
   const slugs = getAllAreaSlugs();
 
-  it('covers all 50 locality pages', () => {
-    expect(slugs).toHaveLength(50);
+  it('covers all 54 locality pages', () => {
+    expect(slugs).toHaveLength(54);
   });
 
-  it('has GENERATED_LOCATIONS bodyCopy for all 50 locality pages', () => {
+  it('has GENERATED_LOCATIONS bodyCopy for all 54 locality pages', () => {
     const generatedSlugs = new Set<string>(GENERATED_LOCATIONS.map((g) => g.slug));
     const missing = slugs.filter((s) => !generatedSlugs.has(s));
     expect(missing).toEqual([]);

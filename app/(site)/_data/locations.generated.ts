@@ -1,6 +1,6 @@
 // AUTO-GENERATED. Do not edit.
 // Generated on: 2026-07-28T00:00:00.000Z (bodyCopy uniqueness rewrite)
-// Total localities: 30
+// Total localities: 54
 // Body copy editorial polish pass (Phase 1 quality review).
 
 export const GENERATED_LOCATIONS = [
@@ -645,6 +645,56 @@ export const GENERATED_LOCATIONS = [
       'Spacious independent plots, BDA layouts, and banquet halls around Nagarbhavi Circle, Chandra Layout, and Bangalore University host grand driveway welcomes, lawn haldi ceremonies, and family birthday or engagement evenings. We scale floral mandaps, entrance arches, and balloon stages to match larger West Bengaluru homes and party halls.',
     uniqueFAQ: [],
     waPrefill: "Hi! I'm planning an event in Nagarbhavi.",
+  },
+  {
+    slug: 'sanjaynagar',
+    name: 'Sanjaynagar',
+    vibe: 'leafy residential',
+    landmarks: ['Sanjaynagar Main Road', 'New BEL Road', 'Ashwath Nagar'],
+    venueTypes: ['apartments', 'independent homes', 'community halls'],
+    heroTagline: 'Event Decorators in Sanjaynagar, North Bengaluru',
+    bodyCopy:
+      'Sanjaynagar is mostly independent homes and mid-sized apartment blocks on tree-lined streets between Hebbal and New BEL Road. Most functions here happen at home: birthdays in the living room, haldi on the terrace, naming ceremonies with family packed into one hall. Bigger events move to the community halls nearby. We plan for that mix. A living-room backdrop needs to fit between the sofa and the door, and a terrace haldi needs ballast for the wind. For hall stages we ask for the stage width and ceiling height before quoting. Balloon setups start from ₹3,000 and floral work from ₹5,000. We do a free site visit before you book, and we can often set up the same or next day. Send your date, the venue type and a rough guest count on WhatsApp and we will reply with options and a price.',
+    uniqueFAQ: [],
+    waPrefill: 'Hi We Decor! I need event decoration in Sanjaynagar. Occasion: _____. Date: _____.',
+  },
+  {
+    slug: 'frazer-town',
+    name: 'Frazer Town',
+    vibe: 'old Bangalore heritage',
+    landmarks: ['Mosque Road', 'Coles Park', 'Promenade Road'],
+    venueTypes: ['independent homes', 'function halls', 'community halls'],
+    heroTagline: 'Nikah, Haldi & Home Decor in Frazer Town',
+    bodyCopy:
+      'Frazer Town families often hold a nikah or shukrana at home and the walima at a function hall, sometimes on the same weekend. We decorate both. At home that usually means a floral backdrop for the couple, a seating corner for elders and a simple entrance, sized to fit an older house with narrow doors and staircases. At the hall it means a full stage, a couple seat and an entrance arch. Mosque Road gets crowded in the evenings and during Ramzan, so we bring vans in early and keep the setup time short. Floral setups start from ₹5,000 and balloon work from ₹3,000. Haldi, mehndi and birthday decoration are done the same way, at home or in a hall. We visit the venue for free before you book. Message us on WhatsApp with the function, the date and the venue, and we will send options and a clear price.',
+    uniqueFAQ: [],
+    waPrefill: 'Hi We Decor! I need event decoration in Frazer Town. Occasion: _____. Date: _____.',
+  },
+  {
+    slug: 'sadashivanagar',
+    name: 'Sadashivanagar',
+    vibe: 'quiet upscale residential',
+    landmarks: ['Sankey Tank', 'Bhashyam Circle', 'Mekhri Circle'],
+    venueTypes: ['independent homes', 'villas', 'private clubs'],
+    heroTagline: 'Home & Garden Celebrations in Sadashivanagar',
+    bodyCopy:
+      'Sadashivanagar has large bungalows with gardens, so a lot of celebrations here stay at home: engagements on the lawn, anniversary dinners, ring ceremonies in the drawing room, birthdays on the terrace. Garden setups need different planning from a hall. We check where the power points are, whether the lawn is level enough for a stage, and what happens if it rains. The streets near Sankey Tank and Bhashyam Circle are quiet and residential, so we keep loading and strike tidy and on time. Floral setups start from ₹5,000 and balloon work from ₹3,000. Every booking starts with a free site visit, where we measure the space and show you what will fit. Send your date and the kind of function on WhatsApp and we will reply with ideas and a price.',
+    uniqueFAQ: [],
+    waPrefill:
+      'Hi We Decor! I need event decoration in Sadashivanagar. Occasion: _____. Date: _____.',
+  },
+  {
+    slug: 'mahalakshmi-layout',
+    name: 'Mahalakshmi Layout',
+    vibe: 'traditional family layout',
+    landmarks: ['Mahalakshmi Layout Temple', 'Nandini Layout', 'West of Chord Road'],
+    venueTypes: ['independent homes', 'apartments', 'kalyana mantapas'],
+    heroTagline: 'Family Function Decorators in Mahalakshmi Layout',
+    bodyCopy:
+      'Mahalakshmi Layout is a family neighbourhood, and the functions here are mostly traditional: seemantham, naming ceremonies, haldi, housewarmings and birthdays. Smaller ones happen at home, bigger ones at the kalyana mantapas nearby. For home functions we use fresh marigold and jasmine with freestanding frames, so nothing is nailed to the walls. For mantapas we plan the stage around the muhurtham time and the hall booking window, which is often only a few hours. Traffic on West of Chord Road can slow things down, so we arrive early. Balloon setups start from ₹3,000 and floral work from ₹5,000, and we can often set up the same or next day. The site visit is free. Send the function, date and venue on WhatsApp and we will reply with options and a price.',
+    uniqueFAQ: [],
+    waPrefill:
+      'Hi We Decor! I need event decoration in Mahalakshmi Layout. Occasion: _____. Date: _____.',
   },
 ] as const;
 

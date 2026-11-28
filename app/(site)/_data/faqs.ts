@@ -310,6 +310,18 @@ export const LOCALITY_FAQS: Record<string, FAQItem[]> = {
   ],
   hebbal: [
     {
+      q: 'How much does birthday decoration cost in Hebbal?',
+      a: 'Birthday balloon decoration in Hebbal starts from ₹3,000, covering a backdrop, balloon garland and cake-table styling. We have done birthdays and bridal room decoration in Hebbal, and you can see photos from those jobs on this page.',
+    },
+    {
+      q: 'Do you decorate bridal rooms and first-night rooms in Hebbal?',
+      a: 'Yes. Room decoration with fresh flowers, candles and a bed setup is one of the jobs we do regularly in Hebbal. Floral room setups start from ₹5,000.',
+    },
+    {
+      q: 'Can you set up the same day in Hebbal?',
+      a: 'Often, yes, for balloon and room decoration. For weekend clubhouse functions or engagements, book a few days ahead so we can confirm the flowers and the setup time.',
+    },
+    {
       q: 'How should sunset timing near Hebbal Lake guide floral delivery?',
       a: 'Check sunset timing if lake views are part of your photo plan, and schedule floral delivery accordingly. Soft blues, ivories, and botanical greens respond well to evening lake glow. Heavy dark colours can fight the horizon. Keep sightlines to the water clear wherever possible. Airy florals and translucent fabrics photograph against open sky better than dense ceiling fills.',
     },
@@ -752,6 +764,18 @@ export const LOCALITY_FAQS: Record<string, FAQItem[]> = {
   ],
   'rt-nagar': [
     {
+      q: 'How much does decoration cost in RT Nagar?',
+      a: 'Balloon decoration for birthdays and small home functions in RT Nagar starts from ₹3,000. Fresh floral backdrops for haldi, engagement, nikah or seemantham start from ₹5,000. The final price depends on the size and the flowers, and we fix it after a free site visit.',
+    },
+    {
+      q: 'Do you do nikah, haldi and mehndi decoration in RT Nagar?',
+      a: 'Yes. We decorate nikah, walima, shukrana, haldi, mehndi, engagement and baby shower functions at homes and community halls in RT Nagar. Send us the function and date on WhatsApp for options and a price.',
+    },
+    {
+      q: 'How quickly can you set up in RT Nagar?',
+      a: 'For balloon decoration and smaller floral setups we can often come the same or next day. For weekend hall functions in the wedding season, book one to two weeks ahead.',
+    },
+    {
       q: 'How does RT Nagar Main Road weekend parking pressure change call times?',
       a: 'Main Road parking pressure on weekends means earlier load-ins protect setup quality and neighbour goodwill, especially when halls share lanes with residential gates. Residential sprawl and multi-generational guest lists shape celebrations. Apartments, community halls, and temples host family events that value clarity and comfort over spectacle. Soft gold in small doses photographs kindly under older hall tube lights.',
     },
@@ -785,6 +809,18 @@ export const LOCALITY_FAQS: Record<string, FAQItem[]> = {
     },
   ],
   sahakarnagar: [
+    {
+      q: 'How much does home function decoration cost in Sahakarnagar?',
+      a: 'Balloon decoration starts from ₹3,000 and fresh floral backdrops for haldi, naming ceremonies or engagements start from ₹5,000. We give a fixed price after a free site visit.',
+    },
+    {
+      q: 'Do you decorate community halls and temple halls in Sahakarnagar?',
+      a: 'Yes. For hall functions we ask for the stage size, ceiling height and the setup time the hall allows, then plan the stage, entrance and seating to fit.',
+    },
+    {
+      q: 'How do I book decoration in Sahakarnagar?',
+      a: 'Message us on WhatsApp with the function, date and venue. We reply with options and a price, and we can often set up the same or next day for smaller functions.',
+    },
     {
       q: 'What time does society music stop—and how should outdoor pieces work backward from it?',
       a: 'Ask what time your society asks for music to stop, then work backward from that hour when you choose outdoor pieces and lighting. Quiet residential streets change the brief. Soft florals, restrained metallics, and tidy balloon compositions for children fit hosts who want celebrations that feel special yet neighbourly. Aggressive neon themes clash with that context.',
@@ -1264,6 +1300,94 @@ export const LOCALITY_FAQS: Record<string, FAQItem[]> = {
   ],
   // Nagarbhavi. Reception and bridal shower is the work our own photographs place here;
   // venue mix and landmarks come from content/locations/locations.csv.
+  sanjaynagar: [
+    {
+      q: 'How much does home decoration cost in Sanjaynagar?',
+      a: 'Balloon decoration for a birthday or small home function starts from ₹3,000. Fresh floral backdrops for haldi, naming ceremonies or engagements start from ₹5,000. The final price depends on the size of the backdrop, how many flowers go into it and whether you want extras like an entrance arch or a cake table. We give you a fixed price after the free site visit, so there are no surprises on the day.',
+    },
+    {
+      q: 'Can you decorate a terrace haldi in Sanjaynagar?',
+      a: 'Yes. Many homes in Sanjaynagar have open terraces that work well for haldi. We bring weighted stands so the backdrop stays up in the wind, and a floor sheet to protect the tiles from turmeric. Tell us the terrace size and whether there is a power point nearby, and we will plan the setup around it.',
+    },
+    {
+      q: 'How early should I book decoration in Sanjaynagar?',
+      a: 'For a home birthday or small function, a few days is usually enough, and we can often do the same or next day. For weekend haldi, engagement or hall functions in the wedding season, book one to two weeks ahead so the date and the flowers are confirmed.',
+    },
+    {
+      q: 'Do you decorate community halls near New BEL Road?',
+      a: 'Yes. For hall stages we ask for the stage width, ceiling height and the time the hall gives you for setup. Most halls allow two to three hours before guests arrive. We plan the backdrop, couple or chief-guest seating and entrance to fit inside that window.',
+    },
+    {
+      q: 'How do I get a quote for Sanjaynagar?',
+      a: 'Send us a WhatsApp message with the function, date, venue type and rough guest count. A photo of the room helps. We reply with design options and a price, and we can come for a free site visit before you confirm.',
+    },
+  ],
+  'frazer-town': [
+    {
+      q: 'How much does nikah decoration cost in Frazer Town?',
+      a: 'Nikah decoration with fresh flowers starts from ₹5,000 for a home setup with a floral backdrop and seating for the couple. Hall stages for nikah or walima cost more because the stage is bigger and needs an entrance and more flowers. We give a fixed price after seeing the venue on a free site visit.',
+    },
+    {
+      q: 'Do you decorate both the nikah at home and the walima at a hall?',
+      a: 'Yes. Many families in Frazer Town do the nikah or shukrana at home and the walima at a function hall. We can decorate both and keep the colours and flowers matching, so the photos from both days look like one wedding.',
+    },
+    {
+      q: 'Can you set up in older Frazer Town homes with narrow stairs?',
+      a: 'Yes. Older houses near Mosque Road and Promenade Road often have narrow doors and staircases. We use frames that fold flat and carry them up by hand, so we do not need a lift. Send us a photo of the entrance and the room, and we will tell you what fits.',
+    },
+    {
+      q: 'Is setup harder during Ramzan or on busy Mosque Road evenings?',
+      a: 'Mosque Road gets very crowded in the evenings, especially during Ramzan. We plan our van arrival earlier in the day and keep the setup quick, so the decoration is ready well before guests arrive.',
+    },
+    {
+      q: 'Do you also do haldi, mehndi and birthday decoration in Frazer Town?',
+      a: 'Yes. Balloon decoration starts from ₹3,000 and floral haldi or mehndi backdrops from ₹5,000. Message us on WhatsApp with the date and venue for options and a price.',
+    },
+  ],
+  sadashivanagar: [
+    {
+      q: 'Can you decorate a garden or lawn engagement in Sadashivanagar?',
+      a: 'Yes. Lawn setups are common in Sadashivanagar bungalows. On the site visit we check how level the lawn is, where the power points are and where guests will sit. We also plan a backup in case of rain, such as moving the backdrop to a covered porch.',
+    },
+    {
+      q: 'How much does engagement decoration cost in Sadashivanagar?',
+      a: 'Floral engagement backdrops start from ₹5,000. A full lawn setup with a stage, entrance arch and seating for the couple costs more, depending on the size and the flowers you choose. We give a fixed price after the free site visit.',
+    },
+    {
+      q: 'Do you do small, private celebrations like anniversary dinners at home?',
+      a: 'Yes. A lot of our work is small and personal: an anniversary dinner table, a ring ceremony corner in the drawing room or a surprise birthday on the terrace. Balloon setups start from ₹3,000.',
+    },
+    {
+      q: 'Will the setup disturb our neighbours on a quiet street?',
+      a: 'We keep it tidy. The van parks close to the gate only while unloading, the team works quietly, and we take everything away at the agreed time after the function.',
+    },
+    {
+      q: 'How do I book decoration in Sadashivanagar?',
+      a: 'Send us a WhatsApp message with the date, the kind of function and a photo of the space. We reply with ideas and a price, and we come for a free site visit before you confirm.',
+    },
+  ],
+  'mahalakshmi-layout': [
+    {
+      q: 'How much does seemantham or baby shower decoration cost in Mahalakshmi Layout?',
+      a: 'Traditional seemantham decoration with fresh flowers starts from ₹5,000 for a home setup with a floral backdrop and a seat for the mother-to-be. Modern balloon baby shower setups start from ₹3,000. We confirm the final price after a free site visit.',
+    },
+    {
+      q: 'Can you decorate a kalyana mantapa near Mahalakshmi Layout?',
+      a: 'Yes. Mantapas usually give a short setup window before the muhurtham. We plan the stage, entrance and seating so everything is ready on time, and we ask for the stage size and the hall timing before quoting.',
+    },
+    {
+      q: 'Do you use fresh marigold and jasmine for home functions?',
+      a: 'Yes. For haldi, naming ceremonies, housewarmings and pujas we mostly use fresh marigold, jasmine and rose. We use freestanding frames, so nothing is nailed or taped to your walls.',
+    },
+    {
+      q: 'Can you set up the same or next day in Mahalakshmi Layout?',
+      a: 'Often, yes, for balloon and smaller floral setups. For larger mantapa functions in the wedding season, book a week or two ahead so the flowers can be arranged.',
+    },
+    {
+      q: 'How do I get a quote for Mahalakshmi Layout?',
+      a: 'Message us on WhatsApp with the function, date, venue and guest count. We reply with options and a price, and the site visit is free.',
+    },
+  ],
   nagarbhavi: [
     {
       q: 'Do you work in Nagarbhavi?',
