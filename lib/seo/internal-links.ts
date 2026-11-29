@@ -213,10 +213,10 @@ export const RELATED_SERVICES_BY_PATH: Record<string, readonly string[]> = {
     '/services/birthday-decoration',
   ],
   '/services/nikah-decoration': [
+    '/services/valima-decoration',
+    '/services/shukrana-decoration',
     '/services/wedding-setup',
-    '/services/floral-decoration',
     '/services/car-decoration',
-    '/services/bridal-entry-decoration',
   ],
   '/services/car-decoration': [
     '/services/wedding-setup',
@@ -244,9 +244,9 @@ export const RELATED_SERVICES_BY_PATH: Record<string, readonly string[]> = {
   ],
   '/services/valima-decoration': [
     '/services/nikah-decoration',
+    '/services/shukrana-decoration',
     '/services/reception-decoration',
     '/services/wedding-setup',
-    '/services/car-decoration',
   ],
   '/services/mehndi-decoration': [
     '/services/haldi-decoration',

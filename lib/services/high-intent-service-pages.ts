@@ -1,4 +1,4 @@
-import { SERVICE_IMAGES } from '@/lib/images';
+import { HERO_IMAGES, HOME_PREVIEW_IMAGES, SERVICE_IMAGES } from '@/lib/images';
 import type {
   DecorationServicePageConfig,
   HighIntentServiceSlug,
@@ -41,15 +41,15 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
   {
     'nikah-decoration': {
       slug: 'nikah-decoration',
-      title: 'Nikah, Walima & Shukrana Decoration in Bangalore — From ₹5,000',
+      title: 'Nikah Decoration in Bangalore — From ₹5,000',
       description:
-        'Nikah ceremony, grand Walima reception & home Shukrana decor in Bangalore from ₹5,000 — elegant floral stages, parda partitions & couple seating. 4.9★ rated.',
+        'Nikah ceremony decoration in Bangalore from ₹5,000 — dignified floral stages, Aqd signing tables, parda partitions & home or masjid-hall setups. 4.9★ rated.',
       serviceType: 'Nikah decoration',
-      ogImage: SERVICE_IMAGES.engagement,
-      eyebrow: 'Nikah · Walima · Shukrana · Bangalore',
-      headline: 'Nikah, Walima & Shukrana Stage Decoration in Bangalore',
+      ogImage: HERO_IMAGES.arch,
+      eyebrow: 'Nikah ceremonies · Bangalore',
+      headline: 'Nikah Decoration in Bangalore',
       subheadline:
-        'Dignified ceremony seating, grand Walima reception stages, and serene Shukrana home prayer backdrops—respectful flow and fresh floral framing for homes, halls, and clubhouses in Bangalore.',
+        'Dignified ceremony seating, Aqd signing tables, and respectful parda partitions with fresh floral framing for homes, mosques, and Shadi Mahals in Bangalore.',
       storyTitle: 'Start with the ritual, then frame the room',
       storyParagraphs: [
         'Whether it is an intimate home Nikah, a family Shukrana prayer gathering, or a grand Walima reception, we respect the natural flow of the occasion: family members need clear seating, the ceremony needs unobstructed dignity, and photographers need clean, flattering sightlines.',
@@ -3243,15 +3243,15 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
 
     'valima-decoration': {
       slug: 'valima-decoration',
-      title: 'Valima, Walima & Shukrana Stage Decoration Bangalore — ₹5,000',
+      title: 'Valima / Walima Decoration in Bangalore — From ₹5,000',
       description:
-        'Valima (Walima) reception & Shukrana decoration in Bangalore from ₹5,000 — grand floral couple stages, banquet lighting & serene home setups. 4.9★ rated.',
+        'Valima / Walima reception stage decoration in Bangalore from ₹5,000 — grand floral couple stages, warm chandeliers & Shadi Mahal setups. 4.9★ rated.',
       serviceType: 'Valima decoration',
-      ogImage: SERVICE_IMAGES.engagement,
-      eyebrow: 'Valima · Walima · Shukrana · Bangalore',
-      headline: 'Valima, Walima & Shukrana Stage Decoration in Bangalore',
+      ogImage: HOME_PREVIEW_IMAGES.reception,
+      eyebrow: 'Valima · Walima Receptions · Bangalore',
+      headline: 'Valima / Walima Decoration in Bangalore',
       subheadline:
-        'Grand Walima banquet reception stages and serene home Shukrana prayer setups—crafted with fresh floral arches, warm chandeliers, and respectful family seating.',
+        'Grand Walima banquet and Shadi Mahal reception stages—crafted with fresh floral arches, plush couple seating, and warm portrait lighting across Bangalore.',
       storyTitle: 'Honouring both grand receptions and quiet family prayers',
       storyParagraphs: [
         'A Valima (Walima) reception celebrates the newlyweds in style—calling for a statement couple stage, lush florals, and flattering evening lighting across Shadi Mahals and hotel banquets.',
@@ -4264,9 +4264,9 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       description:
         'Shukrana ceremony decoration in Bangalore from ₹5,000 — serene ivory & jasmine backdrops, brass urlis & family dining florals. 4.9★ rated.',
       serviceType: 'Shukrana decoration',
-      ogImage: SERVICE_IMAGES.engagement,
+      ogImage: HERO_IMAGES.engagement,
       eyebrow: 'Shukrana · Home Prayer & Gathering · Bangalore',
-      headline: 'Shukrana Decoration in Bangalore — Serene Home Setups',
+      headline: 'Shukrana Decoration in Bangalore',
       subheadline:
         'Graceful floral focal walls, fragrant white jasmine & rose urlis, and warm fairy lighting designed respectfully for family Shukrana prayers and celebratory dinners.',
       storyTitle: 'Calm, dignified beauty for thanksgiving gatherings',

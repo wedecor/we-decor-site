@@ -10,6 +10,7 @@ import CoreExploreLinks from '@/components/seo/CoreExploreLinks';
 import { getServiceLocalitiesFor, RELATED_DECORATION_SERVICES } from '@/lib/seo/internal-links';
 import type { ExploreLink } from '@/lib/seo/core-explore-links';
 import { SERVICE_PAGE_FAQS } from '@/lib/content/service-faq';
+import { BLOG_POSTS } from '@/lib/content/blog-posts';
 import { workForService } from '@/app/(site)/_data/work-images';
 import { diversifyWorkImages, workTiles } from '@/lib/work-tiles';
 import LocationGallery from '@/components/LocationGallery';
@@ -656,6 +657,28 @@ export default function DecorationServicePage({ config }: Props) {
           </p>
         </div>
       </section>
+
+      {(() => {
+        const matchingGuide = BLOG_POSTS.find((p) => p.relatedServiceHref === servicePath);
+        if (!matchingGuide) return null;
+        return (
+          <section className="lux-section-tight bg-lux-bg border-t border-white/[0.06]">
+            <div className="lux-container lux-measure text-center">
+              <p className="lux-eyebrow mb-2">Planning guide</p>
+              <h2 className="lux-heading-sm mb-3">{matchingGuide.title}</h2>
+              <p className="text-sm text-lux-muted max-w-xl mx-auto mb-5">
+                {matchingGuide.description}
+              </p>
+              <Link
+                href={`/blog/${matchingGuide.slug}`}
+                className="text-lux-gold text-sm font-medium hover:underline underline-offset-4"
+              >
+                Read the planning guide →
+              </Link>
+            </div>
+          </section>
+        );
+      })()}
 
       <CoreExploreLinks
         context="service"
