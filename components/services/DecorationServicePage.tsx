@@ -133,17 +133,31 @@ export default function DecorationServicePage({ config }: Props) {
         .slice(0, 8)
     : diversifyWorkImages(servicePhotos).slice(0, 8);
   const rawWorkPhotos = workTiles(orderedPhotos);
-  const workPhotos = compact
-    ? rawWorkPhotos.map((tile) => {
-        if (tile.href) return tile;
-        const short = tile.alt
-          .replace(/\s+by\s+We Decor.*$/i, '')
-          .replace(/\s+in\s+(Bangalore|Bengaluru).*$/i, '')
-          .replace(/\s*—\s*(wide stage view|floral detail.*|full venue setup).*$/i, '')
-          .trim();
-        return { ...tile, caption: short || tile.caption };
-      })
-    : rawWorkPhotos;
+  const workPhotos = rawWorkPhotos.map((tile, idx) => {
+    const angleMatch = tile.alt.match(/—\s*(wide stage view|floral detail[^—]*|full venue setup)/i);
+    const angleLabel = angleMatch
+      ? angleMatch[1]
+          .replace(/wide stage view/i, 'Wide view')
+          .replace(/floral detail.*/i, 'Floral detail')
+          .replace(/full venue setup/i, 'Full setup')
+      : undefined;
+    const short = tile.alt
+      .replace(/\s+by\s+We Decor.*$/i, '')
+      .replace(/\s+in\s+(Bangalore|Bengaluru).*$/i, '')
+      .replace(/\s*—\s*(wide stage view|floral detail.*|full venue setup).*$/i, '')
+      .trim();
+    const areaSuffix = tile.href ? tile.caption.match(/\bin\s+(.+)$/i)?.[1] : undefined;
+    const parts = [short || tile.caption];
+    if (areaSuffix && !parts[0].toLowerCase().includes(areaSuffix.toLowerCase())) {
+      parts.push(areaSuffix);
+    }
+    if (angleLabel) {
+      parts.push(angleLabel);
+    } else if (rawWorkPhotos.some((other, j) => j < idx && other.alt === tile.alt)) {
+      parts.push(`View ${idx + 1}`);
+    }
+    return { ...tile, caption: parts.join(' · ') };
+  });
 
   if (compact) {
     return (

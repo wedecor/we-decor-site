@@ -442,285 +442,115 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       slug: 'baby-shower-decoration',
       title: 'Baby Shower Decoration in Bangalore — From ₹5,000',
       description:
-        'Baby shower, Seemantham & naming ceremony (Namakarana) decor in Bangalore from ₹5,000 — cradle florals, pastel balloon arches & home backdrops. 4.9★ rated.',
+        'Baby shower and Seemantham decoration in Bangalore from ₹5,000. Fresh floral stages, balloon backdrops and home setups. 4.9★ (82 Google reviews). Free quote.',
       serviceType: 'Baby shower decoration',
-      ogImage: SERVICE_IMAGES.birthday,
-      eyebrow: 'Baby shower & naming ceremony · Bangalore',
-      headline: 'Baby Shower & Naming Ceremony Decoration in Bangalore',
+      ogImage: HERO_IMAGES.engagement,
+      relatedHrefs: [
+        '/services/naming-ceremony-decoration',
+        '/services/balloon-decoration',
+        '/services/floral-decoration',
+        '/services/home-decoration',
+      ],
+      eyebrow: 'Baby shower & Seemantham · Bangalore',
+      headline: 'Baby Shower & Seemantham Decoration in Bangalore',
       subheadline:
-        'Pastel balloon clouds, traditional Namakarana cradle floral styling, welcome boards, and photo corners for homes and banquet halls across Bangalore.',
-      storyTitle: 'Design the hosting flow, not just the backdrop',
-      storyParagraphs: [
-        'For a shower with grandparents, friends and small children, the room needs more than a pretty wall. We set aside a calm chair for blessings, keep food and gifts accessible, and leave enough open space for relatives to gather without crowding the mum-to-be.',
-        'Choose a botanical, cloud-soft or subtly playful theme depending on the guest of honour. We can keep a living-room plan budget-conscious with one strong photo area or extend a premium layout to the entrance and dessert table.',
-      ],
-      highlights: [
-        {
-          title: 'Soft backdrop walls',
-          description: 'Fabric, balloon, or floral-lite frames scaled for seated brunch photos.',
-        },
-        {
-          title: 'Dessert & gift styling',
-          description: 'Table landscapes that leave room for cake cutting and gift placement.',
-        },
-        {
-          title: 'Mum-to-be focal chair',
-          description: 'A composed seating nook for blessings and portraits.',
-        },
-        {
-          title: 'Quiet colour stories',
-          description: 'Palettes that photograph kindly and suit daylight brunch events.',
-        },
-      ],
-      gallery: [
-        img('baby shower', 0, 'Soft pastel baby shower backdrop in a Bengaluru home'),
-        img('birthday', 0, 'Dessert-table styling adaptable for shower brunches'),
-        img('room decor', 0, 'Intimate living-room seating accents for family blessings'),
-      ],
-      trustSignals: ['Brunch-friendly installs', 'Soft theme library', 'Apartment specialists'],
+        'Marigold Seemantham backdrops, pastel balloon arches, and blessing-chair styling for homes and clubhouses.',
+      storyTitle: 'Baby shower setups',
+      storyParagraphs: [],
+      highlights: [],
+      gallery: [],
+      trustSignals: ['From ₹5,000', '4.9★ · 82 Google reviews'],
       waPrefill:
-        'Hi We Decor! I need baby shower décor in Bangalore. Date: _____. Home or clubhouse: _____. Guest count: _____. Theme preference: _____.',
-      whyChooseUsEyebrow: 'Why parents choose We Decor',
-      whyChoose: [
-        {
-          title: 'Guest-flow thinking',
-          text: 'We plan backdrops and tables so elders, photographers, and the mum-to-be are never competing for the same two metres.',
-        },
-        {
-          title: 'Soft, adult-friendly themes',
-          text: 'Beautiful without being childish — unless you specifically want a playful cartoon moment.',
-        },
-        {
-          title: 'Reliable brunch timing',
-          text: 'Morning installs are sequenced so décor is ready when catering arrives.',
-        },
-      ],
-      styles: [
-        {
-          title: 'Botanical brunch',
-          description: 'Greens, creams, and linen textures for daytime homes.',
-        },
-        {
-          title: 'Blush cloud',
-          description: 'Soft pinks with light balloon accents.',
-        },
-        {
-          title: 'Sky & sage',
-          description: 'Calm blues and greens popular for gender-neutral showers.',
-        },
-        {
-          title: 'Boho macramé frame',
-          description: 'Textural backdrops for terrace and balcony brunches.',
-        },
-      ],
-      idealOccasions: [
-        'Home baby showers',
-        'Clubhouse brunches',
-        'Godh bharai styling',
-        'Gender-neutral celebrations',
-        'Intimate family blessings',
-      ],
-      included: [
-        'Palette consultation',
-        'Main photo backdrop',
-        'Mum-to-be seating accents',
-        'Dessert or gift table styling (as quoted)',
-        'Install and teardown',
-        'Coordinator contact on the day',
-      ],
-      howWeCustomize: [
-        {
-          title: 'Hosting flow',
-          description:
-            'We reserve room for elder seating, blessings, food service and a comfortable mum-to-be focal chair.',
-        },
-        {
-          title: 'Venue fit',
-          description:
-            'A living room, clubhouse or terrace brunch each needs a different backdrop size and access plan.',
-        },
-        {
-          title: 'Theme and palette',
-          description:
-            'Botanical, cloud-soft or playful themes are tailored to the guest of honour and daylight conditions.',
-        },
-        {
-          title: 'Guest count and zones',
-          description:
-            'We focus on one calm photo area or extend styling to the entrance and dessert table when appropriate.',
-        },
-        {
-          title: 'Material balance',
-          description:
-            'Balloon, fabric, floral and table details are selected to suit the desired finish and budget.',
-        },
-      ],
-      popularDecorationOptions: [
-        {
-          title: 'Soft photo backdrop & Oh Baby neon',
-          description:
-            'A fabric, balloon or floral-lite frame with an Oh Baby neon backdrop for group photographs.',
-        },
-        {
-          title: 'Godh Bharai & blessing chair nook',
-          description:
-            'A comfortable, styled seat for traditional Godh Bharai decoration in Bangalore and family moments.',
-        },
-        {
-          title: 'Dessert and gift table',
-          description: 'Light styling that preserves usable serving space.',
-        },
-        {
-          title: 'Welcome detail',
-          description: 'A small entrance treatment for a clubhouse or private venue.',
-        },
-      ],
-      suitableVenues: [
-        'Apartment living rooms',
-        'Community clubhouses',
-        'Private dining rooms',
-        'Covered terraces',
-        'Small banquet rooms',
-      ],
-      optionalAddOns: [
-        'Welcome baby decoration at home in Bangalore',
-        'Oh Baby neon backdrop',
-        'Godh Bharai traditional floral accents',
-        'Mum-to-be chair accents',
-        'Dessert-table styling',
-        'Welcome sign',
-        'Gift-table details',
-        'Fresh floral touches',
-      ],
-      budgetConsiderations: {
-        intro:
-          'Baby shower décor is quoted as a custom plan, not one-size-fits-all bundles, after we understand the venue, hosting flow and preferred materials.',
-        points: [
+        "Hi We Decor! I'm planning a baby shower / Seemantham in Bangalore. Date: _____. Locality: _____.",
+      compact: {
+        whatWeSetUp: [
           {
-            title: 'Areas being styled',
-            description:
-              'A single photo area has a different scope from a backdrop, seating nook, entrance and dessert table.',
+            label: 'Seemantham or balloon backdrop',
+            detail: '8×8 ft marigold and jasmine wall or pastel Oh Baby balloon ring.',
           },
           {
-            title: 'Materials and finish',
-            description:
-              'Fresh flowers, fabrics, balloon density and personalised elements change material needs.',
+            label: 'Blessing chair or sofa',
+            detail: 'Cushioned chair or sofa framing where elders sit with the mother-to-be.',
           },
           {
-            title: 'Timing and access',
-            description:
-              'Morning setup windows, lift access and coordination with catering affect crew planning.',
+            label: 'Welcome easel and signage',
+            detail: 'Custom welcome board or neon Oh Baby sign at the room entrance.',
+          },
+          {
+            label: 'Cake and gift table',
+            detail: 'Dressed side table for cake cutting, fruit trays, and return gifts.',
+          },
+          {
+            label: 'Zero-damage stands',
+            detail: 'Weighted freestanding frames safe for painted apartment walls.',
           },
         ],
+        packages: [
+          {
+            name: 'Home Seemantham or Balloon Ring',
+            priceLabel: 'From ₹5,000',
+            inclusions: [
+              '8×8 ft floral or pastel balloon backdrop',
+              'Blessing-chair framing',
+              'Oh Baby sign or floral header',
+              'Freestanding setup and teardown',
+            ],
+          },
+          {
+            name: 'Apartment Clubhouse Setup',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: [
+              '10×8 ft floral and drape backdrop',
+              'Cake-table styling and side pedestals',
+              'Welcome easel at the hall door',
+              'Warm focus lighting',
+            ],
+          },
+          {
+            name: 'Banquet Baby Shower Stage',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: [
+              '12×8 ft+ custom floral or balloon stage',
+              'Couple or mother-to-be sofa styling',
+              'Entrance arch and photo corner',
+              'Full setup and cleanup crew',
+            ],
+          },
+        ],
+        recentSetup: {
+          areaAndDate: 'Basavanagudi · July 2025',
+          summary:
+            'In July 2025, we decorated a baby shower backdrop in Basavanagudi with pastel balloons and warm lighting for an indoor family celebration.',
+        },
+        bookingSteps: [
+          'Send your event date, locality, and room or clubhouse photos on WhatsApp.',
+          'Pick a Seemantham floral or pastel balloon style and confirm the fixed quote on WhatsApp.',
+          'We install in 90 minutes to 2 hours and clear up after the ceremony.',
+        ],
       },
-      bookingProcess: [
-        {
-          step: 'Tell us the plan',
-          detail: 'Share the date, venue photos, guest mix, event timing and theme preference.',
-        },
-        {
-          step: 'Review the space',
-          detail: 'We map seating, food routes, the photo area and venue access.',
-        },
-        {
-          step: 'Receive a custom scope',
-          detail: 'We recommend materials and zones with a tailored quote.',
-        },
-        {
-          step: 'Lock the schedule',
-          detail: 'The setup window is confirmed around host arrival and catering.',
-        },
-      ],
-      setupTimeline: [
-        {
-          step: 'Advance planning',
-          detail: 'We confirm venue rules, layout and chosen details before the event.',
-        },
-        {
-          step: 'Morning setup',
-          detail: 'The team completes the styling in the agreed access window.',
-        },
-        {
-          step: 'Event close',
-          detail: 'Teardown or handover is arranged around the host’s schedule.',
-        },
-      ],
-      themes: [
-        {
-          name: 'Little garden',
-          description: 'Leafy greens and white blooms for natural light spaces.',
-        },
-        {
-          name: 'Cloud nine',
-          description: 'Airy whites and soft blues with gentle balloon texture.',
-        },
-        {
-          name: 'Ruby flamingo',
-          description: 'Playful yet refined pinks for lively friend groups.',
-        },
-        {
-          name: 'Teddy bear theme baby shower',
-          description:
-            'Warm neutral balloons, teddy bear props, and soft pastel plinths for cosy indoor photos.',
-        },
-        {
-          name: 'Boho baby shower setup',
-          description: 'Pampas grass accents, macramé drapes, and earthy peach-and-ivory blooms.',
-        },
-        {
-          name: 'Storybook nursery',
-          description: 'Subtle motif accents without overwhelming the room.',
-        },
-      ],
-      areasIntro: 'These areas commonly host home and clubhouse baby showers.',
-      relatedHrefs: [
-        '/services/home-decoration',
-        '/services/balloon-decoration',
-        '/services/birthday-decoration',
-        '/services/floral-decoration',
-      ],
-      ctaBody:
-        'Share the date, home or clubhouse photos, guest mix and palette preference for a brunch-ready plan.',
       faqs: [
         {
-          question:
-            'Do you provide decoration for naming ceremonies (Namakarana / Cradle ceremony)?',
+          question: 'How much does baby shower or Seemantham decoration cost in Bangalore?',
           answer:
-            'Yes. We style traditional and modern naming ceremonies with fresh floral cradle decor, marigold backdrops, customized baby name signage, and balloon arches across Bangalore homes and halls from ₹5,000.',
+            'Home baby shower and Seemantham setups start from ₹5,000. Larger clubhouse or banquet stages with extra floral density and entrance arches cost more.',
         },
         {
-          question: 'How do you arrange seating for elders at a baby shower?',
+          question: 'Do you do both traditional Seemantham and modern balloon themes?',
           answer:
-            'We keep the main chair, blessing area and food route separate from the backdrop. Photos of the room help us avoid placing décor where older guests need to sit or move.',
+            'Yes. We build traditional marigold, jasmine, and mango-leaf backdrops as well as pastel balloon rings with Oh Baby signage.',
         },
         {
-          question: 'Can the décor suit a brunch rather than an evening party?',
+          question: 'Can you set up inside an apartment living room?',
           answer:
-            'Yes. Daytime plans use softer palettes, lower reflective elements and a clear dessert-table layout that works in natural light. We also coordinate the setup window with caterers.',
+            'Yes. Our frames sit cleanly behind your sofa or dining area with weighted bases and zero wall nails or tape.',
         },
         {
-          question: 'Can you make the theme gender-neutral?',
+          question: 'How early should I book?',
           answer:
-            'Yes. Sage, cream, yellow, terracotta and botanical themes are popular alternatives to a blue-or-pink reveal. You can choose a playful or a more grown-up finish.',
-        },
-        {
-          question: 'What is a sensible budget option for a home shower?',
-          answer:
-            'A single backdrop with a mum-to-be chair accent gives the gathering a clear photo moment without taking over the living room. Gift and dessert tables can be styled lightly as add-ons.',
-        },
-        {
-          question: 'What does a premium baby shower setup include?',
-          answer:
-            'Premium plans can extend the styling to the entrance, seating, dessert display and fresh-floral details. The exact mix is confirmed after we see the venue and your hosting plan.',
-        },
-        {
-          question: 'Can you set up before the guest of honour arrives?',
-          answer:
-            'Yes. If it is a surprise, share the arrival window and building process. We coordinate with the host so the room is ready before the mum-to-be comes in.',
+            'Book 5 to 7 days ahead for weekend clubhouse dates, or message us 2 to 3 days before for home setups.',
         },
       ],
     },
-
     'anniversary-decoration': {
       slug: 'anniversary-decoration',
       title: 'Anniversary Decoration in Bangalore — From ₹5,000',
@@ -1256,300 +1086,116 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       slug: 'home-decoration',
       title: 'Home Decoration in Bangalore — From ₹3,000',
       description:
-        'Home decoration in Bangalore from ₹3,000 — home haldi setups, intimate engagement backdrops, birthdays, baby showers & housewarming pujas. 4.9★ rated.',
+        'Home event decoration in Bangalore from ₹3,000. Living-room backdrops, terrace lighting and family celebration setups. 4.9★ (82 Google reviews). Free quote.',
       serviceType: 'Home decoration',
-      ogImage: SERVICE_IMAGES.roomDecor,
-      eyebrow: 'Home celebrations & rituals · Bangalore',
-      headline: 'Home Event Decoration in Bangalore — Haldi, Engagement, Birthday & Pujas',
+      ogImage: HERO_IMAGES.proposal,
+      relatedHrefs: [
+        '/services/terrace-decoration',
+        '/services/room-decoration',
+        '/services/floral-decoration',
+        '/services/balloon-decoration',
+      ],
+      eyebrow: 'Home celebrations · Bangalore',
+      headline: 'Home Event Decoration in Bangalore',
       subheadline:
-        'Apartment-friendly and house-safe décor for living rooms, terraces, foyers & balconies — designed around guest seating, lift timings, society guidelines, and zero wall damage.',
-      storyTitle: 'Custom ceremony & party setups for Bangalore homes and apartments',
-      storyParagraphs: [
-        'Whether hosting a home Haldi with vibrant marigold backdrops and urli seating, an intimate ring ceremony with family, a colorful birthday balloon garland, or a sacred Griha Pravesh pooja, your home deserves thoughtful decoration that doesn’t compromise everyday space.',
-        'We tailor every setup to your specific floorplan — whether a 2BHK/3BHK apartment in Whitefield, Bellandur, or HSR Layout, or an independent house in Jayanagar or JP Nagar. We protect your walls with non-damaging adhesive fixtures, coordinate vendor entry and lift permissions with society security, and leave floor space open for dining and guest movement.',
-        'From compact backdrop focal walls to multi-zone home transformations (entrance torans, balcony photo corners, dining overlays), quotes are transparent and itemized with setup and prompt teardown included.',
-      ],
-      highlights: [
-        {
-          title: 'Home Haldi & Mehndi',
-          description:
-            'Yellow drapes, fresh marigold backdrops, brass urli seating, and floor-protection sheets to prevent turmeric stains.',
-        },
-        {
-          title: 'Home Engagement & Rings',
-          description:
-            'Circular floral frames, pastel fabric backdrops, sofa styling, and warm fairy lights tailored to living room dimensions.',
-        },
-        {
-          title: 'Home Birthday Balloons',
-          description:
-            'Organic balloon garlands, themed arch backdrops, cake table styling, and customized neon signs for kids and adults.',
-        },
-        {
-          title: 'Baby Shower & Naming',
-          description:
-            'Gentle pastel arches, traditional cradle floral styling, and family portrait corners.',
-        },
-        {
-          title: 'Griha Pravesh & Pujas',
-          description:
-            'Fresh mango-leaf entrance torans, marigold door frames, and mandapa floral accents for housewarmings.',
-        },
-        {
-          title: 'Zero Wall Damage',
-          description:
-            'Freestanding structures and non-marking adhesive hooks designed for Bangalore apartment society rules.',
-        },
-      ],
-      gallery: [
-        img('haldi', 0, 'Home haldi backdrop and urli seating in a Bangalore residence'),
-        img('engagement', 0, 'Intimate home engagement floral circle and sofa backdrop'),
-        img('birthday', 3, 'Apartment birthday balloon styling with clear seating lanes'),
-        img('room decor', 0, 'Romantic room decoration for a private Bengaluru celebration'),
-      ],
-      trustSignals: ['Apartment-safe methods', 'Festival slots', 'Same-day teardown options'],
+        'Wall-safe living-room backdrops, balcony fairy lights, and compact setups built for Bangalore apartments and villas.',
+      storyTitle: 'Home setups',
+      storyParagraphs: [],
+      highlights: [],
+      gallery: [],
+      trustSignals: ['From ₹3,000', '4.9★ · 82 Google reviews'],
       waPrefill:
-        'Hi We Decor! I need home decoration in Bangalore (Haldi / Engagement / Birthday / Puja). Layout: _____. Date: _____. Locality: _____.',
-      whyChooseUsEyebrow: 'Why homeowners hire us',
-      whyChoose: [
-        {
-          title: 'Society-rule fluency',
-          text: 'We ask for timing windows and decoration policies up front — fewer surprises from security.',
-        },
-        {
-          title: 'Function over flash',
-          text: 'Guests still need to sit and move. We decorate without turning the home into an obstacle course.',
-        },
-        {
-          title: 'Honest scaling',
-          text: 'We tell you when a theme is too large for your room and offer a better-fitting alternative.',
-        },
-      ],
-      styles: [
-        {
-          title: 'Home Haldi ritual zone',
-          description:
-            'Marigold backdrop with urli seating, cushion styling, and splash protection.',
-        },
-        {
-          title: 'Home engagement focal wall',
-          description: 'Floral circle arch behind the couple sofa with warm fairy lights.',
-        },
-        {
-          title: 'Living-room birthday arch',
-          description:
-            'Balloon garland and themed cake table backdrop without blocking TV or doorways.',
-        },
-        {
-          title: 'Traditional cradle & puja',
-          description: 'Fresh jasmine and marigold strings for baby shower or Griha Pravesh.',
-        },
-        {
-          title: 'Foyer & entrance welcome',
-          description: 'Door torans, floral rangoli, and welcome easel for arriving guests.',
-        },
-      ],
-      idealOccasions: [
-        'Home Haldi & Mehndi ceremonies',
-        'Home Engagement & Ring exchanges',
-        'Living room & bedroom birthdays',
-        'Home Baby Shower (Seemantham) & Naming',
-        'Intimate Home Wedding & Nikah rituals',
-        'Housewarming (Griha Pravesh) & Pujas',
-        'Home Anniversary & Romantic surprises',
-      ],
-      included: [
-        'Home walkthrough or photo review',
-        'Primary décor zone (backdrop, florals, or balloons)',
-        'Protective floor sheets for Haldi/rituals',
-        'Install crew access & lift planning',
-        'Teardown and basic cleanup',
-        'WhatsApp coordination day-of',
-      ],
-      howWeCustomize: [
-        {
-          title: 'Home walkthrough',
-          description:
-            'Room photos help us preserve seating, food service, daily routes and the areas you use most.',
-        },
-        {
-          title: 'Society-aware access',
-          description:
-            'Lift bookings, vendor-entry windows, parking and wall-fixture rules shape the installation plan.',
-        },
-        {
-          title: 'Occasion-led styling',
-          description:
-            'Haldi, engagement, birthday, puja, and housewarming requirements determine the focal areas.',
-        },
-        {
-          title: 'Room-by-room scale',
-          description:
-            'We can focus on one wall or thoughtfully connect the foyer, living area and dining space.',
-        },
-        {
-          title: 'Practical materials',
-          description:
-            'We choose wall-safe, easy-clean and child- or pet-aware elements where needed.',
-        },
-      ],
-      popularDecorationOptions: [
-        {
-          title: 'Apartment Haldi ceremony setup',
-          description:
-            'Compact marigold frame, floor carpets, brass urli, and turmeric splash protection.',
-        },
-        {
-          title: 'Intimate living-room engagement',
-          description:
-            'Couple sofa backdrop with floral arch ring, warm fairy lights, and custom name board.',
-        },
-        {
-          title: 'Kids or adult home birthday',
-          description: 'Pastel balloon garland, neon Happy Birthday sign, and cake plinth setup.',
-        },
-        {
-          title: 'Housewarming door & pooja décor',
-          description:
-            'Mango leaf toran, marigold door drape, and brass lamp styling for Griha Pravesh.',
-        },
-      ],
-      suitableVenues: [
-        'Apartments (1BHK, 2BHK, 3BHK, 4BHK)',
-        'Independent houses & villas',
-        'Gated-community clubhouses',
-        'Private balconies & terraces',
-        'Living rooms & courtyards',
-      ],
-      optionalAddOns: [
-        'Haldi floor protection sheeting',
-        'Cake-table styling & plinths',
-        'Welcome-board styling',
-        'Brass urli with flower petals & floating candles',
-        'Same-day teardown',
-      ],
-      budgetConsiderations: {
-        intro:
-          'Home decoration is quoted as a bespoke scope, not one-size-fits-all bundles, based on the rooms, materials and access involved.',
-        points: [
+        "Hi We Decor! I'm planning a celebration at home in Bangalore. Occasion: _____. Date: _____. Locality: _____.",
+      compact: {
+        whatWeSetUp: [
           {
-            title: 'Occasion & materials',
-            description:
-              'Fresh marigolds and brass urlis for Haldi, floral arches for engagement, or balloon garlands for birthdays.',
+            label: 'Compact backdrop frame',
+            detail: '6×6 ft or 8×8 ft freestanding frame sized for 2BHK and 3BHK living rooms.',
           },
           {
-            title: 'Number of areas',
-            description:
-              'A single focal wall differs from styling the foyer, living room, dining area, and balcony together.',
+            label: 'Fresh flowers or balloons',
+            detail:
+              'Organic balloon garlands from ₹3,000 or fresh rose and marigold florals from ₹5,000.',
           },
           {
-            title: 'Building logistics',
-            description:
-              'Lift access, setup windows, parking and teardown requirements determine crew time.',
+            label: 'Warm fairy lighting',
+            detail: 'Curtain lights and warm LED spots for bright indoor family photos.',
+          },
+          {
+            label: 'Zero-mark floor bases',
+            detail: 'Weighted metal bases with rubber pads so paint and tiles stay untouched.',
+          },
+          {
+            label: 'Quick teardown',
+            detail: 'Same-evening or next-day removal scheduled around your apartment rules.',
           },
         ],
+        packages: [
+          {
+            name: 'Living-Room Balloon Backdrop',
+            priceLabel: 'From ₹3,000',
+            inclusions: [
+              'Balloon arch or ring behind your sofa',
+              'Warm fairy lights',
+              'Cake-table styling',
+              'Zero-drill freestanding setup',
+            ],
+          },
+          {
+            name: 'Fresh Floral Home Backdrop',
+            priceLabel: 'From ₹5,000',
+            inclusions: [
+              '8×8 ft drape and fresh flower backdrop',
+              'Side floral accents or brass urlis',
+              'Warm focus lights',
+              'Setup and teardown',
+            ],
+          },
+          {
+            name: 'Terrace or Multi-Zone Home Setup',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: [
+              'Living-room backdrop plus entrance florals',
+              'Weighted outdoor frames for terraces',
+              'Additional seating and table styling',
+              'Full crew setup and cleanup',
+            ],
+          },
+        ],
+        recentSetup: {
+          areaAndDate: 'Puttenahalli · March 2026',
+          summary:
+            'In March 2026, we styled an indoor family celebration backdrop in Puttenahalli sized to fit cleanly inside a home living area.',
+        },
+        bookingSteps: [
+          'Send a photo of your living room or terrace and your event date on WhatsApp.',
+          'Pick a balloon or floral layout and confirm the fixed quote on WhatsApp.',
+          'We arrive with freestanding frames, install in 90 minutes, and clear up as agreed.',
+        ],
       },
-      bookingProcess: [
-        {
-          step: 'Send room photos',
-          detail:
-            'Share the occasion (Haldi, Engagement, Birthday, Puja), layout, date, and society rules.',
-        },
-        {
-          step: 'Review the home',
-          detail: 'We identify a practical focal point and protect seating and movement routes.',
-        },
-        {
-          step: 'Confirm your scope',
-          detail: 'We recommend a tailored design, materials and transparent quote.',
-        },
-        {
-          step: 'Schedule access',
-          detail: 'Vendor entry, lift use and setup or teardown timing are confirmed.',
-        },
-      ],
-      setupTimeline: [
-        {
-          step: 'Planning stage',
-          detail: 'We confirm layout, building rules and selected styling before the event.',
-        },
-        {
-          step: 'Event-day install',
-          detail: 'The team works within the approved access window and protects the home.',
-        },
-        { step: 'Closeout', detail: 'Teardown and basic cleanup follow the agreed schedule.' },
-      ],
-      themes: [
-        {
-          name: 'Warm festive & marigold',
-          description: 'Marigold, diya accents, and yellow drapes for Haldi, Mehndi, and Pujas.',
-        },
-        {
-          name: 'Blush & pastel romance',
-          description:
-            'Soft circular floral arches and fairy lights for home engagements and baby showers.',
-        },
-        {
-          name: 'Modern pastel party',
-          description: 'Clean organic balloon garlands and customized neon signs for birthdays.',
-        },
-        {
-          name: 'Traditional South Indian ritual',
-          description:
-            'Fresh jasmine, mango leaf toran, and brass lamps for Griha Pravesh and ceremonies.',
-        },
-      ],
-      areasIntro: 'Home access requirements differ by community; these are frequent service areas.',
-      relatedHrefs: [
-        '/services/haldi-decoration',
-        '/services/engagement-decoration',
-        '/services/birthday-decoration',
-        '/services/baby-shower-decoration',
-        '/services/room-decoration',
-        '/services/wedding-setup',
-      ],
-      ctaBody:
-        'Send room photos, BHK/layout details, occasion (Haldi, Engagement, Birthday, Puja) and society setup rules for a home-safe quote.',
       faqs: [
         {
-          question:
-            'Can you do Haldi decoration inside an apartment living room without turmeric stains?',
+          question: 'How much does home event decoration cost in Bangalore?',
           answer:
-            'Yes. We use heavy-duty floor drop cloths and waterproof mats beneath the urli and seating area to protect marble, vitrified tiles, and wooden flooring from turmeric stains. All backdrops are mounted on freestanding metal frames or non-marking hooks with zero nails.',
+            'Balloon home setups start from ₹3,000, and fresh floral home backdrops start from ₹5,000 depending on frame size and flower volume.',
         },
         {
-          question: 'Can you fit an engagement decoration inside a normal apartment living room?',
+          question: 'Will you drill or stick tape on painted apartment walls?',
           answer:
-            'Yes. Most Bangalore apartment living rooms have 10–12 feet of usable width. We design compact 6ft to 8ft floral ring backdrops or fabric arches positioned behind your sofa, leaving ample space for family seating and photographer sightlines.',
+            'No. We use weighted freestanding frames with protective floor pads so walls and paint stay completely untouched.',
         },
         {
-          question: 'What is the price of home decoration in Bangalore?',
+          question: 'Can you bring frames up in a small apartment lift or staircase?',
           answer:
-            'Home birthday balloon setups start from ₹3,000. Intimate home Haldi, engagement, baby shower, and Griha Pravesh floral backdrops typically start from ₹5,000 depending on fresh flower density and backdrop size. Quotes are fully customized with no hidden fees.',
+            'Yes. Our modular frames break down into compact sections that fit standard apartment lifts and narrow staircases.',
         },
         {
-          question: 'Will you follow our apartment society rules?',
+          question: 'Can I book same-day or next-day home decoration?',
           answer:
-            'Yes. Send vendor-entry, lift, noise and wall-fixture rules before confirmation. We build the plan around approved access instead of risking a delayed setup.',
-        },
-        {
-          question: 'Do you do home wedding or Nikah setups?',
-          answer:
-            'Yes, we regularly style courtyards, terraces, and spacious living rooms for intimate wedding rituals, small mandap setups, and Nikah backdrops with traditional florals and elegant draping.',
-        },
-        {
-          question: 'Do you use wall-safe hooks that will not damage paint?',
-          answer:
-            'Yes. We prioritize freestanding self-supported frames. Where wall attachment is necessary, we use high-grade removable painter-safe adhesive tapes or non-marking hooks so walls remain spotless.',
-        },
-        {
-          question: 'Can you set up and remove décor the same day?',
-          answer:
-            'Yes for most home events. Confirm party end time and building rules early so teardown does not disturb neighbours or clash with quiet hours.',
+            'Often yes for balloon and compact floral setups. Message us on WhatsApp with your area and time slot to check availability.',
         },
       ],
     },
-
     'floral-decoration': {
       slug: 'floral-decoration',
       title: 'Flower Decoration in Bangalore — From ₹5,000',
@@ -2354,213 +2000,117 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       slug: 'naming-ceremony-decoration',
       title: 'Naming Ceremony Decoration Bangalore — Cradle Decor ₹5,000',
       description:
-        'Naming ceremony (Namakarana) & cradle decoration in Bangalore from ₹5,000 — fresh jasmine, marigold, pastel balloon rings & apartment-safe home setups.',
+        'Naming ceremony (Namakarana) decoration in Bangalore from ₹5,000. Floral cradle decor, traditional backdrops & home setups. 4.9★ (82 Google reviews).',
       serviceType: 'Naming ceremony decoration',
-      ogImage: SERVICE_IMAGES.engagement,
-      eyebrow: 'Namakarana · Cradle decor · Bangalore',
-      headline: 'Naming Ceremony & Cradle Decoration in Bangalore — From ₹5,000',
-      subheadline:
-        'Fresh jasmine and marigold cradle draping, pastel Oh Baby balloon rings, and traditional home puja backdrops styled across Bangalore apartments and party halls.',
-      storyTitle: 'Gentle styling around the cradle and morning ritual',
-      storyParagraphs: [
-        'A naming ceremony (Namakarana) brings elders, newborns, and close family into one compact space—usually a living room or clubhouse hall. Our setups frame the cradle without blocking puja mats, natural light, or photography sightlines.',
-        'Choose between traditional mango-leaf, marigold, and jasmine cradle accents or modern pastel balloon arcs with soft welcome signage, always installed with baby-safe, zero-drill fixtures.',
-      ],
-      highlights: [
-        {
-          title: 'Traditional & modern cradle florals',
-          description:
-            'Fresh jasmine strings, rose petals, and soft pastel drapes styled safely around wooden or brass cradles.',
-        },
-        {
-          title: 'Baby-safe & zero-drill mounting',
-          description:
-            'Hypoallergenic fresh flowers or low-odour setups with zero wall nails, heavy staples, or messy confetti.',
-        },
-        {
-          title: 'Apartment & morning-muhurat timing',
-          description:
-            'Early morning setups timed before the priest arrives, plus tidy post-lunch teardown.',
-        },
-        {
-          title: 'Matched backdrop + welcome board',
-          description:
-            'Coordinated name-reveal easel, photo backdrop, and brass urli accents in one seamless booking.',
-        },
-      ],
-      gallery: [
-        img(
-          'naming-ceremony',
-          0,
-          'Traditional Naming Ceremony cradle and backdrop in HSR Layout, Bangalore'
-        ),
-        img(
-          'naming-ceremony',
-          1,
-          'Namakarana floral stage and seating setup in Jayanagar, Bangalore'
-        ),
-        img(
-          'baby shower',
-          0,
-          'Pastel balloon ring and floral accents adaptable for naming ceremonies'
-        ),
-      ],
-      trustSignals: ['Early morning slots', 'Apartment-safe installs', '4.9★ · 82 Google reviews'],
-      waPrefill:
-        'Hi We Decor! I need Naming Ceremony / Cradle decoration in Bangalore. Date: _____. Area: _____. Home or Hall: _____. Style (Traditional / Pastel): _____.',
-      whyChooseUsEyebrow: 'Why Bangalore parents trust us',
-      whyChoose: [
-        {
-          title: 'Morning muhurat punctuality',
-          text: 'Our crew arrives early enough to finish quietly before guests and priests gather.',
-        },
-        {
-          title: 'Cradle-safe attachments',
-          text: 'Soft ribbons and weighted bases keep florals secure around the baby without crowding the cradle.',
-        },
-        {
-          title: 'Compact apartment layouts',
-          text: 'Designed for standard 2BHK/3BHK living rooms so elders have comfortable seating around the ritual.',
-        },
-      ],
-      styles: [
-        {
-          title: 'Jasmine & marigold Namakarana',
-          description:
-            'Traditional South Indian floral strings, brass urlis, and mango-leaf accents.',
-        },
-        {
-          title: 'Pastel cloud & balloon arch',
-          description:
-            'Soft sage, dusty blue, blush, or cream organic balloons with a wooden name easel.',
-        },
-        {
-          title: 'Ivory & rose floral ring',
-          description: 'Minimalist circular frame behind the cradle for clean family portraits.',
-        },
-        {
-          title: 'Clubhouse celebration wall',
-          description: 'Wider backdrop with cake table styling and entrance welcome stand.',
-        },
-      ],
-      idealOccasions: [
-        'Traditional Namakarana at home',
-        'Welcome baby decoration at home in Bangalore',
-        'Aqiqah & baby welcome gatherings',
-        'Cradle ceremony (Thottil) setups',
-        'Apartment clubhouse baby luncheons',
-      ],
-      included: [
-        'Cradle floral & ribbon styling',
-        'Main backdrop frame (floral or balloon)',
-        'Warm fairy lighting & drapes',
-        'On-time setup & post-event teardown',
-      ],
-      howWeCustomize: [
-        {
-          title: 'Cradle & room check',
-          description:
-            'Share a photo of your cradle and living room wall so we size the backdrop cleanly.',
-        },
-        {
-          title: 'Theme & name reveal',
-          description: 'Traditional florals, pastel balloons, or a custom baby-name welcome sign.',
-        },
-      ],
-      popularDecorationOptions: [
-        {
-          title: 'Home cradle + backdrop',
-          description:
-            'Complete living-room focal backdrop plus fresh floral cradle garlands from ₹5,000.',
-        },
-        {
-          title: 'Clubhouse naming stage',
-          description:
-            'Full photo wall, cradle corner, cake table accents, and entry welcome board.',
-        },
-      ],
-      suitableVenues: [
-        '2BHK / 3BHK apartments',
-        'Independent homes',
-        'Society clubhouses',
-        'Banquet halls',
-      ],
-      optionalAddOns: [
-        'Custom baby name board',
-        'Brass urli flower bowls',
-        'Entrance welcome arch',
-      ],
-      budgetConsiderations: {
-        intro: 'Naming ceremony packages start from ₹5,000 for home cradle and backdrop setups.',
-        points: [
-          {
-            title: 'Fresh florals vs. balloon backdrop',
-            description:
-              'Dense jasmine and orchid cradle work costs more than seasonal marigold or pastel balloons.',
-          },
-          {
-            title: 'Home vs. hall footprint',
-            description:
-              'Compact living-room walls stay in the ₹5,000–₹10,000 tier; full hall stages scale up.',
-          },
-        ],
-      },
-      bookingProcess: [
-        {
-          step: 'Send cradle & room photo',
-          detail: 'WhatsApp your date, area, and living room or hall photo.',
-        },
-        {
-          step: 'Pick a style',
-          detail: 'Choose traditional floral, pastel balloon, or mixed cradle styling.',
-        },
-        {
-          step: 'Confirm slot',
-          detail: 'Lock your morning muhurat or afternoon celebration timing.',
-        },
-      ],
-      setupTimeline: [
-        { step: 'Morning setup', detail: '60–90 minutes before the ceremony begins.' },
-        { step: 'Teardown', detail: 'Scheduled after lunch or evening departure.' },
-      ],
-      themes: [
-        {
-          name: 'South Indian jasmine & marigold',
-          description: 'Fragrant white jasmine, yellow marigold, and brass accents.',
-        },
-        {
-          name: 'Pastel Sage & Cream',
-          description: 'Neutral organic balloons and soft baby-breath florals.',
-        },
-      ],
-      areasIntro: 'We style naming ceremonies across all Bangalore neighbourhoods.',
+      ogImage: HERO_IMAGES.haldi,
       relatedHrefs: [
         '/services/baby-shower-decoration',
-        '/services/birthday-decoration',
-        '/services/home-decoration',
         '/services/floral-decoration',
+        '/services/housewarming-decoration',
+        '/services/flower-garlands-bouquets',
       ],
-      ctaBody:
-        'Send your Naming Ceremony date, area, and cradle photo for a fast Bangalore quote starting from ₹5,000.',
+      eyebrow: 'Namakarana & cradle ceremony · Bangalore',
+      headline: 'Naming Ceremony Decoration in Bangalore',
+      subheadline:
+        'Fresh marigold and jasmine cradle styling, traditional backdrops, and home or hall setups for Namakarana.',
+      storyTitle: 'Naming ceremony setups',
+      storyParagraphs: [],
+      highlights: [],
+      gallery: [],
+      trustSignals: ['From ₹5,000', '4.9★ · 82 Google reviews'],
+      waPrefill:
+        "Hi We Decor! I'm planning a Naming Ceremony (Namakarana) in Bangalore. Date: _____. Locality: _____.",
+      compact: {
+        whatWeSetUp: [
+          {
+            label: 'Floral cradle styling',
+            detail:
+              'Fresh jasmine, rose, and marigold garlands wrapped safely around your wooden or brass cradle.',
+          },
+          {
+            label: 'Namakarana backdrop',
+            detail: '8×8 ft to 12×8 ft traditional banana-leaf, lotus, or drape backdrop.',
+          },
+          {
+            label: 'Baby name board',
+            detail:
+              'Custom printed or acrylic name sign displayed cleanly on the backdrop or easel.',
+          },
+          {
+            label: 'Parents and elder seating',
+            detail: 'Cushioned sofa or traditional seating positioned beside the cradle.',
+          },
+          {
+            label: 'Doorway mango-leaf toran',
+            detail: 'Fresh mango leaves and marigold strings at the home or hall entrance.',
+          },
+        ],
+        packages: [
+          {
+            name: 'Home Cradle & Backdrop',
+            priceLabel: 'From ₹5,000',
+            inclusions: [
+              'Floral cradle garland styling',
+              '6×6 ft or 8×8 ft marigold and jasmine backdrop',
+              'Zero-mark freestanding frame',
+              'Early-morning setup before muhurtham',
+            ],
+          },
+          {
+            name: 'Apartment Clubhouse Namakarana',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: [
+              '10×8 ft floral and drape stage backdrop',
+              'Cradle florals and baby name easel',
+              'Parents sofa framing',
+              'Doorway floral toran and cleanup',
+            ],
+          },
+          {
+            name: 'Mantapa or Hall Naming Stage',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: [
+              '12×8 ft+ traditional floral stage',
+              'Full cradle canopy and brass stands',
+              'Hall entrance arch and walkway florals',
+              'Early-morning crew load-in and strike',
+            ],
+          },
+        ],
+        recentSetup: {
+          areaAndDate: 'HSR Layout · July 2025',
+          summary:
+            'In July 2025, we styled a naming ceremony backdrop in HSR Layout with fresh marigold and floral cradle accents for an indoor family function.',
+        },
+        bookingSteps: [
+          'Send your Namakarana date, muhurtham time, and cradle or room photo on WhatsApp.',
+          'Choose your floral style and confirm the fixed quote on WhatsApp.',
+          'Our crew arrives early in the morning so everything is ready before rituals start.',
+        ],
+      },
       faqs: [
         {
           question: 'How much does naming ceremony decoration cost in Bangalore?',
           answer:
-            'Naming ceremony (Namakarana) and cradle decoration in Bangalore starts from ₹5,000 for an apartment-friendly backdrop and fresh floral cradle styling, scaling with stage width and flower density.',
+            'Home Namakarana and cradle setups start from ₹5,000. Clubhouse and mantapa stages with custom name boards and entrance arches cost more depending on size.',
         },
         {
-          question: 'Can you finish the decoration early in the morning for a Namakarana muhurat?',
+          question: 'Do you bring the cradle or decorate our family cradle?',
           answer:
-            'Yes. We regularly complete home naming ceremony installations by 7:00–8:30 AM across Bangalore so everything is ready before the priest and elders arrive.',
+            'We decorate your family wooden, cane, or brass cradle with baby-safe fresh flowers and soft ribbons. Tell us the cradle size when you message.',
         },
         {
-          question: 'Do you decorate both wooden cradles and modern baby bassinets?',
+          question: 'Can you finish setup before an early-morning muhurtham?',
           answer:
-            'Yes. We use soft satin ribbons and non-marking clips tailored to traditional wooden cradles, brass cradles, or modern bassinets without scratching finishes.',
+            'Yes. We schedule early-morning arrival so the cradle and backdrop are ready before the puja begins.',
+        },
+        {
+          question: 'Are fresh flowers safe around a newborn?',
+          answer:
+            'We keep heavy floral garlands on the outer frame and use soft, thorn-free petals and jasmine strings away from the baby.',
         },
       ],
     },
-
     'reception-decoration': {
       slug: 'reception-decoration',
       title: 'Wedding Reception Stage Decoration Bangalore — From ₹5,000',
@@ -3642,170 +3192,110 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         'Shukrana decoration in Bangalore from ₹5,000. Home prayer backdrops with fresh roses, jasmine and soft fabric drapes. 4.9★ (82 Google reviews). Free quote.',
       serviceType: 'Shukrana decoration',
       ogImage: HERO_IMAGES.engagement,
-      eyebrow: 'Shukrana · Home Prayer & Gathering · Bangalore',
-      headline: 'Shukrana Decoration in Bangalore',
-      subheadline:
-        'Graceful floral focal walls, fragrant white jasmine & rose urlis, and warm fairy lighting designed respectfully for family Shukrana prayers and celebratory dinners.',
-      storyTitle: 'Calm, dignified beauty for thanksgiving gatherings',
-      storyParagraphs: [
-        'A Shukrana gathering centres around gratitude, dua, and warm family hospitality. Rather than loud party props, we create serene ivory, cream, and botanical backdrops that elevate your living room while keeping prayer and elder seating unobstructed.',
-        'Every setup uses apartment-safe, zero-drill frames and fresh blooms styled on time across Bangalore.',
-      ],
-      highlights: [
-        {
-          title: 'Serene prayer focal backdrops',
-          description:
-            'Soft ivory drapes, white roses, and greenery that frame family gatherings gracefully.',
-        },
-        {
-          title: 'Fragrant jasmine & brass urlis',
-          description:
-            'Low floral centerpieces and rose-petal bowls placed cleanly away from walkways.',
-        },
-        {
-          title: 'Dining & dessert table accents',
-          description: 'Subtle floral runners and warm candlelight for post-dua family meals.',
-        },
-        {
-          title: 'Apartment-safe installation',
-          description: 'Freestanding frames with zero wall marks and quiet, punctual execution.',
-        },
-      ],
-      gallery: [
-        img('engagement', 0, 'Serene ivory and floral backdrop for home Shukrana in Bangalore'),
-        img('wedding', 0, 'Fresh white floral framing suited for Shukrana family gatherings'),
-        img('haldi', 1, 'Traditional brass urli floral bowls for welcoming entrances'),
-      ],
-      trustSignals: ['From ₹5,000 setups', 'Respectful & serene', '4.9★ · 82 Google reviews'],
-      waPrefill:
-        'Hi We Decor! I need Shukrana decoration at home in Bangalore. Date: _____. Area: _____.',
-      whyChooseUsEyebrow: 'Why families trust us for Shukrana',
-      whyChoose: [
-        {
-          title: 'Dignified aesthetics',
-          text: 'Subtle ivory, sage, and pearl florals that honour the spiritual mood of a Shukrana.',
-        },
-        {
-          title: 'Clear floor seating',
-          text: 'Slim backdrop footprints preserve generous floor and sofa space for elders and guests.',
-        },
-        {
-          title: 'Punctual & tidy',
-          text: 'Installed cleanly ahead of prayer timing and removed quietly afterward.',
-        },
-      ],
-      styles: [
-        {
-          title: 'Ivory & Jasmine Serenity',
-          description: 'Cream drapes, fresh jasmine strings, and white rose accents.',
-        },
-        {
-          title: 'Emerald & Gold Subtle Frame',
-          description: 'Rich green foliage with warm fairy lights and brass urli bowls.',
-        },
-        {
-          title: 'Pastel Floral & Dining Runner',
-          description: 'Coordinated living-room backdrop plus dining table florals.',
-        },
-        {
-          title: 'Parda & Partition Styling',
-          description: 'Tasteful draped partitions with floral tie-backs when requested.',
-        },
-      ],
-      idealOccasions: [
-        'Home Shukrana dua & dinner',
-        'Post-Nikah / post-Umrah family welcome',
-        'Intimate Milad & blessing gatherings',
-        'New-home thanksgiving dinners',
-      ],
-      included: [
-        'Focal backdrop frame & drapes',
-        'Fresh white rose & jasmine florals',
-        'Warm fairy lighting',
-        'On-time install & teardown',
-      ],
-      howWeCustomize: [
-        {
-          title: 'Room & seating plan',
-          description: 'Share your living room layout so we keep dua and dining flow seamless.',
-        },
-        {
-          title: 'Parda / partition needs',
-          description: 'Optional matching fabric partitions if hosting separate seating.',
-        },
-      ],
-      popularDecorationOptions: [
-        {
-          title: 'Living-room Shukrana focal frame',
-          description: 'Complete serene backdrop, lighting, and entrance urli from ₹5,000.',
-        },
-        {
-          title: 'Full home + dining floral styling',
-          description: 'Includes backdrop, doorway florals, and dining table runners.',
-        },
-      ],
-      suitableVenues: [
-        'Apartments & flats',
-        'Independent homes',
-        'Community halls',
-        'Private dining spaces',
-      ],
-      optionalAddOns: [
-        'Parda partition drapes',
-        'Dining table floral runners',
-        'Extra brass urlis',
-      ],
-      budgetConsiderations: {
-        intro: 'Home Shukrana setups start from ₹5,000 across Bangalore.',
-        points: [
-          {
-            title: 'Fresh jasmine & rose density',
-            description: 'Full-width floral walls scale above focused backdrop accents.',
-          },
-        ],
-      },
-      bookingProcess: [
-        {
-          step: 'Share room photo',
-          detail: 'Send your date, Bangalore area, and living-room photo.',
-        },
-        {
-          step: 'Pick ivory or pastel look',
-          detail: 'Confirm layout and any partition or dining accents.',
-        },
-        { step: 'Clean setup', detail: 'Finished 60–90 minutes prior to guests arriving.' },
-      ],
-      setupTimeline: [
-        { step: 'Setup', detail: '60–90 minutes before gathering start.' },
-        { step: 'Teardown', detail: 'Same night or next morning per family preference.' },
-      ],
-      themes: [
-        {
-          name: 'Pearl & Jasmine',
-          description: 'Crisp ivory drapes with fragrant jasmine garlands.',
-        },
-        { name: 'Sage & Cream', description: 'Botanical greenery with soft cream roses.' },
-      ],
-      areasIntro:
-        'Serving homes across Frazer Town, Benson Town, RT Nagar, Jayanagar, HSR & all Bangalore.',
       relatedHrefs: [
         '/services/nikah-decoration',
-        '/services/valima-decoration',
-        '/services/home-decoration',
+        '/services/baat-pakki-decoration',
         '/services/floral-decoration',
+        '/services/home-decoration',
       ],
-      ctaBody:
-        'Send your Shukrana date and living-room photo on WhatsApp for a calm, custom ₹5,000+ plan.',
+      eyebrow: 'Shukrana · Home prayer gathering · Bangalore',
+      headline: 'Shukrana Decoration in Bangalore',
+      subheadline:
+        'Soft fabric drapes, fresh rose and jasmine backdrops, and tidy home seating for Shukrana prayer gatherings.',
+      storyTitle: 'Shukrana home setups',
+      storyParagraphs: [],
+      highlights: [],
+      gallery: [],
+      trustSignals: ['From ₹5,000', '4.9★ · 82 Google reviews'],
+      waPrefill:
+        "Hi We Decor! I'm planning a Shukrana prayer gathering at home in Bangalore. Date: _____. Locality: _____.",
+      compact: {
+        galleryOrder: [
+          'mehndi/mehndi-bengaluru-2026-05-18-1.webp',
+          'mehndi/mehndi-bengaluru-2026-05-18-2.webp',
+          'mehndi/mehndi-bengaluru-2026-05-18-3.webp',
+          'haldi/haldi-ulsoor-2025-08-16-3.webp',
+          'haldi/haldi-ulsoor-2025-08-16-4.webp',
+          'mehndi/mehndi-bengaluru-2025-12-26-1.webp',
+          'mehndi/mehndi-bengaluru-2025-12-26-2.webp',
+        ],
+        whatWeSetUp: [
+          {
+            label: 'Soft draped focal wall',
+            detail:
+              '6×6 ft or 8×8 ft ivory, white, or pastel sheer drapes sized for your living room.',
+          },
+          {
+            label: 'Fresh floral header',
+            detail:
+              'Roses, chrysanthemums, and jasmine garlands along the top frame and side tie-backs.',
+          },
+          {
+            label: 'Compact family seating',
+            detail: 'Cleanly framed sofa or floor rug area without blocking prayer space.',
+          },
+          {
+            label: 'Warm ambient lighting',
+            detail: 'Soft fairy lights or warm LED spots for calm evening gatherings.',
+          },
+          {
+            label: 'Zero-mark home stands',
+            detail: 'Freestanding frames that fold flat for apartment lifts and staircases.',
+          },
+        ],
+        packages: [
+          {
+            name: 'Living-Room Shukrana Backdrop',
+            priceLabel: 'From ₹5,000',
+            inclusions: [
+              '8×8 ft white or pastel sheer drape backdrop',
+              'Fresh rose and chrysanthemum header',
+              'Matching side floral tie-backs',
+              'Freestanding setup and teardown',
+            ],
+          },
+          {
+            name: 'Full Home Prayer & Dining Setup',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: [
+              '10×8 ft floral and drape backdrop',
+              'Entryway floral welcome bunch',
+              'Warm fairy lighting',
+              'Dining or sweet-tray table accents',
+            ],
+          },
+        ],
+        recentSetup: {
+          areaAndDate: 'A setup we built · Bengaluru · May 2026',
+          summary:
+            'In May 2026, we built an indoor backdrop in Bengaluru with white and lavender sheer drapes, a white-and-purple chrysanthemum header, matching side tie-backs, and a patterned floor rug.',
+        },
+        bookingSteps: [
+          'Send a photo of your living room and your Shukrana date on WhatsApp.',
+          'Choose your drape colour and floral density, and confirm the fixed quote on WhatsApp.',
+          'We set up quietly in 90 minutes before family arrives and clear up as scheduled.',
+        ],
+      },
       faqs: [
         {
-          question: 'How much does home Shukrana decoration cost in Bangalore?',
+          question: 'How much does Shukrana home decoration cost in Bangalore?',
           answer:
-            'Home Shukrana decoration starts from ₹5,000 across Bangalore for a serene ivory/floral focal backdrop, warm lighting, and teardown.',
+            'Home Shukrana backdrops start from ₹5,000 for sheer drapes, a fresh floral header, and side tie-backs. Adding entrance florals or extra room accents is quoted based on space.',
         },
         {
-          question: 'Can you provide matching parda partitions and dining florals?',
+          question: 'Can you keep the setup understated for a home prayer?',
           answer:
-            'Yes. We can add coordinated fabric partitions and fresh floral dining table runners tailored to your home layout.',
+            'Yes. We focus on clean white, ivory, or soft pastel drapes with fresh roses and jasmine, avoiding loud neon signs or heavy props.',
+        },
+        {
+          question: 'Do you set up in older homes or apartments without lifts?',
+          answer:
+            'Yes. Our frames fold flat and are carried up by hand without touching walls or ceilings.',
+        },
+        {
+          question: 'How much notice do you need for a home Shukrana?',
+          answer:
+            '2 to 4 days is usually enough for a home setup, and next-day slots are often open.',
         },
       ],
     },

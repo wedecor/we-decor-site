@@ -71,7 +71,6 @@ describe('portfolio manifest (work-images.ts)', () => {
       'mehndi-decoration',
       'bridal-shower-decoration',
       'housewarming-decoration',
-      'shukrana-decoration',
       'half-saree-decoration',
       'bridal-entry-decoration',
       'flower-garlands-bouquets',
