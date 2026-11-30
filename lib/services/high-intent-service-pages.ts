@@ -169,15 +169,66 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
     },
     'balloon-decoration': {
       slug: 'balloon-decoration',
+      compact: {
+        whatWeSetUp: [
+          {
+            label: 'Organic balloon arch',
+            detail: 'Mixed-size balloon garland over a door or backdrop.',
+          },
+          {
+            label: 'Balloon ring backdrop',
+            detail: 'Circular frame covered in balloons, 6 ft to 8 ft.',
+          },
+          {
+            label: 'Garlands for stairs and doors',
+            detail: 'Balloon strings along railings and doorways.',
+          },
+          { label: 'Foil letters and numbers', detail: 'Names, ages or short messages.' },
+          { label: 'Freestanding frames', detail: 'No nails or tape on your walls.' },
+        ],
+        packages: [
+          {
+            name: 'Balloon Garland',
+            priceLabel: 'From ₹3,000',
+            inclusions: ['Balloon garland backdrop', 'Foil letters', 'Setup and teardown'],
+          },
+          {
+            name: 'Full Balloon Backdrop',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: [
+              'Ring or arch backdrop',
+              'Floor balloon bunches',
+              'Neon or name board',
+              'Entry balloons',
+            ],
+          },
+        ],
+        recentSetup: {
+          areaAndDate: 'Ulsoor · October 2025',
+          summary:
+            'In October 2025, we set up a circular balloon ring in red and metallic gold in Ulsoor, with a small neon sign at the centre.',
+        },
+        bookingSteps: [
+          'Send the date, area and your colours on WhatsApp.',
+          'Pick the arch or ring design and confirm the fixed quote on WhatsApp.',
+          'We set up before guests arrive and clear up after.',
+        ],
+        galleryOrder: [
+          'bridal-shower/bridal-shower-ulsoor-2025-10-11-1.webp',
+          'bridal-shower/bridal-shower-bengaluru-2026-04-04-1.webp',
+          'birthday/birthday-bengaluru-2025-07-23-1.webp',
+          'birthday/birthday-bengaluru-2025-06-16-1.webp',
+        ],
+      },
       title: 'Balloon Decoration in Bangalore — From ₹3,000',
       description:
         'Balloon decoration in Bangalore from ₹3,000 — organic arches, ring backdrops & home or clubhouse party setups. 4.9★ (82 Google reviews). Free quote.',
       serviceType: 'Balloon decoration',
       ogImage: SERVICE_IMAGES.tentBalloon,
       eyebrow: 'Balloon styling · Bangalore',
-      headline: 'Balloon Decoration in Bangalore — Arches, Garlands & Backdrops',
+      headline: 'Balloon Decoration in Bangalore — Arches, Rings & Garlands',
       subheadline:
-        'Organic balloon arches, double-stuffed pastel garlands, and custom backdrop setups with sturdy freestanding frames and zero drill work.',
+        'Balloon arches, ring backdrops and garlands for birthdays, bridal showers and home parties, on freestanding frames with no wall drilling.',
       storyTitle: 'Measure the wall before choosing the colours',
       storyParagraphs: [
         'A balloon setup looks best when its proportions suit the room. We check the usable wall, ceiling height, lift access and whether the venue permits fixtures before recommending an arch, garland or freestanding photo zone.',
@@ -430,11 +481,6 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
           answer:
             'Only after reviewing sun, wind and shade. Outdoor builds are weighted and completed close to the event; in exposed spaces we may recommend a smaller, more stable arrangement.',
         },
-        {
-          question: 'Do you need our society rules before coming?',
-          answer:
-            'Please share rules on vendor entry, wall fixtures and setup timing. We plan around them and favour removable, freestanding construction where policies are strict.',
-        },
       ],
     },
 
@@ -553,15 +599,68 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
     },
     'anniversary-decoration': {
       slug: 'anniversary-decoration',
+      compact: {
+        whatWeSetUp: [
+          {
+            label: 'Milestone backdrop',
+            detail: 'Floral arch with a printed panel for the names or years.',
+          },
+          { label: 'Couple seating', detail: 'Cane bench or sofa in front of the backdrop.' },
+          {
+            label: 'Floral photo frame',
+            detail: 'Large frame covered in flowers for family photos.',
+          },
+          { label: 'Cake table', detail: 'Styled table with flowers for the cake cutting.' },
+          {
+            label: 'Room surprise',
+            detail: 'Bedroom or dinner-corner décor, if you want it private.',
+          },
+        ],
+        packages: [
+          {
+            name: 'Home Anniversary Backdrop',
+            priceLabel: 'From ₹5,000',
+            inclusions: ['Floral arch with name panel', 'Couple seating', 'Setup and teardown'],
+          },
+          {
+            name: '25th or 50th Party',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: [
+              'Milestone stage backdrop',
+              'Floral photo frame',
+              'Cake table styling',
+              'Entry flowers',
+            ],
+          },
+        ],
+        recentSetup: {
+          areaAndDate: 'Puttenahalli · March 2026',
+          summary:
+            'In March 2026, we set up a 50th wedding anniversary backdrop in Puttenahalli with a pink-and-white floral arch, a printed "50th Marriage Anniversary" panel and a cane bench for the couple.',
+        },
+        bookingSteps: [
+          'Send the date, venue and the names or years on WhatsApp.',
+          'Pick the design and confirm the fixed quote on WhatsApp.',
+          'We set up before guests arrive and clear up after.',
+        ],
+        galleryOrder: [
+          'anniversary/anniversary-puttenahalli-2026-03-11-2.webp',
+          'anniversary/anniversary-puttenahalli-2026-03-11-1.webp',
+          'anniversary/anniversary-puttenahalli-2026-03-11-3.webp',
+          'anniversary/anniversary-puttenahalli-2026-03-11-4.webp',
+          'anniversary/anniversary-jayanagar-2026-07-12-2.webp',
+          'anniversary/anniversary-jayanagar-2026-07-12-3.webp',
+        ],
+      },
       title: 'Anniversary Decoration in Bangalore — From ₹5,000',
       description:
         'Anniversary decoration in Bangalore from ₹5,000 — romantic room surprises, cabana setups, floral backdrops & milestone party decor. 4.9★ rated.',
       serviceType: 'Anniversary decoration',
       ogImage: SERVICE_IMAGES.roomDecor,
       eyebrow: 'Anniversary celebrations · Bangalore',
-      headline: 'Anniversary Decoration in Bangalore — Romantic Home & Venue Setups',
+      headline: 'Anniversary Decoration in Bangalore',
       subheadline:
-        'Fairy lights, subtle florals, custom message signage, and candlelit ambiance for intimate dinner corners, bedrooms, and terraces in Bangalore.',
+        'Milestone backdrops, floral photo frames, couple seating and room surprises for 25th, 50th and every anniversary in between.',
       storyTitle: 'The logistics behind a quiet reveal',
       storyParagraphs: [
         'An anniversary surprise works when the timing is invisible. We confirm when your partner will be out, how the team can enter, and where the first reveal should happen before we choose flowers, lights or a memory display.',
@@ -808,25 +907,82 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
           answer:
             'For a larger milestone, we can create a guest-facing backdrop, couple seating, entrance touch and table details. Materials and timing are scoped after venue access is confirmed.',
         },
-        {
-          question: 'Are real candles included?',
-          answer:
-            'We normally use LED candles in homes and apartment venues. Real flame is considered only where the venue permits it and the host approves a safe placement.',
-        },
       ],
     },
 
     'proposal-decoration': {
       slug: 'proposal-decoration',
+      compact: {
+        whatWeSetUp: [
+          { label: 'Heart arch', detail: '6 ft to 8 ft heart frame covered in fresh roses.' },
+          { label: 'Marry Me sign', detail: 'Neon or marquee light letters.' },
+          { label: 'Rose petal path', detail: 'Petals and carpet leading to the spot.' },
+          {
+            label: 'Candles and fairy lights',
+            detail: 'Pillar candles and warm lights around the setup.',
+          },
+          {
+            label: 'Ring moment spot',
+            detail: 'A clear spot in front of the arch for the question and photos.',
+          },
+        ],
+        packages: [
+          {
+            name: 'Home or Terrace Proposal',
+            priceLabel: 'From ₹5,000',
+            inclusions: [
+              'Marry Me sign',
+              'Petal path',
+              'Candles and fairy lights',
+              'Setup and teardown',
+            ],
+          },
+          {
+            name: 'Rooftop Heart Arch',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: ['Rose heart arch', 'Marry Me sign', 'Red carpet with petals', 'Candles'],
+          },
+          {
+            name: 'Full Surprise Reveal',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: [
+              'Heart arch and tent',
+              'Photo-ready lighting',
+              'Coordination with your timing',
+              'Quiet removal after',
+            ],
+          },
+        ],
+        recentSetup: {
+          areaAndDate: 'Ashok Nagar · April 2026',
+          summary:
+            'In April 2026, we set up a rooftop proposal in Ashok Nagar with a tall heart-shaped arch of pink and white roses, flowers at its base and pillar candles across the floor.',
+        },
+        bookingSteps: [
+          'Send the date, venue and how you plan the surprise on WhatsApp.',
+          'Pick the setup and confirm the fixed quote on WhatsApp.',
+          'We finish before you arrive and stay out of sight.',
+        ],
+        galleryOrder: [
+          'proposal/proposal-ashok-nagar-2026-04-10-1.webp',
+          'proposal/proposal-bengaluru-2025-09-11-1.webp',
+          'proposal/proposal-bengaluru-2025-09-13-1.webp',
+          'proposal/proposal-bengaluru-2025-12-13-1.webp',
+          'proposal/proposal-electronic-city-2025-10-15-1.webp',
+          '/work/proposal/marry-me-neon-proposal-decoration-bangalore.webp',
+          '/work/proposal/candlelight-rooftop-proposal-setup-bangalore.webp',
+          '/work/proposal/romantic-terrace-proposal-cabana-bangalore.webp',
+        ],
+      },
       title: 'Proposal Decoration in Bangalore — From ₹5,000',
       description:
         'Romantic proposal decoration in Bangalore from ₹5,000 — Marry Me neon backdrops, fairy-lit cabanas, rose pathways & terrace surprises. 4.9★ rated.',
       serviceType: 'Proposal decoration',
       ogImage: SERVICE_IMAGES.engagement,
       eyebrow: 'Proposal planning · Bangalore',
-      headline: 'Romantic Proposal Decoration in Bangalore — Marry Me Setups',
+      headline: 'Proposal Decoration in Bangalore — Marry Me Setups',
       subheadline:
-        'Fairy-lit cabana tents, red carpet petals, marquee light letters, and secret reveals on private rooftops, terraces, and living rooms.',
+        'Rose heart arches, Marry Me signs, petal paths and candles for rooftops, terraces and living rooms across Bengaluru.',
       storyTitle: 'Plan the reveal before the petals',
       storyParagraphs: [
         'A proposal setup has one job: make room for the question and the reaction. We confirm the entrance route, the exact moment you want to reveal the décor, and a clear camera position before placing the focal frame.',
@@ -1074,11 +1230,6 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
           answer:
             'A small focal corner with lighting and selected petals can create a private moment. We prioritise the proposal and photo angle instead of adding décor that guests will barely see.',
         },
-        {
-          question: 'Can family join after the proposal?',
-          answer:
-            'Yes. Tell us how many people are arriving and where they can wait. We can keep a separate reveal area clear so the couple still has a private first moment.',
-        },
       ],
     },
 
@@ -1198,15 +1349,63 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
     },
     'floral-decoration': {
       slug: 'floral-decoration',
+      compact: {
+        whatWeSetUp: [
+          {
+            label: 'Floral backdrop',
+            detail: 'Flower header and side bunches over drapes, 8 ft to 16 ft.',
+          },
+          {
+            label: 'Marigold strings',
+            detail: 'Hanging marigold and jasmine strings for traditional setups.',
+          },
+          { label: 'Entrance arch', detail: 'Full floral arch over a door or gate.' },
+          { label: 'Flower walls', detail: 'Dense white or mixed flower panels.' },
+          { label: 'Fresh sourcing', detail: 'Flowers bought the same morning.' },
+        ],
+        packages: [
+          {
+            name: 'Floral Backdrop',
+            priceLabel: 'From ₹5,000',
+            inclusions: [
+              '8×8 ft drape and flower backdrop',
+              'Side flower bunches',
+              'Setup and teardown',
+            ],
+          },
+          {
+            name: 'Stage or Entrance Florals',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: ['Full floral arch or stage', 'Flower strings', 'Entrance flowers'],
+          },
+        ],
+        recentSetup: {
+          areaAndDate: 'Bengaluru · May 2026',
+          summary:
+            'In May 2026, we built a wedding backdrop with a dense header of white and cream flowers above sheer white drapes, with matching flower bunches at the base.',
+        },
+        bookingSteps: [
+          'Send the date, venue and the look you want on WhatsApp.',
+          'Pick flowers and colours, and confirm the fixed quote on WhatsApp.',
+          'We set up with fresh flowers on the day and clear up after.',
+        ],
+        galleryOrder: [
+          'wedding/wedding-bengaluru-2026-05-24-2.webp',
+          'haldi/haldi-bengaluru-2025-08-25-1.webp',
+          'wedding-church/wedding-church-shanti-nagar-2025-12-14-2.webp',
+          'engagement/engagement-domlur-2025-08-18-1.webp',
+          'haldi/haldi-jayanagar-2025-11-30-1.webp',
+        ],
+      },
       title: 'Flower Decoration in Bangalore — From ₹5,000',
       description:
         'Fresh flower decoration in Bangalore from ₹5,000 — marigold, jasmine & rose backdrops for weddings, haldi, poojas & stages. 4.9★ (82 reviews).',
       serviceType: 'Floral decoration',
       ogImage: SERVICE_IMAGES.haldi,
       eyebrow: 'Fresh flowers · Bangalore',
-      headline: 'Fresh Floral Decoration in Bangalore — Temple, Stage & Home Florals',
+      headline: 'Flower Decoration in Bangalore — Fresh Floral Backdrops',
       subheadline:
-        'Fresh marigold strings, tuberoses, jasmine torans, and premium Dutch roses sourced fresh on event morning for weddings, pujas, and stages.',
+        'Fresh marigold, rose and jasmine backdrops, arches and strings for weddings, Haldi, poojas and stages, bought fresh on the event morning.',
       storyTitle: 'Choose flowers with the venue and weather in mind',
       storyParagraphs: [
         'Flowers behave differently in sun, traffic and air-conditioned halls. We start with the event time and venue conditions, then recommend varieties and placement that make sense for the duration rather than promising a one-size-fits-all design.',
@@ -1454,16 +1653,51 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
           answer:
             'Premium plans use larger floral coverage, more specialised stems and more on-site finishing. The exact species and density are documented so the final look is transparent.',
         },
-        {
-          question: 'Can you reduce fragrance near guests?',
-          answer:
-            'Yes. Tell us about sensitivities and we can avoid strongly scented varieties around seating, food and enclosed rooms.',
-        },
       ],
     },
 
     'terrace-decoration': {
       slug: 'terrace-decoration',
+      compact: {
+        whatWeSetUp: [
+          {
+            label: 'Weighted backdrop frame',
+            detail: 'Stands with weights so backdrops hold in the wind.',
+          },
+          { label: 'Fairy-light canopy', detail: 'String lights across the terrace.' },
+          { label: 'Tent or cabana', detail: 'Drape tent for proposals or small dinners.' },
+          { label: 'Low seating', detail: 'Cushions, rugs and low tables.' },
+          { label: 'Petal paths and candles', detail: 'For proposals and romantic dinners.' },
+        ],
+        packages: [
+          {
+            name: 'Terrace Backdrop',
+            priceLabel: 'From ₹5,000',
+            inclusions: ['Weighted backdrop frame', 'Fairy lights', 'Setup and teardown'],
+          },
+          {
+            name: 'Rooftop Party or Proposal',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: ['Tent or heart arch', 'Light canopy', 'Low seating', 'Candles and petals'],
+          },
+        ],
+        recentSetup: {
+          areaAndDate: 'Bengaluru · February 2023',
+          summary:
+            'In February 2023, we set up a rooftop with a white drape tent, "Marry Me" light letters and a rose-petal path lined with candles.',
+        },
+        bookingSteps: [
+          'Send the date, area and a photo of the terrace on WhatsApp.',
+          'Pick the setup and confirm the fixed quote on WhatsApp.',
+          'We set up before sunset and clear up after.',
+        ],
+        galleryOrder: [
+          'proposal/proposal-ashok-nagar-2026-04-10-2.webp',
+          '/work/proposal/candlelight-rooftop-proposal-setup-bangalore.webp',
+          'proposal/proposal-ashok-nagar-2026-04-10-3.webp',
+          '/work/proposal/romantic-terrace-proposal-cabana-bangalore.webp',
+        ],
+      },
       title: 'Terrace & Rooftop Decoration in Bangalore — From ₹5,000',
       description:
         'Terrace and rooftop decoration in Bangalore from ₹5,000 — fairy-lit canopies, haldi setups, birthday parties & romantic proposals. 4.9★ rated.',
@@ -1472,7 +1706,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       eyebrow: 'Rooftop hosting · Bangalore',
       headline: 'Terrace & Rooftop Party Decoration in Bangalore',
       subheadline:
-        'Wind-anchored backdrop frames, festoon fairy light canopies, and cozy low seating for sunset parties and rooftop celebrations.',
+        'Weighted backdrop frames, fairy-light canopies, tents and low seating for terrace parties, proposals and rooftop functions.',
       storyTitle: 'Outdoor atmosphere begins with safety checks',
       storyParagraphs: [
         'Before selecting lights or drapes, we review railings, open edges, wind exposure, socket locations and the available indoor fallback. Those details decide whether a canopy, low tables or a compact focal zone is appropriate.',
@@ -1719,16 +1953,43 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
           answer:
             'Premium plans can include a defined dining area, lounge corner, photo frame and coordinated lighting. Final scope depends on measurements, building permissions and weather backup.',
         },
-        {
-          question: 'Do you need society approval or power details?',
-          answer:
-            'Usually yes. Please confirm vendor entry, sound limits, socket access and the allowed teardown time before we lock the design.',
-        },
       ],
     },
 
     'car-decoration': {
       slug: 'car-decoration',
+      compact: {
+        whatWeSetUp: [
+          { label: 'Bonnet bouquet', detail: 'Fresh roses on a paint-safe suction base.' },
+          { label: 'Satin ribbons', detail: 'Ribbons drawn across the bonnet from the mirrors.' },
+          { label: 'Door handle bows', detail: 'Small bows or flowers on each handle.' },
+          { label: 'Rear flowers', detail: 'Flowers on the boot or rear window.' },
+          { label: 'Doorstep styling', detail: 'We come to your home or venue.' },
+        ],
+        packages: [
+          {
+            name: 'Classic Car Flowers',
+            priceLabel: 'From ₹2,500',
+            inclusions: ['Bonnet rose bouquet', 'Satin ribbons', 'Door bows'],
+          },
+          {
+            name: 'Full Floral Car',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: ['Bonnet and roof flowers', 'Rear flowers', 'Ribbons and bows'],
+          },
+        ],
+        recentSetup: {
+          areaAndDate: 'Bengaluru · February 2026',
+          summary:
+            'In February 2026, we decorated a white car with a fresh red rose bouquet on the bonnet and red satin ribbons drawn across from the mirrors.',
+        },
+        bookingSteps: [
+          'Send the date, pickup address and car model on WhatsApp.',
+          'Pick the design and confirm the fixed quote on WhatsApp.',
+          'We decorate the car at your doorstep before departure.',
+        ],
+        galleryOrder: ['/work/car/wedding-car-floral-decoration-bangalore.webp'],
+      },
       title: 'Wedding Car Decoration in Bangalore — From ₹2,500',
       description:
         'Wedding car decoration in Bangalore from ₹2,500. Paint-safe fresh rose bonnets, handle ribbons and vidai car styling across Bengaluru. 4.9★ (82 Google reviews).',
@@ -1737,7 +1998,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       eyebrow: 'Wedding car styling · Bangalore',
       headline: 'Wedding Car Decoration in Bangalore — Paint-Safe Floral Styling',
       subheadline:
-        'Silicone suction cups, scratch-free satin ribbons, and highway-speed floral cascades styled at your doorstep anywhere in Bangalore.',
+        'Fresh rose bonnet bouquets, satin ribbons and door bows, fixed with paint-safe suction mounts and styled at your doorstep.',
       storyTitle: 'Secure the details before the drive begins',
       storyParagraphs: [
         'A wedding car has to travel, not just pose for a photo. We consider hood shape, sensors, lights, number plates and the route before selecting secure, paint-safe placement for flowers and ribbons.',
@@ -1988,11 +2249,6 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
           answer:
             'Premium options can include fuller fresh-floral coverage and coordinated styling for multiple vehicles. We confirm safe placement and materials for each vehicle separately.',
         },
-        {
-          question: 'Can you match the car to our wedding stage colours?',
-          answer:
-            'Yes. Send the stage palette or invitation reference and we will propose flowers and ribbons that connect the arrival look to the celebration.',
-        },
       ],
     },
 
@@ -2113,15 +2369,63 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
     },
     'reception-decoration': {
       slug: 'reception-decoration',
-      title: 'Wedding Reception Stage Decoration Bangalore — From ₹5,000',
+      compact: {
+        whatWeSetUp: [
+          { label: 'Couple stage', detail: 'Floral frame with drapes, 12 ft to 24 ft wide.' },
+          { label: 'Couple sofa', detail: 'Carved or tufted sofa under the main frame.' },
+          {
+            label: 'Chandeliers and lighting',
+            detail: 'Hanging chandeliers and warm stage lights.',
+          },
+          { label: 'Stage-front flowers', detail: 'Flower clusters along the stage edge.' },
+          { label: 'Entrance arch', detail: 'Floral arch at the hall entry.' },
+        ],
+        packages: [
+          {
+            name: 'Reception Backdrop',
+            priceLabel: 'From ₹5,000',
+            inclusions: [
+              '8×8 ft floral and drape backdrop',
+              'Couple seating',
+              'Warm lighting',
+              'Setup and teardown',
+            ],
+          },
+          {
+            name: 'Banquet Reception Stage',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: ['16 ft floral stage', 'Couple sofa', 'Chandeliers', 'Entrance arch'],
+          },
+        ],
+        recentSetup: {
+          areaAndDate: 'RT Nagar · January 2026',
+          summary:
+            'In January 2026, we built a reception stage in RT Nagar with pink and white drapes, a rose-covered frame on both sides and a carved gold-and-cream couple sofa.',
+        },
+        bookingSteps: [
+          'Send the date, hall name and stage size on WhatsApp.',
+          'Pick the design and confirm the fixed quote on WhatsApp.',
+          'Our crew sets up 3 to 4 hours before the reception and clears up after.',
+        ],
+        galleryOrder: [
+          'wedding/wedding-rt-nagar-2026-01-24-1.webp',
+          'reception/reception-bengaluru-2025-09-26-4.webp',
+          'reception/reception-bengaluru-2026-03-01-4.webp',
+          'reception/reception-nagarbhavi-2025-10-02-2.webp',
+          'reception/reception-bengaluru-2025-09-26-2.webp',
+          'reception/reception-bengaluru-2026-03-01-2.webp',
+          'reception/reception-nagarbhavi-2025-10-02-3.webp',
+        ],
+      },
+      title: 'Reception Stage Decoration in Bangalore — From ₹5,000',
       description:
-        'Wedding reception stage decoration in Bangalore from ₹5,000 — grand couple backdrops, fresh floral arches, LED lighting & banquet entrance decor. 4.9★ rated.',
+        'Wedding reception stage decoration in Bangalore from ₹5,000. Couple stages, floral frames, chandeliers and entrance arches. 4.9★ (82 Google reviews).',
       serviceType: 'Wedding reception decoration',
       ogImage: SERVICE_IMAGES.engagement,
-      eyebrow: 'Wedding Reception · Stage & Hall · Bangalore',
-      headline: 'Wedding Reception Stage Decoration in Bangalore — From ₹5,000',
+      eyebrow: 'Wedding reception · Bangalore',
+      headline: 'Reception Stage Decoration in Bangalore',
       subheadline:
-        'Statement couple stages, cascading floral frames, warm ambient chandeliers, and welcoming banquet entrances engineered for evening wedding photography.',
+        'Couple stages, floral frames, chandeliers and entrance arches for banquet halls and hotels across Bengaluru.',
       storyTitle: 'Built for evening lighting, guest queues, and couple portraits',
       storyParagraphs: [
         'Unlike a morning muhurtham mandap, an evening wedding reception stage lives under chandelier illumination and DSLR camera flashes for four to five hours straight. We engineer backdrop width, matte drapery, floral height, and warm 3200K lighting so couple skin tones and attire stay rich without harsh white glare.',
@@ -2373,12 +2677,6 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
           answer:
             'We typically begin setup 3–5 hours before the reception start time and finish at least an hour ahead of couple pre-reception photography.',
         },
-        {
-          question:
-            'Do you handle open lawn and terrace receptions during Bangalore’s rainy season?',
-          answer:
-            'Yes. For outdoor resort lawns and clubhouses we use weighted truss frames and weather-secured florals, and work alongside your venue’s tent or covered backup plan.',
-        },
       ],
     },
 
@@ -2512,15 +2810,75 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
     },
     'mehndi-decoration': {
       slug: 'mehndi-decoration',
+      compact: {
+        whatWeSetUp: [
+          {
+            label: 'Colour drape backdrop',
+            detail: 'Orange, pink, yellow and green drapes, 8 ft to 12 ft.',
+          },
+          {
+            label: 'Flower header and strings',
+            detail: 'Fresh flowers along the top and hanging strings.',
+          },
+          {
+            label: 'Fairy lights and tassels',
+            detail: 'Warm lights and tassel strings over the drapes.',
+          },
+          { label: 'Bride seating', detail: 'Chair or low seat with cushions.' },
+          { label: 'Name or neon sign', detail: '"Mehndi" or name neon on request.' },
+        ],
+        packages: [
+          {
+            name: 'Home Mehndi Backdrop',
+            priceLabel: 'From ₹5,000',
+            inclusions: [
+              '8×8 ft colour drape backdrop',
+              'Flower header',
+              'Fairy lights',
+              'Setup and teardown',
+            ],
+          },
+          {
+            name: 'Terrace or Hall Mehndi',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: [
+              'Larger drape stage',
+              'Flower strings and tassels',
+              'Bride seating and floor cushions',
+              'Neon sign',
+            ],
+          },
+        ],
+        recentSetup: {
+          areaAndDate: 'Bengaluru · July 2026',
+          summary:
+            'In July 2026, we set up a Mehndi backdrop with orange, pink, yellow and red drapes, fairy lights, a fresh flower header and hanging tassel strings.',
+        },
+        bookingSteps: [
+          'Send the date, area and a photo of the space on WhatsApp.',
+          'Pick colours and confirm the fixed quote on WhatsApp.',
+          'We set up before the function and clear up after.',
+        ],
+        galleryOrder: [
+          'mehndi/mehndi-bengaluru-2026-07-27-1.webp',
+          'mehndi/mehndi-bengaluru-2025-11-27-2.webp',
+          'mehndi/mehndi-bengaluru-2026-08-14-1.webp',
+          'mehndi/mehndi-vijayanagar-2026-04-23-1.webp',
+          'mehndi/mehndi-bengaluru-2026-07-27-2.webp',
+          'mehndi/mehndi-bengaluru-2025-11-27-1.webp',
+          'mehndi/mehndi-bengaluru-2026-08-14-2.webp',
+          'mehndi/mehndi-vijayanagar-2026-04-23-2.webp',
+        ],
+      },
       title: 'Mehndi Decoration in Bangalore — From ₹5,000',
       description:
         'Mehndi ceremony decoration in Bangalore from ₹5,000 — marigold backdrops, colorful drapes, cushion seating & terrace setups across Bengaluru. 4.9★ rated.',
       serviceType: 'Mehndi decoration',
       ogImage: SERVICE_IMAGES.haldi,
       eyebrow: 'Mehndi · Sangeet · Home & Terrace · Bangalore',
-      headline: 'Mehndi Ceremony Decoration in Bangalore — Vibrant Setups from ₹5,000',
+      headline: 'Mehndi Decoration in Bangalore',
       subheadline:
-        'Colorful drape canopies, marigold & floral swings, comfortable low cushion seating, and terrace fairy lighting styled for relaxed afternoon and evening Mehndi functions.',
+        'Bright drape backdrops, fresh flower headers, fairy lights and low seating for Mehndi at home, on terraces and in halls.',
       storyTitle: 'Built for relaxed seating, music, and hours of henna',
       storyParagraphs: [
         'A Mehndi function runs for hours while guests chat, apply henna, and dance. Instead of stiff formal stages, we style vibrant floral backdrops with comfortable bridal seating, bolsters, and clear space for mehndi artists.',
@@ -2701,15 +3059,59 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
 
     'bridal-shower-decoration': {
       slug: 'bridal-shower-decoration',
+      compact: {
+        whatWeSetUp: [
+          { label: 'Balloon arch', detail: 'Arch in gold, white or pastel colours.' },
+          { label: 'Bride-to-Be neon', detail: 'Neon sign over the backdrop.' },
+          { label: 'Welcome board', detail: 'Printed board with the bride’s name.' },
+          { label: 'Seating', detail: 'Sofa or chairs for the bride and friends.' },
+          { label: 'Table styling', detail: 'Runner and flowers for brunch or dinner tables.' },
+        ],
+        packages: [
+          {
+            name: 'Home Bride-to-Be Setup',
+            priceLabel: 'From ₹5,000',
+            inclusions: ['Balloon or drape backdrop', 'Bride-to-Be neon', 'Setup and teardown'],
+          },
+          {
+            name: 'Hotel or Terrace Party',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: [
+              'Balloon arch and welcome board',
+              'Table runner and flowers',
+              'Seating area styling',
+            ],
+          },
+        ],
+        recentSetup: {
+          areaAndDate: 'Nagarbhavi · January 2026',
+          summary:
+            'In January 2026, we set up a bridal shower in Nagarbhavi with a "Bridal Shower" board showing a painted bride, framed by red and white roses.',
+        },
+        bookingSteps: [
+          'Send the date, venue and the bride’s name on WhatsApp.',
+          'Pick colours and confirm the fixed quote on WhatsApp.',
+          'We finish before the bride arrives and clear up after.',
+        ],
+        galleryOrder: [
+          'bridal-shower/bridal-shower-bengaluru-2026-04-04-1.webp',
+          'bridal-shower/bridal-shower-bengaluru-2026-08-04-1.webp',
+          'bridal-shower/bridal-shower-nagarbhavi-2026-01-17-1.webp',
+          'bridal-shower/bridal-shower-bengaluru-2026-01-25-1.webp',
+          'bridal-shower/bridal-shower-jp-nagar-2025-12-25-1.webp',
+          'bridal-shower/bridal-shower-bengaluru-2026-08-04-2.webp',
+          'bridal-shower/bridal-shower-ulsoor-2025-10-11-1.webp',
+        ],
+      },
       title: 'Bridal Shower Decoration in Bangalore — From ₹5,000',
       description:
         'Bridal shower, Bride-to-Be & bachelorette decoration in Bangalore from ₹5,000 — pastel balloon arches, neon signage, room & terrace setups. 4.9★ rated.',
       serviceType: 'Bridal shower decoration',
       ogImage: SERVICE_IMAGES.roomDecor,
       eyebrow: 'Bridal Shower · Bride-to-Be · Bachelorette · Bangalore',
-      headline: 'Bridal Shower & Bride-to-Be Decoration in Bangalore — From ₹5,000',
+      headline: 'Bridal Shower Decoration in Bangalore',
       subheadline:
-        'Pinterest-worthy pastel balloon arches, Bride-to-Be neon backdrops, hotel suite surprises, and terrace brunch setups styled across Bangalore.',
+        'Balloon arches, Bride-to-Be neon signs, welcome boards and table styling for homes, hotels and terraces across Bengaluru.',
       storyTitle: 'Designed for effortless group photos and surprise reveals',
       storyParagraphs: [
         'Whether bridesmaids are planning a secret hotel-room reveal, a living-room high tea, or a rooftop bachelorette dinner, the backdrop needs to pop in phone portraits and Reels.',
@@ -2882,6 +3284,39 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
 
     'housewarming-decoration': {
       slug: 'housewarming-decoration',
+      compact: {
+        whatWeSetUp: [
+          {
+            label: 'Mango-leaf toran',
+            detail: 'Fresh mango leaves and marigold over the main door.',
+          },
+          { label: 'Doorway garlands', detail: 'Marigold and jasmine strings on the door frame.' },
+          { label: 'Puja room flowers', detail: 'Flowers around the puja area.' },
+          { label: 'Staircase garlands', detail: 'Strings along the railing.' },
+          { label: 'Early setup', detail: 'Done before your muhurat time.' },
+        ],
+        packages: [
+          {
+            name: 'Doorway & Puja Flowers',
+            priceLabel: 'From ₹5,000',
+            inclusions: [
+              'Main door toran and garlands',
+              'Puja room flowers',
+              'Setup before muhurat',
+            ],
+          },
+          {
+            name: 'Full Home Flowers',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: ['All doors and staircase', 'Puja backdrop', 'Entrance flowers'],
+          },
+        ],
+        bookingSteps: [
+          'Send the date, muhurat time and area on WhatsApp.',
+          'Pick flowers and confirm the fixed quote on WhatsApp.',
+          'We set up early morning before the muhurat.',
+        ],
+      },
       title: 'Housewarming Decoration in Bangalore — From ₹5,000',
       description:
         'Griha Pravesh & housewarming flower decoration in Bangalore from ₹5,000 — fresh mango leaves, marigold doorways, staircase florals & puja backdrops. 4.9★.',
@@ -2890,7 +3325,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       eyebrow: 'Griha Pravesh · Housewarming · Fresh Florals · Bangalore',
       headline: 'Housewarming & Griha Pravesh Flower Decoration in Bangalore',
       subheadline:
-        'Auspicious fresh marigold, jasmine, and mango-leaf doorway torans, staircase garlands, and serene puja room floral framing installed early morning before your muhurat.',
+        'Fresh marigold, jasmine and mango-leaf torans, doorway garlands, staircase flowers and puja room florals, set up before your muhurat.',
       storyTitle: 'Fresh blooms ready before your dawn Griha Pravesh muhurat',
       storyParagraphs: [
         'Griha Pravesh ceremonies in Bangalore often begin between 5:30 AM and 8:00 AM. Our floral team sources fresh marigold, jasmine, roses, and mango leaves and completes main-door, balcony, and puja room styling before your guests arrive.',
@@ -3301,6 +3736,32 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
     },
     'half-saree-decoration': {
       slug: 'half-saree-decoration',
+      compact: {
+        whatWeSetUp: [
+          { label: 'Floral backdrop', detail: 'Fresh flower and drape backdrop for photos.' },
+          { label: 'Seat for the girl', detail: 'Decorated chair or low seat.' },
+          { label: 'Entrance flowers', detail: 'Flowers at the door or hall entry.' },
+          { label: 'Stage flowers', detail: 'Flower bunches along the stage front.' },
+          { label: 'Lighting', detail: 'Warm lights for indoor photos.' },
+        ],
+        packages: [
+          {
+            name: 'Home Half Saree Setup',
+            priceLabel: 'From ₹5,000',
+            inclusions: ['Floral backdrop', 'Decorated seat', 'Setup and teardown'],
+          },
+          {
+            name: 'Hall Function',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: ['Stage backdrop', 'Entrance flowers', 'Stage-front flowers'],
+          },
+        ],
+        bookingSteps: [
+          'Send the date, venue and colours on WhatsApp.',
+          'Pick the design and confirm the fixed quote on WhatsApp.',
+          'We set up before the function and clear up after.',
+        ],
+      },
       title: 'Half Saree Function Decoration in Bangalore — From ₹5,000',
       description:
         'Half saree (langa voni) function decoration in Bangalore — fresh floral backdrops, seating and entrance for homes and halls. 4.9★ rated. Free site visit.',
@@ -3379,6 +3840,36 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
     },
     'bridal-entry-decoration': {
       slug: 'bridal-entry-decoration',
+      compact: {
+        whatWeSetUp: [
+          { label: 'Phoolon ki chadar', detail: 'Flower canopy carried over the bride.' },
+          { label: 'Floral doli', detail: 'Doli covered in fresh flowers.' },
+          { label: 'Aisle flowers', detail: 'Flower stands or petals along the walk.' },
+          { label: 'Entry petals', detail: 'Petals for the entry moment.' },
+          { label: 'Timing', detail: 'Planned with your entry time so it runs on schedule.' },
+        ],
+        packages: [
+          {
+            name: 'Phoolon ki Chadar',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: [
+              'Fresh flower canopy',
+              'Four poles with flowers',
+              'Delivered to the venue',
+            ],
+          },
+          {
+            name: 'Doli and Aisle',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: ['Floral doli', 'Aisle flowers', 'Entry petals'],
+          },
+        ],
+        bookingSteps: [
+          'Send the date, venue and entry plan on WhatsApp.',
+          'Pick the design and confirm the fixed quote on WhatsApp.',
+          'We deliver and set up before the entry.',
+        ],
+      },
       title: 'Bridal Entry Decoration in Bangalore — From ₹5,000',
       description:
         'Bridal entry decoration in Bangalore — floral doli, phoolon ki chadar canopy and aisle flowers for weddings, nikah and receptions. 4.9★ rated. Free site visit.',
@@ -3451,6 +3942,32 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
     },
     'flower-garlands-bouquets': {
       slug: 'flower-garlands-bouquets',
+      compact: {
+        whatWeSetUp: [
+          { label: 'Varmala', detail: 'Fresh flower garlands for the couple.' },
+          { label: 'Welcome garlands', detail: 'Garlands for guests and elders.' },
+          { label: 'Car flowers', detail: 'Flowers for the wedding car.' },
+          { label: 'Bouquets', detail: 'Bouquets for stage and gifting.' },
+          { label: 'Made to order', detail: 'Made fresh for your date.' },
+        ],
+        packages: [
+          {
+            name: 'Varmala Pair',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: ['Two fresh garlands', 'Colours to match outfits', 'Delivered on the day'],
+          },
+          {
+            name: 'Welcome Garlands & Bouquets',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: ['Guest garlands', 'Bouquets', 'Delivery to the venue'],
+          },
+        ],
+        bookingSteps: [
+          'Send the date, quantity and colours on WhatsApp.',
+          'Confirm the design and fixed quote on WhatsApp.',
+          'We deliver fresh on the day.',
+        ],
+      },
       title: 'Wedding Garlands & Bouquets in Bangalore — Varmala & Haar',
       description:
         'Fresh flower garlands and bouquets in Bangalore — wedding varmala, welcome haar, car flowers and bouquets for functions. Made to order. 4.9★ rated.',

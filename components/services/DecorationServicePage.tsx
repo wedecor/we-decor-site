@@ -123,8 +123,10 @@ export default function DecorationServicePage({ config }: Props) {
   const faqs = faqsFor(config);
   const compact = config.compact;
   const servicePhotos = workForService(config.slug);
+  // When a page lists its photos, show only those: every listed photo was checked by eye.
   const orderedPhotos = compact?.galleryOrder?.length
-    ? [...servicePhotos]
+    ? servicePhotos
+        .filter((p) => compact.galleryOrder!.includes(p.file))
         .sort((a, b) => {
           const ai = compact.galleryOrder!.indexOf(a.file);
           const bi = compact.galleryOrder!.indexOf(b.file);
@@ -290,12 +292,18 @@ export default function DecorationServicePage({ config }: Props) {
         {/* 5. Recent setup */}
         <section className="lux-section-tight lux-section-alt border-y border-white/[0.06]">
           <div className="lux-container lux-measure">
-            <p className="lux-eyebrow mb-3">Recent setup</p>
-            <h2 className="lux-heading-sm mb-4">{compact.recentSetup.areaAndDate}</h2>
-            <p className="text-base md:text-lg text-lux-muted leading-relaxed">
-              {compact.recentSetup.summary}
-            </p>
-            <p className="mt-6">
+            {compact.recentSetup ? (
+              <>
+                <p className="lux-eyebrow mb-3">Recent setup</p>
+                <h2 className="lux-heading-sm mb-4">{compact.recentSetup.areaAndDate}</h2>
+                <p className="text-base md:text-lg text-lux-muted leading-relaxed">
+                  {compact.recentSetup.summary}
+                </p>
+              </>
+            ) : (
+              <p className="lux-eyebrow mb-3">Reviews</p>
+            )}
+            <p className={compact.recentSetup ? 'mt-6' : undefined}>
               <a
                 href={GOOGLE_MAPS_REVIEWS_URL}
                 target="_blank"
@@ -330,7 +338,7 @@ export default function DecorationServicePage({ config }: Props) {
             <p className="lux-eyebrow mb-3">FAQ</p>
             <h2 className="lux-heading-sm mb-10">Common questions</h2>
             <div className="space-y-3">
-              {faqs.map((faq) => (
+              {faqs.slice(0, 5).map((faq) => (
                 <details key={faq.q} className="lux-surface group">
                   <summary className="cursor-pointer list-none px-6 py-5 font-medium text-lux-ivory flex justify-between items-center gap-4">
                     {faq.q}

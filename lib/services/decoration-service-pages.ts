@@ -123,7 +123,8 @@ export type CompactServicePackage = {
 export type CompactServiceConfig = {
   whatWeSetUp: { label: string; detail: string }[];
   packages: CompactServicePackage[];
-  recentSetup: {
+  /** Only when the photos of a real job on this page support it. */
+  recentSetup?: {
     areaAndDate: string;
     summary: string;
   };
@@ -210,6 +211,16 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
     waPrefill:
       "Hi We Decor! I'm looking for Haldi decoration in Bangalore. Date: _____. Locality: _____. Venue type: _____.",
     compact: {
+      galleryOrder: [
+        '/work/haldi/haldi-ceremony-traditional-marigold-stage-bangalore.webp',
+        '/work/haldi/haldi-urli-floral-backdrop-bangalore.webp',
+        'haldi/haldi-kanakapura-road-2025-06-27-1.webp',
+        'haldi/haldi-bengaluru-2025-08-25-1.webp',
+        'haldi/haldi-ulsoor-2025-08-16-1.webp',
+        'haldi/haldi-ulsoor-2025-11-11-1.webp',
+        'haldi/haldi-jayanagar-2025-11-30-1.webp',
+        'haldi/haldi-bengaluru-2025-08-28-1.webp',
+      ],
       whatWeSetUp: [
         {
           label: 'Marigold backdrop frame',
@@ -328,6 +339,16 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
     waPrefill:
       "Hi We Decor! I'm planning an engagement in Bangalore. Date: _____. Locality: _____. Venue type: _____.",
     compact: {
+      galleryOrder: [
+        '/work/engagement/engagement-stage-floral-arch-decoration-bangalore.webp',
+        '/work/engagement/ring-ceremony-stage-backdrop-bangalore.webp',
+        'engagement/engagement-girinagar-2025-07-13-1.webp',
+        'engagement/engagement-domlur-2025-08-18-1.webp',
+        'engagement/engagement-bengaluru-2025-09-15-1.webp',
+        'engagement/engagement-basavanagudi-2025-09-24-1.webp',
+        'engagement/engagement-girinagar-2025-07-13-2.webp',
+        'engagement/engagement-domlur-2025-08-18-2.webp',
+      ],
       whatWeSetUp: [
         {
           label: 'Floral ring-ceremony backdrop',
@@ -423,15 +444,74 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
   },
   'corporate-decoration': {
     slug: 'corporate-decoration',
+    compact: {
+      whatWeSetUp: [
+        {
+          label: 'Stage backdrop',
+          detail: '8×8 ft to 16×8 ft fabric or printed backdrop with space for your logo panel.',
+        },
+        {
+          label: 'Entrance arch',
+          detail: 'Balloon or floral arch at the office entry or reception desk.',
+        },
+        {
+          label: 'Festive office décor',
+          detail:
+            'Hanging lanterns and ceiling décor across work bays for Diwali and office celebrations.',
+        },
+        { label: 'Photo corner', detail: 'A backdrop in your brand colours for team photos.' },
+        {
+          label: 'Off-hours setup',
+          detail: 'Installed early morning or after office hours so work is not disturbed.',
+        },
+      ],
+      packages: [
+        {
+          name: 'Office Celebration Décor',
+          priceLabel: 'From ₹5,000',
+          inclusions: [
+            'Entrance balloon or floral arch',
+            'One photo-corner backdrop',
+            'Setup before office hours',
+            'Teardown after the event',
+          ],
+        },
+        {
+          name: 'Launch or Town-Hall Stage',
+          priceLabel: 'Custom quote on WhatsApp',
+          inclusions: [
+            'Stage backdrop with logo panel',
+            'Stage-front florals',
+            'Entrance arch and standees',
+            'Setup and teardown on your schedule',
+          ],
+        },
+      ],
+      recentSetup: {
+        areaAndDate: 'Koramangala · October 2025',
+        summary:
+          'In October 2025, we decorated an office floor in Koramangala with colourful hanging lanterns and festive ceiling hangings across the work bays.',
+      },
+      bookingSteps: [
+        'Send your event date, office address and brand colours on WhatsApp.',
+        'Pick the layout and confirm the fixed quote on WhatsApp.',
+        'We set up outside working hours and clear up after the event.',
+      ],
+      galleryOrder: [
+        'corporate/corporate-koramangala-2025-10-13-1.webp',
+        'corporate/corporate-koramangala-2025-10-13-2.webp',
+        'corporate/corporate-koramangala-2025-10-13-3.webp',
+      ],
+    },
     title: 'Corporate Event Decoration in Bangalore — From ₹5,000',
     description:
-      'Corporate event decoration in Bangalore from ₹5,000 — brand-matched stages, entry arches, balloon backdrops & GST-ready quotes for offices. 4.9★ rated.',
+      'Corporate and office event decoration in Bangalore from ₹5,000. Stage backdrops, entrance arches and festive office décor. 4.9★ (82 Google reviews). Free quote.',
     serviceType: 'Corporate event decoration',
     ogImage: SERVICE_IMAGES.corporate,
     eyebrow: 'Corporate events · Bangalore',
     headline: 'Corporate Event & Office Decoration in Bangalore',
     subheadline:
-      'Brand-aligned stage backdrops, entrance arches, balloon walls, and launch decor with GST invoicing and discreet office setup.',
+      'Stage backdrops, entrance arches and festive office décor for launches, town halls and office celebrations, set up outside working hours.',
     storyTitle: 'Send the operational brief, not just the theme',
     storyParagraphs: [
       'A useful corporate enquiry includes the event date, venue, guest count, floor plan, brand assets, setup window, and billing requirements. That lets us prepare an itemized scope for review rather than a generic offering.',
@@ -629,25 +709,55 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
         answer:
           'We scope the installation to the event format, venue, and required areas rather than using one fixed offering.',
       },
-      {
-        question: 'How much lead time is needed for a branded event?',
-        answer:
-          'Lead time depends on the scale and approval process. Contact us when the date and venue are being finalized.',
-      },
-      {
-        question: 'Can décor scale for a team lunch versus an all-hands celebration?',
-        answer:
-          'Yes. Share guest count, room size, and required zones (stage, entry, photo wall) so the scope matches the event scale.',
-      },
-      {
-        question: 'Do you install after office hours or overnight?',
-        answer:
-          'Installation windows depend on building access and security rules. Share the allowed entry hours when you enquire so we can plan around them.',
-      },
     ],
   },
   'tent-balloon-setup': {
     slug: 'tent-balloon-setup',
+    compact: {
+      whatWeSetUp: [
+        {
+          label: 'Cabana tent frame',
+          detail: 'A-frame tent with sheer white drapes, sized for two to six people.',
+        },
+        { label: 'Fairy lights', detail: 'Warm string lights across the tent roof and sides.' },
+        { label: 'Floor seating', detail: 'Mattress, cushions and a low table inside the tent.' },
+        {
+          label: 'Balloon arch',
+          detail: 'Balloon garland around the tent opening or as a side backdrop.',
+        },
+        {
+          label: 'Outdoor anchoring',
+          detail: 'Weighted bases for terraces and lawns so the tent stays put.',
+        },
+      ],
+      packages: [
+        {
+          name: 'Indoor Cabana',
+          priceLabel: 'From ₹5,000',
+          inclusions: [
+            'Tent frame with sheer drapes',
+            'Fairy lights',
+            'Floor cushions and low table',
+            'Setup and teardown',
+          ],
+        },
+        {
+          name: 'Terrace or Lawn Cabana',
+          priceLabel: 'Custom quote on WhatsApp',
+          inclusions: [
+            'Cabana with balloon arch',
+            'Extra lighting',
+            'Weighted stands for open spaces',
+            'Rug and side décor',
+          ],
+        },
+      ],
+      bookingSteps: [
+        'Send your date, area and a photo of the room or terrace on WhatsApp.',
+        'Pick tent size and balloon colours, and confirm the fixed quote on WhatsApp.',
+        'We set up before your guests arrive and clear up after.',
+      ],
+    },
     title: 'Cabana Tent & Balloon Decoration in Bangalore — From ₹5,000',
     description:
       'Cabana tent and balloon decoration in Bangalore from ₹5,000 — fairy-lit canopies, outdoor arches & romantic surprise setups at home or terraces. 4.9★ rated.',
@@ -661,7 +771,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
     eyebrow: 'Cabana tent & balloons · Bangalore',
     headline: 'Cabana Tent & Balloon Decoration in Bangalore',
     subheadline:
-      'Cozy fairy-lit cabana canopies, balloon archways, and outdoor styling for gardens, terraces, lawns, and intimate indoor surprises.',
+      'Cabana tents with sheer drapes, fairy lights, floor seating and balloon arches for terraces, lawns and living rooms.',
     storyTitle: 'Outdoor setup begins with the site',
     storyParagraphs: [
       'A lawn, driveway, or clubhouse terrace has different access and anchoring limits. Photos of the site, a rough layout, and the event timing help determine whether a tent, balloon arch, canopy dressing, or a compact focal point is appropriate.',
@@ -853,15 +963,82 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
         answer:
           'Yes. Send the theme, age group, and reference colours so we can suggest suitable materials and focal areas.',
       },
-      {
-        question: 'Do you take down the setup after the party?',
-        answer:
-          'Removal can be included in the confirmed scope. Tell us the venue’s closing time when you enquire.',
-      },
     ],
   },
   'room-decoration': {
     slug: 'room-decoration',
+    compact: {
+      whatWeSetUp: [
+        {
+          label: 'Bed canopy',
+          detail: 'Sheer drapes over the bed frame with flowers at the corners.',
+        },
+        {
+          label: 'Fresh rose garlands',
+          detail: 'Red and white rose strings on the headboard and posts.',
+        },
+        {
+          label: 'Petal styling',
+          detail: 'Rose petals on the bed and floor, laid just before you arrive.',
+        },
+        { label: 'Fairy lights', detail: 'Warm lights behind drapes and around the room.' },
+        {
+          label: 'Name or message sign',
+          detail: 'Optional board or neon with your names or message.',
+        },
+      ],
+      packages: [
+        {
+          name: 'Bridal Room Basic',
+          priceLabel: 'From ₹5,000',
+          inclusions: [
+            'Sheer drape canopy over the bed',
+            'Rose garland header',
+            'Petals on bed',
+            'Fairy lights',
+          ],
+        },
+        {
+          name: 'Full First-Night Room',
+          priceLabel: 'Custom quote on WhatsApp',
+          inclusions: [
+            'Full floral bed frame',
+            'Rose garlands on all posts',
+            'Petal path from the door',
+            'Candles and lights',
+          ],
+        },
+        {
+          name: 'Hotel Room Surprise',
+          priceLabel: 'Custom quote on WhatsApp',
+          inclusions: [
+            'Setup coordinated with the hotel',
+            'Balloons or flowers',
+            'Message sign',
+            'Same-night removal on request',
+          ],
+        },
+      ],
+      recentSetup: {
+        areaAndDate: 'Electronic City · May 2025',
+        summary:
+          'In May 2025, we decorated a bridal room in Electronic City with sheer white and pink drapes over the bed, a red-and-white rose header across the top and a pink rose bunch at the bedside.',
+      },
+      bookingSteps: [
+        'Send the date, area and a photo of the room on WhatsApp.',
+        'Pick flowers and drape colours, and confirm the fixed quote on WhatsApp.',
+        'We finish 1 to 2 hours before you arrive and remove it when you ask.',
+      ],
+      galleryOrder: [
+        'bridal-room/bridal-room-electronic-city-2025-05-31-1.webp',
+        'bridal-room/bridal-room-btm-layout-2025-12-24-1.webp',
+        'bridal-room/bridal-room-hebbal-2025-12-30-1.webp',
+        'bridal-room/bridal-room-ulsoor-2025-11-15-1.webp',
+        'bridal-room/bridal-room-jp-nagar-2026-01-01-1.webp',
+        'bridal-room/bridal-room-bengaluru-2026-06-22-1.webp',
+        'bridal-room/bridal-room-electronic-city-2025-05-31-2.webp',
+      ],
+    },
     title: 'Surprise Room Decoration in Bangalore — From ₹5,000',
     description:
       'Surprise room & bridal bedroom decoration in Bangalore from ₹5,000 — romantic flower & balloon setups for birthdays, first night & anniversaries. 4.9★ rated.',
@@ -876,7 +1053,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
     eyebrow: 'Bridal & room surprises · Bangalore',
     headline: 'Bridal Room & Surprise Room Decoration in Bangalore',
     subheadline:
-      'Velvet draping, ambient fairy lights, fresh rose petals, and custom message signage with discreet and punctual setup across Bangalore.',
+      'Bed canopies, fresh rose garlands, fairy lights and petal styling for first-night rooms, hotel rooms and home surprises across Bengaluru.',
     storyTitle: 'The recipient and the room both matter',
     storyParagraphs: [
       'For a surprise, start with who it is for and when they will be out of the room. A husband or wife birthday, an anniversary, and a bridal room each call for a different focal point and amount of décor.',
@@ -1069,18 +1246,81 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
         answer:
           'Removal can be arranged as part of the scope. Tell us whether the room needs to be cleared the same day.',
       },
-      {
-        question: 'Can I choose a birthday or anniversary theme?',
-        answer:
-          'Yes. Send a reference, colour preference, and the recipient’s interests so we can discuss suitable options.',
-      },
     ],
   },
   'wedding-setup': {
     slug: 'wedding-setup',
-    title: 'Wedding & Reception Decorators in Bangalore — From ₹5,000',
+    compact: {
+      whatWeSetUp: [
+        {
+          label: 'Couple stage',
+          detail: '12 ft to 24 ft floral frame with drapes and couple seating.',
+        },
+        {
+          label: 'Mandap or ceremony frame',
+          detail: 'Floral mandap or a simple ceremony arch, as your family needs.',
+        },
+        {
+          label: 'Entrance arch',
+          detail: 'Floral arch at the hall door, church door or venue gate.',
+        },
+        { label: 'Aisle flowers', detail: 'Floral stands or petals along the walkway.' },
+        {
+          label: 'Stage lighting',
+          detail: 'Warm stage lights and chandeliers for evening photos.',
+        },
+      ],
+      packages: [
+        {
+          name: 'Intimate Wedding Backdrop',
+          priceLabel: 'From ₹5,000',
+          inclusions: [
+            '8×8 ft floral and drape backdrop',
+            'Couple seating',
+            'Warm lighting',
+            'Setup and teardown',
+          ],
+        },
+        {
+          name: 'Hall Stage & Entrance',
+          priceLabel: 'Custom quote on WhatsApp',
+          inclusions: ['16 ft floral stage', 'Entrance arch', 'Aisle flowers', 'Stage lights'],
+        },
+        {
+          name: 'Full Venue',
+          priceLabel: 'Custom quote on WhatsApp',
+          inclusions: [
+            'Mandap or ceremony stage',
+            'Reception stage',
+            'Entrance and photo corner',
+            'Crew for hall time slots',
+          ],
+        },
+      ],
+      recentSetup: {
+        areaAndDate: 'Shanti Nagar · December 2025',
+        summary:
+          'In December 2025, we framed the wooden doors of a church in Shanti Nagar with a full arch of white, pink and green flowers for a wedding.',
+      },
+      bookingSteps: [
+        'Send your wedding date, venue name and stage size on WhatsApp.',
+        'Pick the design and confirm the fixed quote on WhatsApp.',
+        'Our crew sets up within the hall slot and clears up after.',
+      ],
+      galleryOrder: [
+        'wedding/wedding-bengaluru-2026-05-24-1.webp',
+        'wedding-church/wedding-church-shanti-nagar-2025-12-14-1.webp',
+        'wedding/wedding-bengaluru-2026-07-26-1.webp',
+        '/work/wedding/wedding-stage-mandap-fresh-flower-decoration-bangalore.webp',
+        'wedding/wedding-rt-nagar-2026-01-24-2.webp',
+        'wedding/wedding-bengaluru-2026-05-24-2.webp',
+        'wedding-church/wedding-church-shanti-nagar-2025-12-14-2.webp',
+        'wedding/wedding-bengaluru-2026-07-26-2.webp',
+      ],
+    },
+    title: 'Wedding Decoration in Bangalore — From ₹5,000',
     description:
-      'Wedding & reception decorators in Bangalore from ₹5,000 — grand couple stage, floral mandap, banquet entrance & hall setups. 4.9★ rated. Free site visit.',
+      'Wedding decoration in Bangalore from ₹5,000. Couple stages, floral mandaps, entrance arches and aisle flowers for halls and lawns. 4.9★ (82 Google reviews).',
     serviceType: 'Wedding decoration',
     ogImage: SERVICE_IMAGES.engagement,
     coreServiceId: 'wedding-decoration',
@@ -1090,9 +1330,9 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
       '/services/floral-decoration',
     ],
     eyebrow: 'Wedding decorations · Bangalore',
-    headline: 'Wedding Decorators in Bangalore — Mandap, Stage & Reception Setups',
+    headline: 'Wedding Decoration in Bangalore — Stage, Mandap & Entrance',
     subheadline:
-      'Complete wedding stage, floral mandap, entrance canopy, and venue styling across Bangalore banquet halls, kalyana mantapas, and lawns.',
+      'Couple stages, floral mandaps, entrance arches and aisle flowers for banquet halls, kalyana mantapas, churches and lawns across Bengaluru.',
     storyTitle: 'Choose the event areas in order',
     storyParagraphs: [
       'Begin with the ceremony: mandap, ritual seating, and guest sightlines. Then decide whether the reception requires a separate couple stage, entry, aisle, dining details, or photo backdrop. This prevents a fixed budget being spread across too many areas.',
@@ -1298,21 +1538,6 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
         answer:
           'We can discuss haldi, sangeet, ceremony, and reception requirements together once the dates, venues, and priorities are shared.',
       },
-      {
-        question: 'What do you need to quote for a wedding?',
-        answer:
-          'Venue photos, dates, guest count, function schedule, access timings, and your priority areas help us prepare the right scope.',
-      },
-      {
-        question: 'Can you decorate only the mandap if the reception budget is limited?',
-        answer:
-          'Yes. Many couples prioritise the ceremony area first. Share your fixed budget and we will propose a focused scope rather than a full-venue plan.',
-      },
-      {
-        question: 'Do you visit banquet halls before quoting?',
-        answer:
-          'When helpful and available, a site discussion can clarify stage size, power, and load-in. Clear photos and venue contact details also help when a visit is not possible.',
-      },
     ],
   },
   'birthday-home-decoration': {
@@ -1509,7 +1734,75 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
   },
   'birthday-decoration': {
     slug: 'birthday-decoration',
-    title: 'Birthday Decoration in Bangalore — Home & Venue Setups from ₹3,000',
+    compact: {
+      whatWeSetUp: [
+        {
+          label: 'Balloon arch or ring',
+          detail: 'Organic balloon garland or ring backdrop in your colours.',
+        },
+        {
+          label: 'Theme or name board',
+          detail: 'Printed board with the name, age or theme characters.',
+        },
+        {
+          label: 'Cake table and plinths',
+          detail: 'Cylinder plinths or a styled table for the cake.',
+        },
+        { label: 'Neon sign', detail: '"Happy Birthday" or name neon on request.' },
+        {
+          label: 'Floor and entry balloons',
+          detail: 'Balloon bunches at the entry and around the room.',
+        },
+      ],
+      packages: [
+        {
+          name: 'Home Balloon Setup',
+          priceLabel: 'From ₹3,000',
+          inclusions: [
+            'Balloon garland backdrop',
+            'Name or age foil letters',
+            'Cake table framing',
+            'Setup and teardown',
+          ],
+        },
+        {
+          name: 'Theme Party Backdrop',
+          priceLabel: 'Custom quote on WhatsApp',
+          inclusions: ['Theme board and props', 'Balloon arch', 'Cake plinths', 'Neon sign'],
+        },
+        {
+          name: 'Clubhouse or Hall Party',
+          priceLabel: 'Custom quote on WhatsApp',
+          inclusions: [
+            'Full stage backdrop',
+            'Entry arch',
+            'Table and floor balloons',
+            'Crew for venue slots',
+          ],
+        },
+      ],
+      recentSetup: {
+        areaAndDate: 'Hulimavu · February 2026',
+        summary:
+          'In February 2026, we built a jungle-theme birthday setup in Hulimavu with a green, white and gold balloon arch, animal cut-outs, three lavender cake plinths and a name board in front.',
+      },
+      bookingSteps: [
+        'Send the date, area, theme and a photo of the space on WhatsApp.',
+        'Pick colours and theme, and confirm the fixed quote on WhatsApp.',
+        'We set up 1 to 2 hours before the party and clear up after.',
+      ],
+      galleryOrder: [
+        'birthday/birthday-hulimavu-2026-02-14-1.webp',
+        'birthday/birthday-bengaluru-2025-07-10-1.webp',
+        'birthday/birthday-jayanagar-2025-11-22-1.webp',
+        'birthday/birthday-hsr-layout-2025-06-15-1.webp',
+        'birthday/birthday-vasanthapura-2026-01-19-1.webp',
+        'birthday/birthday-rajajinagar-2025-07-12-1.webp',
+        'birthday/birthday-bengaluru-2025-08-04-1.webp',
+        'birthday/birthday-hebbal-2025-06-28-1.webp',
+      ],
+    },
+    title: 'Birthday Decoration in Bangalore — From ₹3,000',
     description:
       'Birthday decoration at home and venues in Bangalore from ₹3,000 — balloon arches, living room backdrops, kids themes & adult surprises. 4.9★ rated.',
     serviceType: 'Birthday decoration',
@@ -1523,7 +1816,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
     eyebrow: 'Birthday parties · Bangalore',
     headline: 'Birthday Decoration in Bangalore — Home & Venue Setups',
     subheadline:
-      'Customized balloon arches, themed backdrops, neon signs, and cake plinth setups for apartments, clubhouses, and party halls across Bangalore.',
+      'Balloon arches, theme backdrops, neon signs and cake-table setups for homes, clubhouses and party halls across Bengaluru.',
     storyTitle: 'Start with the occasion, then the venue',
     storyParagraphs: [
       'A birthday at a cafe, clubhouse, terrace, or home needs a different approach. We review venue photos and event timing before recommending a backdrop, balloon feature, cake table, entry, or photo area.',
@@ -1738,21 +2031,6 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
         question: 'Can I book a simple birthday backdrop on a budget?',
         answer:
           'Yes. Tell us your preferred focal area and budget so we can suggest a practical scope.',
-      },
-      {
-        question: 'Is cleanup included after the event?',
-        answer:
-          'Removal can be included in the booking scope. Please share the venue’s closing or handover time.',
-      },
-      {
-        question: 'Do you decorate husband or wife birthday surprises at venues?',
-        answer:
-          'Yes. Share the recipient, preferred colours or theme, and when the surprise should be revealed so we can plan access and timing.',
-      },
-      {
-        question: 'Can kids and adult birthday setups share the same venue?',
-        answer:
-          'They can, but themes and zones should be planned carefully. Tell us both age groups and which area each needs so the layout stays clear.',
       },
     ],
   },
