@@ -92,7 +92,8 @@ describe('workShownOn locality grids', () => {
         expect(heading).toBe('Our work across Bengaluru');
       }
     }
-    expect(named).toBe(33);
+    // 32 since Dec 2026: one locality's only photos were mislabelled and are now Unsorted.
+    expect(named).toBe(32);
   });
 
   it('diversifyWorkImages preserves all photos while separating consecutive angles of the same shoot', () => {

@@ -346,7 +346,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
         'engagement/engagement-domlur-2025-08-18-1.webp',
         'engagement/engagement-bengaluru-2025-09-15-1.webp',
         'engagement/engagement-basavanagudi-2025-09-24-1.webp',
-        'engagement/engagement-girinagar-2025-07-13-2.webp',
+        'engagement/engagement-girinagar-2025-07-13-3.webp',
         'engagement/engagement-domlur-2025-08-18-2.webp',
       ],
       whatWeSetUp: [

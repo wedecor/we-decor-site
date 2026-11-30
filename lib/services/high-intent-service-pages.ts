@@ -645,11 +645,10 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         ],
         galleryOrder: [
           'anniversary/anniversary-puttenahalli-2026-03-11-2.webp',
-          'anniversary/anniversary-puttenahalli-2026-03-11-1.webp',
+          'anniversary/anniversary-jayanagar-2026-07-12-1.webp',
           'anniversary/anniversary-puttenahalli-2026-03-11-3.webp',
           'anniversary/anniversary-puttenahalli-2026-03-11-4.webp',
           'anniversary/anniversary-jayanagar-2026-07-12-2.webp',
-          'anniversary/anniversary-jayanagar-2026-07-12-3.webp',
         ],
       },
       title: 'Anniversary Decoration in Bangalore — From ₹5,000',
@@ -1314,9 +1313,9 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
           },
         ],
         recentSetup: {
-          areaAndDate: 'Puttenahalli · March 2026',
+          areaAndDate: 'Bengaluru · August 2025',
           summary:
-            'In March 2026, we styled an indoor family celebration backdrop in Puttenahalli sized to fit cleanly inside a home living area.',
+            'In August 2025, we framed a home doorway with yellow satin drapes and flower bunches, and set up yellow and white drapes with flower tie-backs inside.',
         },
         bookingSteps: [
           'Send a photo of your living room or terrace and your event date on WhatsApp.',
@@ -2863,11 +2862,11 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
           'mehndi/mehndi-bengaluru-2026-07-27-1.webp',
           'mehndi/mehndi-bengaluru-2025-11-27-2.webp',
           'mehndi/mehndi-bengaluru-2026-08-14-1.webp',
-          'mehndi/mehndi-vijayanagar-2026-04-23-1.webp',
+          'mehndi/mehndi-vijayanagar-2026-04-23-4.webp',
           'mehndi/mehndi-bengaluru-2026-07-27-2.webp',
           'mehndi/mehndi-bengaluru-2025-11-27-1.webp',
           'mehndi/mehndi-bengaluru-2026-08-14-2.webp',
-          'mehndi/mehndi-vijayanagar-2026-04-23-2.webp',
+          'mehndi/mehndi-bengaluru-2026-05-18-4.webp',
         ],
       },
       title: 'Mehndi Decoration in Bangalore — From ₹5,000',
@@ -3097,10 +3096,11 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
           'bridal-shower/bridal-shower-bengaluru-2026-04-04-1.webp',
           'bridal-shower/bridal-shower-bengaluru-2026-08-04-1.webp',
           'bridal-shower/bridal-shower-nagarbhavi-2026-01-17-1.webp',
-          'bridal-shower/bridal-shower-bengaluru-2026-01-25-1.webp',
+          'bridal-shower/bridal-shower-bengaluru-2025-12-06-4.webp',
           'bridal-shower/bridal-shower-jp-nagar-2025-12-25-1.webp',
           'bridal-shower/bridal-shower-bengaluru-2026-08-04-2.webp',
           'bridal-shower/bridal-shower-ulsoor-2025-10-11-1.webp',
+          'bridal-shower/bridal-shower-jp-nagar-2025-12-25-4.webp',
         ],
       },
       title: 'Bridal Shower Decoration in Bangalore — From ₹5,000',
@@ -3589,7 +3589,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         recentSetup: {
           areaAndDate: 'Hanumanthanagar · July 2025',
           summary:
-            'In July 2025, we installed a circular floral backdrop behind a family sofa in Hanumanthanagar for an intimate home Roka and ring ceremony.',
+            'In July 2025, we built a ring-ceremony stage in Hanumanthanagar with a circular floral frame, cream drapes, crystal chandeliers and red roses along the stage front.',
         },
         bookingSteps: [
           'Send a photo of your living room or clubhouse and your ceremony date on WhatsApp.',
@@ -3651,8 +3651,8 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
           'mehndi/mehndi-bengaluru-2026-05-18-3.webp',
           'haldi/haldi-ulsoor-2025-08-16-3.webp',
           'haldi/haldi-ulsoor-2025-08-16-4.webp',
-          'mehndi/mehndi-bengaluru-2025-12-26-1.webp',
-          'mehndi/mehndi-bengaluru-2025-12-26-2.webp',
+          'engagement/engagement-gottigere-2025-12-26-1.webp',
+          'engagement/engagement-gottigere-2025-12-26-2.webp',
         ],
         whatWeSetUp: [
           {
