@@ -43,290 +43,130 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       slug: 'nikah-decoration',
       title: 'Nikah Decoration in Bangalore — From ₹5,000',
       description:
-        'Nikah ceremony decoration in Bangalore from ₹5,000 — dignified floral stages, Aqd signing tables, parda partitions & home or masjid-hall setups. 4.9★ rated.',
+        'Nikah ceremony decoration in Bangalore from ₹5,000. Floral stages, Aqd signing tables, parda partitions and home or hall setups. 4.9★ (82 Google reviews).',
       serviceType: 'Nikah decoration',
       ogImage: HERO_IMAGES.arch,
-      eyebrow: 'Nikah ceremonies · Bangalore',
+      relatedHrefs: [
+        '/services/valima-decoration',
+        '/services/shukrana-decoration',
+        '/services/baat-pakki-decoration',
+        '/services/bridal-entry-decoration',
+      ],
+      eyebrow: 'Nikah ceremony · Bangalore',
       headline: 'Nikah Decoration in Bangalore',
       subheadline:
-        'Dignified ceremony seating, Aqd signing tables, and respectful parda partitions with fresh floral framing for homes, mosques, and Shadi Mahals in Bangalore.',
-      storyTitle: 'Start with the ritual, then frame the room',
-      storyParagraphs: [
-        'Whether it is an intimate home Nikah, a family Shukrana prayer gathering, or a grand Walima reception, we respect the natural flow of the occasion: family members need clear seating, the ceremony needs unobstructed dignity, and photographers need clean, flattering sightlines.',
-        'For a home Nikah or Shukrana, the focus may be a serene floral backdrop, soft low accents, and respectful parda/partition aesthetics. For a Walima banquet, we craft statement couple stages with grand floral arches, ambient chandeliers, and entrance pathways. Your attire, venue layout, and vision guide the palette and scale.',
-      ],
-      highlights: [
-        {
-          title: 'Nikah & Walima stage framing',
-          description:
-            'Proportioned backdrops, statement couple stages, and seating that leave walkway space for family, imam, and photographers.',
-        },
-        {
-          title: 'Shukrana home prayer setups',
-          description:
-            'Serene prayer focal walls, low brass urli floral centerpieces, and ambient lighting for thanksgiving family meals.',
-        },
-        {
-          title: 'Floral & parda layers',
-          description:
-            'Fresh roses, jasmine garlands, elegant fabric drapes, and tasteful partition frames tailored to ceremony traditions.',
-        },
-        {
-          title: 'Home, hall & Shadi Mahal adaptable',
-          description:
-            'Layouts planned for apartment lift access, hall stage dimensions, and society timing rules across all Bangalore localities.',
-        },
-      ],
-      gallery: [
-        img('engagement', 0, 'Soft floral nikah-ready stage frame, Bengaluru banquet wing'),
-        img('wedding', 0, 'Ivory and rose ceremony backdrop for an intimate Muslim wedding'),
-        img('haldi', 1, 'Daytime floral accents adapted for home ceremony light'),
-      ],
-      trustSignals: ['Bengaluru-wide installs', 'Mid-week nikah slots', 'Clear material lists'],
+        'Floral Nikah stages, Aqd signing tables, parda partitions, and couple seating for homes, community halls, and Shadi Mahals.',
+      storyTitle: 'Nikah setups',
+      storyParagraphs: [],
+      highlights: [],
+      gallery: [],
+      trustSignals: ['From ₹5,000', '4.9★ · 82 Google reviews'],
       waPrefill:
-        'Hi We Decor! I need Nikah / Walima / Shukrana ceremony décor in Bangalore. Event type: _____. Date: _____. Venue type: _____. Guest count: _____.',
-      whyChooseUsEyebrow: 'Why families book us for nikah, walima & shukrana',
-      whyChoose: [
-        {
-          title: 'Ritual-first layouts',
-          text: 'We leave clear paths for the nikah seating, photographers, and elders — decoration never blocks the ceremony.',
-        },
-        {
-          title: 'Apartment-aware planning',
-          text: 'Bengaluru lifts, society noise windows, and parking limits are factored into every install plan.',
-        },
-        {
-          title: 'Palette matched to attire',
-          text: 'Whites, soft pastels, or jewel tones — we align florals with sherwanis, lehengas, and jewellery metals.',
-        },
-      ],
-      styles: [
-        {
-          title: 'Ivory botanical Nikah frame',
-          description:
-            'White florals, muted greens, and light drapes for a quiet, elegant ceremony.',
-        },
-        {
-          title: 'Grand Walima / Valima reception stage',
-          description:
-            'Warm ambient lighting, gold metallic accents, and rich floral arches for evening banquet halls.',
-        },
-        {
-          title: 'Shukrana prayer & blessing decor',
-          description:
-            'Intimate focal backdrop with fresh jasmine strings, brass urlis, and ambient fairy lights.',
-        },
-        {
-          title: 'Minimal modern home styling',
-          description:
-            'Clean frames, fewer stems, stronger geometry — ideal for compact flats and living rooms.',
-        },
-      ],
-      idealOccasions: [
-        'Home nikah ceremony',
-        'Islamic wedding & parda setup',
-        'Aqd signing table & Rehal setup',
-        'Grand Walima & Valima reception stages',
-        'Shukrana thanksgiving prayer & dinner',
-        'Marriage hall & Shadi Mahal ceremonies',
-        'Intimate walima prelude styling',
-        'Family-only afternoon nikah',
-      ],
-      included: [
-        'Consultation on palette and stage size',
-        'Backdrop / couple seating frame',
-        'Fresh floral accents (as quoted)',
-        'Lighting support for the focal zone',
-        'On-site install and teardown',
-        'One named coordinator on the day',
-      ],
-      howWeCustomize: [
-        {
-          title: 'Ritual flow first',
-          description:
-            'We map couple seating, imam access, elder seating and photographer sightlines before designing the focal area.',
-        },
-        {
-          title: 'Venue-led layout',
-          description:
-            'Home living rooms, clubhouses and marriage halls need different stage widths, access plans and walkway clearances.',
-        },
-        {
-          title: 'Palette from your references',
-          description:
-            'Attire, invitation colours and family preferences guide the floral, fabric and metallic choices.',
-        },
-        {
-          title: 'Guest-scale planning',
-          description:
-            'We keep intimate gatherings focused while allowing larger ceremonies to include an entrance or aisle where space permits.',
-        },
-        {
-          title: 'Material choices',
-          description:
-            'Fresh flowers, greenery, drapes and lighting are selected around the look, event hours and agreed budget.',
-        },
-      ],
-      popularDecorationOptions: [
-        {
-          title: 'Couple seating frame',
-          description:
-            'A proportioned floral or fabric backdrop that keeps the ceremony zone clear.',
-        },
-        {
-          title: 'Entrance welcome',
-          description:
-            'Restrained floral or draped details that signal the occasion without crowding access.',
-        },
-        {
-          title: 'Aisle and seating accents',
-          description: 'Low markers and selected details for a larger hall or lawn ceremony.',
-        },
-      ],
-      suitableVenues: [
-        'Apartment living rooms',
-        'Community clubhouses',
-        'Marriage halls',
-        'Private lawns',
-        'Hotel banquet rooms',
-      ],
-      optionalAddOns: [
-        'Aqd signing table & Rehal setup',
-        'Shadi Mahal stage decoration',
-        'Islamic wedding & parda setup',
-        'Entrance styling',
-        'Aisle markers',
-        'Family seating accents',
-        'Calligraphy placement for supplied items',
-        'Photography lighting support',
-      ],
-      budgetConsiderations: {
-        intro:
-          'Every nikah quote is custom, not a one-size-fits-all bundle; we scope the ceremony zones and materials after reviewing the venue and brief.',
-        points: [
+        "Hi We Decor! I'm planning a Nikah in Bangalore. Date: _____. Locality: _____. Venue type: _____.",
+      compact: {
+        galleryOrder: [
+          'reception/reception-bengaluru-2025-09-26-1.webp',
+          'reception/reception-bengaluru-2025-09-26-2.webp',
+          'reception/reception-bengaluru-2025-09-26-4.webp',
+          '/work/wedding/wedding-reception-floral-backdrop-bangalore.webp',
+          '/work/wedding/wedding-entrance-flower-arch-decoration-bangalore.webp',
+          'reception/reception-bengaluru-2026-03-01-1.webp',
+          'reception/reception-bengaluru-2026-03-01-2.webp',
+          'reception/reception-bengaluru-2026-03-01-4.webp',
+        ],
+        whatWeSetUp: [
           {
-            title: 'Scale and zones',
-            description:
-              'A seating-only frame needs a different scope from a hall layout with entrance and aisle details.',
+            label: 'Floral Nikah stage',
+            detail: '8×8 ft to 16×10 ft white, ivory, and rose floral backdrop frame.',
           },
           {
-            title: 'Floral and fabric selection',
-            description:
-              'Fresh-flower density, varieties, drapes and lighting choices materially affect the quote.',
+            label: 'Aqd signing table',
+            detail: 'Decorated Nikah Nama table with floral runner and pen tray.',
           },
           {
-            title: 'Access and setup time',
-            description:
-              'Lift access, early installation, parking and venue rules shape crew time and logistics.',
+            label: 'Parda partition',
+            detail: 'Freestanding sheer drape divider with floral tie-backs when required.',
+          },
+          {
+            label: 'Couple and elder seating',
+            detail: 'Tufted diwan or high-back chairs with clear sightlines for Qazi and family.',
+          },
+          {
+            label: 'Entrance arch',
+            detail: 'Floral welcome arch at the hall door, courtyard, or home gate.',
           },
         ],
+        packages: [
+          {
+            name: 'Home Nikah Setup',
+            priceLabel: 'From ₹5,000',
+            inclusions: [
+              '8×8 ft white drape and fresh rose backdrop',
+              'Aqd signing table styling',
+              'Compact parda screen if needed',
+              'Freestanding setup and teardown',
+            ],
+          },
+          {
+            name: 'Community Hall Nikah',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: [
+              '12×8 ft floral arch and stage drapes',
+              'Couple diwan and Aqd table setup',
+              'Warm focus lighting',
+              'Entrance welcome stand',
+            ],
+          },
+          {
+            name: 'Shadi Mahal Nikah Stage',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: [
+              '16×10 ft multi-arch floral stage',
+              'Full parda partition and elder seating zone',
+              'Entrance floral arch and aisle markers',
+              'Early-morning crew load-in and strike',
+            ],
+          },
+        ],
+        recentSetup: {
+          areaAndDate: 'A stage we built · Bengaluru · September 2025',
+          summary:
+            'In September 2025, we built an indoor stage in Bengaluru with teal-blue drapes, three gold arch frames covered in white and red roses, crystal chandeliers, and a white-and-gold tufted diwan.',
+        },
+        bookingSteps: [
+          'Share your Nikah date, locality, and venue photos on WhatsApp.',
+          'Choose your stage size, parda requirement, and confirm the fixed quote on WhatsApp.',
+          'Our crew arrives ahead of the Aqd slot and clears up after the ceremony.',
+        ],
       },
-      bookingProcess: [
-        {
-          step: 'Share the brief',
-          detail:
-            'Send the date, venue photos, ceremony time, guest count and areas you want styled.',
-        },
-        {
-          step: 'Review the layout',
-          detail: 'We check ritual flow, access, measurements and family preferences.',
-        },
-        {
-          step: 'Confirm the scope',
-          detail: 'You receive a tailored design direction, material plan and quote.',
-        },
-        {
-          step: 'Coordinate the day',
-          detail: 'We confirm venue entry, setup timing and the named on-day contact.',
-        },
-      ],
-      setupTimeline: [
-        {
-          step: 'Before the event',
-          detail: 'Venue access, layout and material selections are confirmed in advance.',
-        },
-        {
-          step: 'Setup window',
-          detail: 'The team installs around the venue’s permitted timing and ceremony schedule.',
-        },
-        {
-          step: 'After the ceremony',
-          detail: 'Teardown is completed as agreed with the host and venue.',
-        },
-      ],
-      themes: [
-        {
-          name: 'Pearl & jasmine',
-          description: 'Soft whites with fragrant accents suited to daytime home ceremonies.',
-        },
-        {
-          name: 'Midnight rose',
-          description: 'Deeper tones for evening halls with warm uplighting.',
-        },
-        {
-          name: 'Garden courtyard',
-          description: 'Greenery-forward looks for outdoor or semi-open Bengaluru venues.',
-        },
-        {
-          name: 'Heritage drape',
-          description:
-            'Fabric-led frames with restrained florals for traditional family preferences.',
-        },
-      ],
-      areasIntro:
-        'Nikah venue access varies by neighbourhood; these are areas where we can review setup requirements.',
-      relatedHrefs: [
-        '/services/wedding-setup',
-        '/services/floral-decoration',
-        '/services/engagement-decoration',
-        '/services/home-decoration',
-      ],
-      ctaBody:
-        'Send your Nikah, Walima or Shukrana date, venue photos and ceremony timing for a layout-led quote.',
       faqs: [
         {
-          question: 'Do you provide decoration for Walima / Valima receptions in Bangalore?',
+          question: 'How much does Nikah decoration cost in Bangalore?',
           answer:
-            'Yes. We design and style complete Walima reception stages, grand couple backdrops with fresh roses and orchids, banquet hall entrance arches, head-table florals, and ambient stage lighting across Bangalore marriage halls, Shadi Mahals, and hotel banquets starting from ₹5,000.',
+            'Home Nikah setups start from ₹5,000 for a floral backdrop and Aqd table. Community hall and Shadi Mahal stages cost more depending on stage width, flower volume, and parda partitions.',
         },
         {
-          question: 'Can you decorate our home or apartment for a Shukrana prayer & gathering?',
+          question: 'Do you set up parda partitions for the Nikah ceremony?',
           answer:
-            'Yes. For family Shukrana gatherings, we set up elegant prayer and thanksgiving focal backdrops, brass urli floral centerpieces, dining table floral runners, and warm fairy lights. All home installations use apartment-safe, damage-free mounting without wall drilling.',
+            'Yes. We bring freestanding white or ivory drape dividers with floral accents so men and women seating areas stay separate without blocking stage visibility.',
         },
         {
-          question: 'How do you plan a nikah stage without interrupting the ceremony?',
+          question: 'Is an Aqd signing table included?',
           answer:
-            'We map the couple seating, imam access, elder seating and photographer sightline before choosing the backdrop width. The finished layout keeps the ritual zone clear rather than turning it into a photo set.',
+            'Yes. We style a compact signing table with floral accents and clear space for the Qazi, witnesses, and Nikah Nama.',
         },
         {
-          question: 'Can a nikah setup work in a compact apartment?',
+          question: 'Can you set up in apartments or older houses without wall damage?',
           answer:
-            'Yes. A focal wall, low floral details and a narrow seating arrangement can work well in a living room when we review photos, lift access and the available walkway first.',
+            'Yes. All frames stand on weighted bases with zero nails or tape, and fold flat to fit narrow staircases.',
         },
         {
-          question: 'Can you include calligraphy or family-provided religious elements?',
+          question: 'How early do you install for a morning or afternoon Nikah?',
           answer:
-            'Yes, provided items can be placed respectfully and away from foot traffic. Send a photo and preferred placement so the styling supports the ceremony without treating sacred items as props.',
-        },
-        {
-          question: 'What is the difference between a value-led and premium nikah décor plan?',
-          answer:
-            'A value-led plan concentrates materials on the seating frame and a photo-facing floral pocket. Premium plans can add fuller fresh florals, a wider stage treatment, entrance details and lighting coordination after venue review.',
-        },
-        {
-          question: 'Will the colours work with our outfits and invitation?',
-          answer:
-            'Share attire or invitation references. We suggest palettes that complement white, ivory, jewel-tone or gold looks and explain any flower substitutions before confirmation.',
-        },
-        {
-          question: 'What should we send for an accurate quote?',
-          answer:
-            'Send the date, venue photos, approximate guest count, ceremony timing and whether you need only the seating area or an entrance and aisle too. That lets us price the right zones instead of guessing.',
+            'Home setups take around 2 hours. Shadi Mahal stages take 3 to 4 hours, so we arrive early to finish before guests arrive.',
         },
       ],
     },
-
     'balloon-decoration': {
       slug: 'balloon-decoration',
       title: 'Balloon Decoration in Bangalore — From ₹3,000',
@@ -2992,383 +2832,134 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       ],
     },
 
-    'roka-decoration': {
-      slug: 'roka-decoration',
-      title: 'Roka Ceremony Decoration at Home in Bangalore — From ₹5,000',
-      description:
-        'Roka ceremony, Chunni Chadana & Tilak decoration at home in Bangalore from ₹5,000 — pastel floral rings, sofa backdrops, shagun styling & zero-drill setups.',
-      serviceType: 'Roka ceremony decoration',
-      ogImage: SERVICE_IMAGES.engagement,
-      eyebrow: 'Roka · Chunni Chadana · Home Ceremony · Bangalore',
-      headline: 'Roka Ceremony Decoration at Home in Bangalore — Intimate Setups',
-      subheadline:
-        'Tasteful living-room floral arches, brass urlis, and warm fairy lighting designed for apartment Roka, Chunni Chadana, and Tilak ceremonies without crowding your home.',
-      storyTitle: 'Tailored for close-family living room ceremonies',
-      storyParagraphs: [
-        'Roka and Chunni Chadana ceremonies usually happen right at home or in an apartment clubhouse with 15 to 40 close relatives. Oversized wedding stages overwhelm a flat—our compact floral frames elevate your sofa wall while keeping seating comfortable.',
-        'We match fresh marigolds, pastel roses, or ivory drapes to your outfits and ensure zero wall marks or drill holes.',
-      ],
-      highlights: [
-        {
-          title: 'Living-room scaled frames',
-          description:
-            'Compact 6ft–10ft floral rings, hexagons, and drape backdrops built for 2BHK/3BHK flats.',
-        },
-        {
-          title: 'Zero-damage apartment installs',
-          description:
-            'Freestanding weighted frames with zero wall nails, tape residue, or floor scratches.',
-        },
-        {
-          title: 'Gift & shagun corner styling',
-          description:
-            'Coordinated floral accents around your shagun thal table and family seating.',
-        },
-        {
-          title: 'Same-day install & clean teardown',
-          description:
-            'Quick 90-minute morning or afternoon setup with tidy removal after guests leave.',
-        },
-      ],
-      gallery: [
-        img('engagement', 0, 'Intimate pastel floral frame for home Roka ceremony in Bangalore'),
-        img(
-          'engagement',
-          1,
-          'Apartment-friendly floral ring backdrop for Chunni Chadana family photos'
-        ),
-        img('haldi', 0, 'Traditional marigold and urli styling adaptable for morning Roka rituals'),
-      ],
-      trustSignals: ['Apartment-safe frames', 'From ₹5,000 packages', '4.9★ · 82 Google reviews'],
-      waPrefill:
-        'Hi We Decor! I need Roka / Chunni Chadana decoration at home in Bangalore. Date: _____. Area: _____. Living room or Clubhouse: _____.',
-      whyChooseUsEyebrow: 'Why families choose us for Roka & Chunni Chadana',
-      whyChoose: [
-        {
-          title: 'Proportioned for real homes',
-          text: 'We measure your sofa wall and ceiling height first so the decor photographs effortlessly.',
-        },
-        {
-          title: 'Fresh, fragrant blooms',
-          text: 'Roses, carnations, orchids, and jasmine styled fresh on the morning of your Roka.',
-        },
-        {
-          title: 'Society-friendly crew',
-          text: 'Quiet lift transport and punctual setup respecting apartment society rules.',
-        },
-      ],
-      styles: [
-        {
-          title: 'Pastel floral ring + fairy lights',
-          description: 'Soft blush and white roses around a gold metallic ring behind your sofa.',
-        },
-        {
-          title: 'Ivory drape & marigold elegance',
-          description: 'Warm traditional touch with brass urlis and marigold garlands.',
-        },
-        {
-          title: 'Minimal botanical arch',
-          description: 'Eucalyptus greenery and cream florals for modern apartment aesthetics.',
-        },
-        {
-          title: 'Clubhouse Roka backdrop',
-          description: 'Wider 12ft frame with welcome board for 40–80 guests.',
-        },
-      ],
-      idealOccasions: [
-        'Home Roka ceremonies',
-        'Baat Pakki family meetings',
-        'Intimate Chunni Chadana setups',
-        'Small engagement & tilak functions',
-      ],
-      included: [
-        'Backdrop stand (ring, arch, or frame)',
-        'Fresh floral pockets & drapes',
-        'Warm fairy or LED accent lighting',
-        'Same-day setup and teardown',
-      ],
-      howWeCustomize: [
-        {
-          title: 'Wall & sofa photo check',
-          description:
-            'Send a quick living-room photo on WhatsApp so we fit the frame around your seating.',
-        },
-        {
-          title: 'Palette matching',
-          description: 'Coordinate florals with the bride and groom’s Roka outfits.',
-        },
-      ],
-      popularDecorationOptions: [
-        {
-          title: 'Compact home Roka backdrop',
-          description: 'Living-room floral ring or drape setup starting from ₹5,000.',
-        },
-        {
-          title: 'Home Roka + entrance & table accents',
-          description: 'Backdrop plus main-door toran, shagun table florals, and brass urlis.',
-        },
-      ],
-      suitableVenues: [
-        'Apartments & flats',
-        'Independent houses',
-        'Society clubhouses',
-        'Boutique restaurant rooms',
-      ],
-      optionalAddOns: ['Main-door floral toran', 'Brass urli centerpieces', 'Custom welcome easel'],
-      budgetConsiderations: {
-        intro: 'Home Roka and Baat Pakki backdrops start from ₹5,000 across Bangalore.',
-        points: [
-          {
-            title: 'Fresh flower density',
-            description:
-              'Focal floral pockets keep budgets near ₹5,000; full-ring rose coverage scales up.',
-          },
-          {
-            title: 'Additional zones',
-            description: 'Adding doorway florals or shagun table styling adjusts the final quote.',
-          },
-        ],
-      },
-      bookingProcess: [
-        {
-          step: 'Send room photo',
-          detail: 'Share your date, Bangalore locality, and wall/sofa photo.',
-        },
-        {
-          step: 'Select design',
-          detail: 'Pick from floral ring, arch, or traditional drape concepts.',
-        },
-        {
-          step: 'Relax on Roka day',
-          detail: 'We set up cleanly in 60–90 minutes before relatives arrive.',
-        },
-      ],
-      setupTimeline: [
-        { step: 'Setup', detail: '60–90 minutes prior to family arrival.' },
-        { step: 'Teardown', detail: 'Same evening or next morning per your preference.' },
-      ],
-      themes: [
-        {
-          name: 'Blush & Gold Ring',
-          description: 'Soft pink roses, cream drapes, and warm fairy lights.',
-        },
-        {
-          name: 'Saffron & Jasmine',
-          description: 'Classic Indian auspicious tones with brass urlis.',
-        },
-      ],
-      areasIntro: 'Available for home Roka & Baat Pakki setups across all Bangalore localities.',
-      relatedHrefs: [
-        '/services/engagement-decoration',
-        '/services/haldi-decoration',
-        '/services/home-decoration',
-        '/services/wedding-setup',
-      ],
-      ctaBody:
-        'Share your Roka or Baat Pakki date and living-room photo on WhatsApp for a quick ₹5,000+ quote.',
-      faqs: [
-        {
-          question: 'How much does Roka or Baat Pakki decoration cost at home in Bangalore?',
-          answer:
-            'Intimate home Roka and Baat Pakki setups in Bangalore start from ₹5,000, including backdrop frame, drapes, fresh floral accents, lighting, and teardown.',
-        },
-        {
-          question: 'Will the decoration fit behind our living-room sofa without moving furniture?',
-          answer:
-            'Yes. We use slim freestanding frames that tuck cleanly behind most 3-seater sofas without damaging walls or requiring heavy furniture shifting.',
-        },
-        {
-          question: 'Can you include matching decor for the shagun/gift table and main entrance?',
-          answer:
-            'Yes, we can add brass urlis, small floral runners for the gift table, and a fresh floral doorway toran.',
-        },
-      ],
-    },
-
     'valima-decoration': {
       slug: 'valima-decoration',
-      title: 'Valima / Walima Decoration in Bangalore — From ₹5,000',
+      title: 'Walima / Valima Reception Decoration in Bangalore',
       description:
-        'Valima / Walima reception stage decoration in Bangalore from ₹5,000 — grand floral couple stages, warm chandeliers & Shadi Mahal setups. 4.9★ rated.',
+        'Walima and Valima reception stage decoration in Bangalore from ₹5,000. Floral arches, couple diwans and warm lighting. 4.9★ (82 Google reviews).',
       serviceType: 'Valima decoration',
-      ogImage: HOME_PREVIEW_IMAGES.reception,
-      eyebrow: 'Valima · Walima Receptions · Bangalore',
-      headline: 'Valima / Walima Decoration in Bangalore',
-      subheadline:
-        'Grand Walima banquet and Shadi Mahal reception stages—crafted with fresh floral arches, plush couple seating, and warm portrait lighting across Bangalore.',
-      storyTitle: 'Honouring both grand receptions and quiet family prayers',
-      storyParagraphs: [
-        'A Valima (Walima) reception celebrates the newlyweds in style—calling for a statement couple stage, lush florals, and flattering evening lighting across Shadi Mahals and hotel banquets.',
-        'For a home Shukrana gathering, the mood shifts to warmth and gratitude: serene focal backdrops, fragrant jasmine and rose urlis, and unobstructed elder seating.',
-      ],
-      highlights: [
-        {
-          title: 'Grand Walima couple stages',
-          description:
-            'Wide floral arches, plush couple seating frames, chandeliers, and banquet entry decor.',
-        },
-        {
-          title: 'Serene Shukrana home setups',
-          description:
-            'Graceful living-room backdrops, brass urli centerpieces, and warm fairy lighting.',
-        },
-        {
-          title: 'Shadi Mahal & hotel coordination',
-          description:
-            'Experienced across Bangalore marriage halls, community centres, and hotel ballrooms.',
-        },
-        {
-          title: 'Custom colour palettes',
-          description:
-            'Ivory & gold, emerald & champagne, or soft pastel florals tailored to your Valima attire.',
-        },
-      ],
-      gallery: [
-        img('reception', 0, 'Grand Walima / Valima floral stage setup in Bangalore'),
-        img('wedding', 0, 'Ivory and rose reception backdrop for Valima celebration'),
-        img('engagement', 0, 'Intimate floral frame suited for home Shukrana gatherings'),
-      ],
-      trustSignals: ['Shadi Mahal ready', 'From ₹5,000 setups', '4.9★ · 82 Google reviews'],
-      waPrefill:
-        'Hi We Decor! I need Valima / Walima or Shukrana decoration in Bangalore. Date: _____. Venue/Area: _____. Guest count: _____.',
-      whyChooseUsEyebrow: 'Why Bangalore families book us for Valima & Shukrana',
-      whyChoose: [
-        {
-          title: 'Respectful & photogenic',
-          text: 'Dignified layouts that keep family elders comfortable while giving couples a standout photo stage.',
-        },
-        {
-          title: 'Fresh, dense florals',
-          text: 'Roses, jasmine, orchids, and greenery installed fresh for evening receptions or daytime lunches.',
-        },
-        {
-          title: 'End-to-end execution',
-          text: 'From stage frame and lighting to hall entrance arches and prompt post-event clearance.',
-        },
-      ],
-      styles: [
-        {
-          title: 'Emerald & gold Walima stage',
-          description: 'Rich evening drapes, warm chandeliers, and ivory-gold floral clusters.',
-        },
-        {
-          title: 'Ivory rose & crystal backdrop',
-          description: 'Luminous white floral frame suited for hotel and Shadi Mahal receptions.',
-        },
-        {
-          title: 'Shukrana jasmine & urli home corner',
-          description: 'Intimate prayer and family dining backdrop with fresh fragrant blooms.',
-        },
-        {
-          title: 'Garden pastel reception arch',
-          description: 'Soft blush and greenery styling for daytime or lawn Walima events.',
-        },
-      ],
-      idealOccasions: [
-        'Grand Walima / Valima banquet receptions',
-        'Home Shukrana prayer & dinner gatherings',
-        'Shadi Mahal & community hall receptions',
-        'Intimate family Walima luncheons',
-      ],
-      included: [
-        'Stage backdrop frame & fabric draping',
-        'Fresh floral arrangements per selected plan',
-        'Ambient stage & chandelier lighting',
-        'Full setup and teardown',
-      ],
-      howWeCustomize: [
-        {
-          title: 'Hall or home sizing',
-          description: 'We size the backdrop to Shadi Mahal stages or compact home living rooms.',
-        },
-        {
-          title: 'Attire & menu flow',
-          description: 'Layouts ensure clear paths for stage greetings and dining areas.',
-        },
-      ],
-      popularDecorationOptions: [
-        {
-          title: 'Home Shukrana setup',
-          description: 'Intimate focal backdrop, urlis, and warm lighting from ₹5,000.',
-        },
-        {
-          title: 'Full Walima reception stage',
-          description: 'Wide couple stage, entrance floral arch, and banquet lighting.',
-        },
-      ],
-      suitableVenues: ['Shadi Mahals', 'Marriage halls', 'Hotel banquets', 'Homes & apartments'],
-      optionalAddOns: [
-        'Couple sofa seating',
-        'Banquet entrance arch',
-        'Aisle floral stands',
-        'Table centerpieces',
-      ],
-      budgetConsiderations: {
-        intro:
-          'Home Shukrana setups start from ₹5,000; full Walima banquet stages are custom-scoped by hall width.',
-        points: [
-          {
-            title: 'Stage width & hall height',
-            description:
-              'Larger Shadi Mahal stages require wider rigging and higher floral volume.',
-          },
-          {
-            title: 'Fresh floral varieties',
-            description:
-              'Orchids and imported roses scale above classic rose, carnation, and jasmine mixes.',
-          },
-        ],
-      },
-      bookingProcess: [
-        {
-          step: 'Share venue details',
-          detail: 'WhatsApp the hall name or home photo with your Valima date.',
-        },
-        { step: 'Design & quote', detail: 'Receive stage layout options tailored to your budget.' },
-        { step: 'On-time setup', detail: 'Installed ahead of guest arrival with clean teardown.' },
-      ],
-      setupTimeline: [
-        { step: 'Setup window', detail: '2–5 hours before event start depending on hall scale.' },
-        { step: 'Teardown', detail: 'Completed promptly after event conclusion.' },
-      ],
-      themes: [
-        {
-          name: 'Royal Emerald & Ivory',
-          description: 'Deep green richness balanced with crisp white florals and gold.',
-        },
-        {
-          name: 'Warm Pearl Shukrana',
-          description: 'Soft cream drapes, jasmine, and brass urli warmth.',
-        },
-      ],
-      areasIntro: 'Serving Shadi Mahals, banquet halls, and homes across Bangalore.',
+      ogImage: HERO_IMAGES.banquet,
       relatedHrefs: [
         '/services/nikah-decoration',
         '/services/reception-decoration',
-        '/services/wedding-setup',
+        '/services/bridal-entry-decoration',
         '/services/car-decoration',
       ],
-      ctaBody:
-        'Send your Valima, Walima, or Shukrana date and venue in Bangalore for a tailored quote.',
+      eyebrow: 'Walima reception · Bangalore',
+      headline: 'Walima / Valima Reception Decoration in Bangalore',
+      subheadline:
+        'Reception couple stages, floral pillars, warm chandeliers, and hall entrance arches across Bengaluru.',
+      storyTitle: 'Walima setups',
+      storyParagraphs: [],
+      highlights: [],
+      gallery: [],
+      trustSignals: ['From ₹5,000', '4.9★ · 82 Google reviews'],
+      waPrefill:
+        "Hi We Decor! I'm planning a Walima reception in Bangalore. Date: _____. Hall: _____. Stage size: _____.",
+      compact: {
+        galleryOrder: [
+          'reception/reception-nagarbhavi-2025-10-02-1.webp',
+          'reception/reception-nagarbhavi-2025-10-02-2.webp',
+          'reception/reception-nagarbhavi-2025-10-02-3.webp',
+          'reception/reception-nagarbhavi-2025-10-02-4.webp',
+          'reception/reception-bengaluru-2025-09-26-3.webp',
+          'reception/reception-bengaluru-2026-03-01-3.webp',
+          '/work/wedding/wedding-reception-floral-backdrop-bangalore.webp',
+          '/work/wedding/wedding-entrance-flower-arch-decoration-bangalore.webp',
+        ],
+        whatWeSetUp: [
+          {
+            label: 'Walima couple stage',
+            detail: '12×8 ft to 24×10 ft draped backdrop with gold pillars and floral arches.',
+          },
+          {
+            label: 'Couple diwan or sofa',
+            detail: 'White-and-gold tufted diwan or velvet sofa centered under the main arch.',
+          },
+          {
+            label: 'Chandeliers and warm lighting',
+            detail: 'Hanging crystal chandeliers, gold candle stands, and warm LED par lights.',
+          },
+          {
+            label: 'Stage front florals',
+            detail: 'Matching fresh rose clusters along the stage edge and side pedestals.',
+          },
+          {
+            label: 'Hall entrance arch',
+            detail: 'Floral doorway arch and welcome board at the Shadi Mahal or hotel lobby.',
+          },
+        ],
+        packages: [
+          {
+            name: 'Intimate Reception Backdrop',
+            priceLabel: 'From ₹5,000',
+            inclusions: [
+              '8×8 ft draped backdrop with floral header',
+              'Warm focus lighting',
+              'Compact front floral clusters',
+              'Setup and same-night teardown',
+            ],
+          },
+          {
+            name: 'Shadi Mahal Walima Stage',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: [
+              '16×10 ft multi-pillar floral stage',
+              'White-and-gold couple diwan',
+              'Gold candle stands and stage wash lights',
+              'Hall entrance welcome easel',
+            ],
+          },
+          {
+            name: 'Grand Banquet Walima',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: [
+              '20×10 ft+ custom floral facade and ceiling drapes',
+              'Crystal chandeliers and full stage carpet',
+              'Full entrance arch and walkway florals',
+              'Dedicated crew for same-day hall turnaround',
+            ],
+          },
+        ],
+        recentSetup: {
+          areaAndDate: 'Nagarbhavi · October 2025',
+          summary:
+            'In October 2025, we styled a Walima reception stage in Nagarbhavi with criss-cross white drapes, five gold pillars with white and lavender floral clusters, tall gold candle stands, and a white-and-gold diwan.',
+        },
+        bookingSteps: [
+          'Send your Walima date, Shadi Mahal or hotel name, and stage size on WhatsApp.',
+          'Pick your backdrop palette and confirm the fixed quote on WhatsApp.',
+          'Our crew installs 3 to 4 hours before dinner and clears up after the reception.',
+        ],
+      },
       faqs: [
         {
-          question: 'What is the starting cost for Valima or Shukrana decoration in Bangalore?',
+          question: 'How much does Walima stage decoration cost in Bangalore?',
           answer:
-            'Intimate home Shukrana and small Walima backdrops start from ₹5,000, while grand Shadi Mahal and banquet reception stages are custom quoted based on stage size and floral coverage.',
+            'Simple reception backdrops start from ₹5,000. Full Shadi Mahal and banquet hall Walima stages with couple diwans, chandeliers, and entrance arches are quoted based on stage width and floral density.',
         },
         {
-          question: 'Can you decorate both our Nikah and Valima stages as a package?',
+          question: 'Do you decorate Shadi Mahals and hotel banquet halls?',
           answer:
-            'Yes. Many Bangalore families book both Nikah and Walima stages together with distinct colour palettes for each day.',
+            'Yes. We work across Shadi Mahals, convention halls, and hotel ballrooms in Bengaluru and coordinate load-in directly with the hall manager.',
         },
         {
-          question: 'Do you set up inside Bangalore Shadi Mahals and community halls?',
+          question: 'What colours work best for an evening Walima reception?',
           answer:
-            'Yes, we regularly coordinate with Shadi Mahal and marriage hall managers across Bengaluru for timely setup and teardown.',
+            'Ivory, white, gold, sage green, blush pink, and deep teal photograph cleanly under warm evening stage lighting.',
+        },
+        {
+          question: 'Are couple seating and stage lighting included?',
+          answer:
+            'Yes. Hall Walima packages include a couple diwan or sofa plus warm LED par lights so portraits have even lighting.',
+        },
+        {
+          question: 'How much setup time do you need before guests arrive?',
+          answer:
+            'We need 3 to 4 hours for a full Walima stage and entrance arch, and complete teardown after the event.',
         },
       ],
     },
-
     'mehndi-decoration': {
       slug: 'mehndi-decoration',
       title: 'Mehndi Decoration in Bangalore — From ₹5,000',
@@ -3933,255 +3524,117 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
 
     'baat-pakki-decoration': {
       slug: 'baat-pakki-decoration',
-      title: 'Baat Pakki Decoration in Bangalore — From ₹5,000',
+      title: 'Baat Pakki, Roka & Mangni Decoration in Bangalore',
       description:
-        'Baat Pakki, Mangni & Nischayathartham home decoration in Bangalore from ₹5,000 — living-room sofa backdrops, shagun platter tables & zero-drill setups.',
+        'Baat Pakki, Roka and Mangni ceremony decoration in Bangalore from ₹5,000. Home floral backdrops, seating and warm lighting. 4.9★ (82 Google reviews).',
       serviceType: 'Baat Pakki decoration',
-      ogImage: SERVICE_IMAGES.engagement,
-      eyebrow: 'Baat Pakki · Mangni · Home Ceremony · Bangalore',
-      headline: 'Baat Pakki & Mangni Decoration in Bangalore — Home Setups',
+      ogImage: HERO_IMAGES.engagement,
+      relatedHrefs: [
+        '/services/engagement-decoration',
+        '/services/nikah-decoration',
+        '/services/floral-decoration',
+        '/services/flower-garlands-bouquets',
+      ],
+      eyebrow: 'Baat Pakki · Roka · Mangni · Bangalore',
+      headline: 'Baat Pakki, Roka & Mangni Decoration in Bangalore',
       subheadline:
-        'Compact, tasteful floral backdrops and shagun-platter styling tailored for 2BHK/3BHK drawing rooms, villas, and private dining spaces when two families formalize a wedding alliance.',
-      storyTitle: 'Warm, uncluttered backdrops for formal family alliance milestones',
-      storyParagraphs: [
-        'Baat Pakki (also celebrated as Mangni, Lagna Patrika, or Nischayathartham talks) marks the formal agreement between two families, almost always hosted inside a home drawing room, terrace apartment, or intimate private dining room.',
-        'Because elder blessings, mithai exchanges, and family photographs happen right in front of the main sofa, bulky engagement stages crowd the room. We design slim 6ft–10ft weighted backdrops paired with fresh roses, mogra strings, and brass urlis that sit flush behind existing seating.',
-        'Beyond the main wall, we style the shagun, dry-fruit, and platter table so family gifts and ceremonial items photograph cleanly without cluttering walkways or drilling into apartment walls.',
-      ],
-      highlights: [
-        {
-          title: 'Living-room proportions',
-          description:
-            'Slim weighted frames sized cleanly behind 3-seater sofas without blocking balcony doors or walkways.',
-        },
-        {
-          title: 'Fresh roses, mogra & soft drapes',
-          description:
-            'Pastel floral rings, ivory chiffon drapes, or traditional saffron marigold and mango-leaf accents.',
-        },
-        {
-          title: 'Shagun & platter table styling',
-          description:
-            'Brass urlis, floating rose petals, tealight holders, and floral runners for ceremonial gift exchanges.',
-        },
-        {
-          title: 'Zero apartment damage',
-          description:
-            'Freestanding bases with protective floor pads — no wall drilling, tape marks, or heavy rigging.',
-        },
-      ],
-      gallery: [
-        img(
-          'engagement',
-          2,
-          'Intimate living-room floral backdrop for Baat Pakki and Mangni in Bangalore'
-        ),
-        img('engagement', 3, 'Warm draped sofa backdrop for home family alliance ceremony'),
-        img(
-          'haldi',
-          1,
-          'Traditional marigold and brass urli corner for auspicious Baat Pakki rituals'
-        ),
-      ],
-      trustSignals: ['From ₹5,000 home setups', 'Zero wall damage', '4.9★ · 82 Google reviews'],
+        'Apartment-friendly floral backdrops, sofa framing, and gift-display styling for intimate family ceremonies at home.',
+      storyTitle: 'Baat Pakki & Roka setups',
+      storyParagraphs: [],
+      highlights: [],
+      gallery: [],
+      trustSignals: ['From ₹5,000', '4.9★ · 82 Google reviews'],
       waPrefill:
-        'Hi We Decor! I need Baat Pakki / Mangni decoration at home in Bangalore. Date: _____. Area: _____. Living room photo attached.',
-      whyChooseUsEyebrow: 'Why families choose us for Baat Pakki & Mangni',
-      whyChoose: [
-        {
-          title: 'Measured for apartments & villas',
-          text: 'We fit your wall width, sofa height, and ceiling fan clearance first so family portraits look balanced.',
-        },
-        {
-          title: 'Quick 60–90 min install',
-          text: 'Quiet, clean setup before the visiting family arrives and tidy teardown afterward.',
-        },
-        {
-          title: 'Private dining & clubhouse ready',
-          text: 'Easy to adapt for boutique restaurant private rooms across Indiranagar, MG Road, and Whitefield.',
-        },
-      ],
-      styles: [
-        {
-          title: 'Pastel Ring & Fairy Lights',
-          description: 'Gold circular frame with blush roses, baby’s breath, and ivory drapes.',
-        },
-        {
-          title: 'Traditional Marigold & Urli',
-          description:
-            'Warm saffron and yellow florals with brass urlis for auspicious morning talks.',
-        },
-        {
-          title: 'Botanical Arch Backdrop',
-          description: 'Eucalyptus greenery and cream roses for contemporary homes and terraces.',
-        },
-        {
-          title: 'Clubhouse & Private Dining Frame',
-          description:
-            'Wider 10ft–12ft draped wall with welcome easel for 30–60 guests in society halls.',
-        },
-      ],
-      idealOccasions: [
-        'Intimate home Baat Pakki',
-        'Mangni & ring-announcement lunches',
-        'Lagna Patrika & Nischayathartham gatherings',
-        'Family shagun & mithai exchanges',
-      ],
-      included: [
-        'Freestanding backdrop frame & matte drapes',
-        'Fresh floral accents & jasmine strings',
-        'Warm 3200K fairy or LED accent lighting',
-        'Delivery, setup & teardown across Bangalore',
-      ],
-      howWeCustomize: [
-        {
-          title: 'Room photo & sofa sizing',
-          description:
-            'Send a quick photo of your sofa wall so we lock clean proportions around existing furniture.',
-        },
-        {
-          title: 'Outfit & floral matching',
-          description:
-            'Coordinate rose, carnation, and drape tones with the couple’s attire and home interiors.',
-        },
-        {
-          title: 'Platter & doorway extras',
-          description:
-            'Add a shagun display corner, main-door floral toran, or entrance brass urlis as needed.',
-        },
-      ],
-      popularDecorationOptions: [
-        {
-          title: 'Home sofa backdrop',
-          description: 'Complete living-room focal frame, drapes, florals, and lights from ₹5,000.',
-        },
-        {
-          title: 'Backdrop + entrance & platter florals',
-          description:
-            'Includes main-door toran, brass urlis, and shagun/mithai table floral bowls.',
-        },
-        {
-          title: 'Clubhouse or PDR alliance setup',
-          description:
-            'Scaled 10ft–12ft frame with welcome signage for joint family dining venues.',
-        },
-      ],
-      suitableVenues: [
-        '2BHK / 3BHK flats',
-        'Independent houses & villas',
-        'Apartment clubhouses',
-        'Hotel private dining rooms',
-      ],
-      optionalAddOns: [
-        'Main-door floral toran',
-        'Brass urlis & floating petals',
-        'Shagun platter table styling',
-        'Custom welcome board',
-      ],
-      budgetConsiderations: {
-        intro: 'Home Baat Pakki setups start from ₹5,000 across Bangalore.',
-        points: [
+        "Hi We Decor! I'm planning a Baat Pakki / Roka at home in Bangalore. Date: _____. Locality: _____.",
+      compact: {
+        whatWeSetUp: [
           {
-            title: 'Floral coverage & stem mix',
-            description:
-              'Corner rose and jasmine pockets keep budgets near ₹5,000; full-frame floral coverage scales up.',
+            label: 'Circular or arch backdrop',
+            detail: '6×6 ft or 8×8 ft freestanding ring or drape frame sized for living rooms.',
           },
           {
-            title: 'Separate gift & entrance corners',
-            description:
-              'Styling an apartment main door, foyer urli console, and mithai table alongside the sofa backdrop adjusts material scope.',
+            label: 'Family sofa framing',
+            detail: 'Fresh rose and greenery clusters arranged cleanly behind your home sofa.',
           },
           {
-            title: 'Apartment vs banquet access',
-            description:
-              'Ground-floor flats and service-lift apartments install fastest; multi-flight stair carry or hotel slots may affect scheduling.',
+            label: 'Shagun and gift display',
+            detail: 'Dressed side table or pedestal for sweets, dry-fruit trays, and gift boxes.',
+          },
+          {
+            label: 'Warm fairy lights',
+            detail: 'Soft warm curtain lights so home photos stay bright without harsh flash.',
+          },
+          {
+            label: 'Doorway welcome floral',
+            detail: 'Simple floral bunch or welcome board at your apartment entrance.',
           },
         ],
+        packages: [
+          {
+            name: 'Living-Room Ring Setup',
+            priceLabel: 'From ₹5,000',
+            inclusions: [
+              '6×6 ft floral ring or drape backdrop',
+              'Warm fairy lights behind sofa',
+              'Zero-mark freestanding base',
+              'Same-evening or next-day teardown',
+            ],
+          },
+          {
+            name: 'Full Home Baat Pakki / Roka',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: [
+              '8×8 ft pastel floral and drape backdrop',
+              'Shagun and gift-tray table styling',
+              'Doorway welcome easel and floral accents',
+              'Warm LED focus lighting',
+            ],
+          },
+          {
+            name: 'Clubhouse Party Hall Setup',
+            priceLabel: 'Custom quote on WhatsApp',
+            inclusions: [
+              '10×8 ft floral arch with couple seating',
+              'Side floral pedestals',
+              'Entrance welcome stand',
+              'Full setup and cleanup',
+            ],
+          },
+        ],
+        recentSetup: {
+          areaAndDate: 'Hanumanthanagar · July 2025',
+          summary:
+            'In July 2025, we installed a circular floral backdrop behind a family sofa in Hanumanthanagar for an intimate home Roka and ring ceremony.',
+        },
+        bookingSteps: [
+          'Send a photo of your living room or clubhouse and your ceremony date on WhatsApp.',
+          'Pick a compact floral frame and confirm the fixed quote on WhatsApp.',
+          'We set up in 90 minutes with zero wall marks and clear up after the function.',
+        ],
       },
-      bookingProcess: [
-        {
-          step: 'Send wall photo',
-          detail: 'Share your date, Bangalore locality, and photo of the sofa wall or dining room.',
-        },
-        {
-          step: 'Pick a backdrop direction',
-          detail: 'Select pastel ring, arch, or traditional marigold-and-urli styling.',
-        },
-        {
-          step: 'Approve transparent quote',
-          detail: 'Lock exact dimensions, floral colours, and optional add-ons via WhatsApp.',
-        },
-        {
-          step: 'Same-day setup',
-          detail: 'Completed quietly in 60–90 minutes before the visiting family arrives.',
-        },
-      ],
-      setupTimeline: [
-        {
-          step: 'Pre-event confirmation',
-          detail: 'Confirm apartment gate entry, lift timing, and room arrangement a day prior.',
-        },
-        { step: 'Setup window', detail: '60–90 minutes completed ahead of family arrival.' },
-        { step: 'Teardown', detail: 'Same evening or next morning at your convenience.' },
-      ],
-      themes: [
-        {
-          name: 'Cream & Blush',
-          description: 'Subtle pastel roses, white drapes, and warm fairy lights.',
-        },
-        {
-          name: 'Saffron & Brass',
-          description: 'Traditional auspicious marigold garlands with brass urli bowls.',
-        },
-        {
-          name: 'Ivory & Mogra',
-          description:
-            'Fragrant jasmine strands paired with clean cream backdrops for home rituals.',
-        },
-        {
-          name: 'Sage & Peach Minimal',
-          description: 'Modern foliage and soft peach blooms for understated drawing-room photos.',
-        },
-      ],
-      areasIntro: 'Available across apartments, villas, and private dining venues in Bengaluru.',
-      relatedHrefs: [
-        '/services/roka-decoration',
-        '/services/engagement-decoration',
-        '/services/home-decoration',
-        '/services/wedding-setup',
-      ],
-      ctaBody:
-        'Send your Baat Pakki date and living-room photo on WhatsApp for a fast ₹5,000+ quote.',
       faqs: [
         {
-          question: 'How much does Baat Pakki decoration cost in Bangalore?',
+          question: 'How much does Baat Pakki or Roka decoration cost at home?',
           answer:
-            'Intimate home Baat Pakki and Mangni backdrops start from ₹5,000 across Bangalore, including freestanding backdrop frame, fresh floral pockets, warm lighting, and teardown.',
+            'Home Baat Pakki, Roka, and Mangni backdrops start from ₹5,000 for a compact floral ring or draped frame. Adding gift-table styling and entrance florals is quoted based on your room.',
         },
         {
-          question: 'How does Baat Pakki decor differ from a full Roka or Engagement setup?',
+          question: 'Will the backdrop fit in a 2BHK or 3BHK living room?',
           answer:
-            'Baat Pakki setups are designed specifically to leave living-room sofas, dining walkways, and elder seating open for family conversation and shagun exchanges rather than replacing home furniture with a formal stage.',
+            'Yes. We scale frames to 6 ft or 8 ft wide so they sit neatly behind your existing sofa without blocking doors or dining areas.',
         },
         {
-          question: 'How much space is needed behind our living room sofa?',
+          question: 'Do you tape or drill anything into painted apartment walls?',
           answer:
-            'Only about 1.5–2 feet of depth behind your sofa is needed for our slim weighted backdrop stands, with zero wall drilling or tape.',
+            'Never. Every frame uses weighted freestanding bases with floor pads so your paint and tiles stay untouched.',
         },
         {
-          question:
-            'Can you style hotel private dining rooms in Indiranagar, MG Road, or Whitefield?',
+          question: 'How long does a home Roka or Baat Pakki setup take?',
           answer:
-            'Yes. We regularly set up compact, zero-rigging backdrops inside restaurant private dining rooms and boutique hotel lounges across central and east Bangalore.',
-        },
-        {
-          question: 'Do you also decorate the shagun and mithai gift table?',
-          answer:
-            'Yes. We can add brass urlis, rose petals, tealight holders, and floral table runners to frame shagun envelopes, fruit baskets, and traditional gifts neatly.',
+            'Installation takes about 90 minutes, and we can often accommodate bookings with 2 to 3 days notice.',
         },
       ],
     },
-
     'shukrana-decoration': {
       slug: 'shukrana-decoration',
       title: 'Shukrana Decoration in Bangalore — From ₹5,000',

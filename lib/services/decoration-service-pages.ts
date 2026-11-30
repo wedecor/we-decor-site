@@ -55,7 +55,6 @@ export type HighIntentServiceSlug =
   | 'car-decoration'
   | 'naming-ceremony-decoration'
   | 'reception-decoration'
-  | 'roka-decoration'
   | 'valima-decoration'
   | 'mehndi-decoration'
   | 'bridal-shower-decoration'
@@ -129,6 +128,8 @@ export type CompactServiceConfig = {
     summary: string;
   };
   bookingSteps: string[];
+  /** Optional explicit filename order for the 8-photo gallery. */
+  galleryOrder?: string[];
 };
 
 export type DecorationServicePageConfig = {

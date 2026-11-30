@@ -80,7 +80,7 @@ export const PRICING_PACKAGES: readonly PricingPackage[] = [
     priceFrom: FLORAL_START_INR,
     description:
       'Apartment-friendly floral rings, ivory drapes, and shagun corner styling for intimate home ceremonies.',
-    servicePageHref: '/services/roka-decoration',
+    servicePageHref: '/services/baat-pakki-decoration',
   },
   {
     slug: 'baat-pakki-decoration',

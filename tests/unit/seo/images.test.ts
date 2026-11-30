@@ -63,18 +63,14 @@ describe('portfolio manifest (work-images.ts)', () => {
     // Slugs with 0 direct/alsoFor photos hide their gallery until real or approved photos are tagged in Deploy 2–4.
     const KNOWN_EMPTY: string[] = [
       'tent-balloon-setup',
-      'nikah-decoration',
       'balloon-decoration',
       'anniversary-decoration',
       'floral-decoration',
       'terrace-decoration',
       'reception-decoration',
-      'roka-decoration',
-      'valima-decoration',
       'mehndi-decoration',
       'bridal-shower-decoration',
       'housewarming-decoration',
-      'baat-pakki-decoration',
       'shukrana-decoration',
       'half-saree-decoration',
       'bridal-entry-decoration',

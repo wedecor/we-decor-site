@@ -121,8 +121,18 @@ export default function DecorationServicePage({ config }: Props) {
   const serviceLocalities = getServiceLocalitiesFor(servicePath);
   const whyChoose = config.whyChoose ?? DEFAULT_WHY_CHOOSE;
   const faqs = faqsFor(config);
-  const rawWorkPhotos = workTiles(diversifyWorkImages(workForService(config.slug)).slice(0, 8));
   const compact = config.compact;
+  const servicePhotos = workForService(config.slug);
+  const orderedPhotos = compact?.galleryOrder?.length
+    ? [...servicePhotos]
+        .sort((a, b) => {
+          const ai = compact.galleryOrder!.indexOf(a.file);
+          const bi = compact.galleryOrder!.indexOf(b.file);
+          return (ai === -1 ? 999 : ai) - (bi === -1 ? 999 : bi);
+        })
+        .slice(0, 8)
+    : diversifyWorkImages(servicePhotos).slice(0, 8);
+  const rawWorkPhotos = workTiles(orderedPhotos);
   const workPhotos = compact
     ? rawWorkPhotos.map((tile) => {
         if (tile.href) return tile;

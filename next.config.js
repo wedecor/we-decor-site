@@ -27,18 +27,16 @@ const nextConfig = {
   eslint: { ignoreDuringBuilds: false },
   typescript: { ignoreBuildErrors: false },
   images: {
-    formats: ['image/webp', 'image/avif'],
-    // Allow explicit quality props used by service/home cards (Next 16 requires listing these)
+    // Cloudinary resizes and picks the format. This loader never calls /_next/image.
+    loader: 'custom',
+    loaderFile: './lib/cloudinaryLoader.ts',
+    // Next still builds the srcset from these widths and passes each one to the loader.
+    // 2400 matches the banquet hero source so a phone 100svh crop can request the native frame.
     qualities: [65, 70, 72, 75, 80],
-    // 2400 matches the banquet hero source so a phone 100svh crop can
-    // request the native frame. Other images keep sizes tight enough
-    // that they never pick it.
     deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 2400],
     imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
     remotePatterns: [
       { protocol: 'https', hostname: 'res.cloudinary.com', pathname: '/dux3m2saz/**' },
-      { protocol: 'https', hostname: 'wedecorevents.com', pathname: '/**' },
-      { protocol: 'https', hostname: 'www.wedecorevents.com', pathname: '/**' },
     ],
   },
   experimental: {
@@ -86,10 +84,15 @@ const nextConfig = {
         destination: '/locations/:slug',
         permanent: true,
       },
-      // Legacy wedding service slug & removed test page
+      // Legacy wedding & merged service slugs
       {
         source: '/services/wedding-decoration',
         destination: '/services/wedding-setup',
+        permanent: true,
+      },
+      {
+        source: '/services/roka-decoration',
+        destination: '/services/baat-pakki-decoration',
         permanent: true,
       },
       {

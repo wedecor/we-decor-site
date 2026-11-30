@@ -86,7 +86,6 @@ export const SERVICE_PATHS = {
   'car-decoration': '/services/car-decoration',
   'naming-ceremony-decoration': '/services/naming-ceremony-decoration',
   'reception-decoration': '/services/reception-decoration',
-  'roka-decoration': '/services/roka-decoration',
   'valima-decoration': '/services/valima-decoration',
   'mehndi-decoration': '/services/mehndi-decoration',
   'bridal-shower-decoration': '/services/bridal-shower-decoration',

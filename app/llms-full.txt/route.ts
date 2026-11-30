@@ -54,7 +54,6 @@ export async function GET() {
 | Nikah, Walima & Shukrana Ceremony Decor | ₹5,000 | Shadi mahals, banquet halls, mosques, homes | ${base}/services/nikah-decoration |
 | Valima, Walima & Shukrana Stage Decor | ₹5,000 | Shadi mahals, banquet halls, homes | ${base}/services/valima-decoration |
 | Wedding Reception Stage Decoration | ₹5,000 | Convention halls, hotels, choultries | ${base}/services/reception-decoration |
-| Roka & Baat Pakki Ceremony Decor | ₹5,000 | Homes, apartments, clubhouses | ${base}/services/roka-decoration |
 | Naming Ceremony & Cradle Decor | ₹5,000 | Homes, apartments, party halls | ${base}/services/naming-ceremony-decoration |
 | Mehndi Ceremony Decoration | ₹5,000 | Homes, terraces, banquet lawns | ${base}/services/mehndi-decoration |
 | Bridal Shower & Bride-to-Be Decor | ₹5,000 | Hotels, apartments, cafés, terraces | ${base}/services/bridal-shower-decoration |

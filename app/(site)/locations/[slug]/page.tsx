@@ -103,7 +103,7 @@ const ADDITIONAL_CEREMONY_LINKS: ReadonlyArray<{ href: string; label: string; pr
     price: 'From ₹5,000',
   },
   {
-    href: '/services/roka-decoration',
+    href: '/services/baat-pakki-decoration',
     label: 'Roka Ceremony Decoration',
     price: 'From ₹5,000',
   },

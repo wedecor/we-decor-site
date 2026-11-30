@@ -50,13 +50,6 @@ const SERVICES_CATALOG = [
       'Evening wedding reception couple stages, floral arches, warm chandeliers, and banquet entrance arches across Bangalore.',
   },
   {
-    name: 'Roka & Baat Pakki Home Decoration',
-    price: 'From ₹5,000',
-    path: '/services/roka-decoration',
-    summary:
-      'Intimate living-room floral rings, drapes, and apartment-safe backdrops for Roka and Baat Pakki ceremonies.',
-  },
-  {
     name: 'Naming Ceremony & Cradle Decoration',
     price: 'From ₹5,000',
     path: '/services/naming-ceremony-decoration',
