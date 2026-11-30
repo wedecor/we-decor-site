@@ -244,7 +244,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
         },
         {
           name: 'Terrace or Clubhouse Haldi',
-          priceLabel: 'TODO: confirm tier price (e.g. ₹9,500–₹14,000)',
+          priceLabel: 'Custom quote on WhatsApp',
           inclusions: [
             '10×8 ft dense marigold and banana-leaf backdrop',
             'Weighted stands for open terraces',
@@ -254,7 +254,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
         },
         {
           name: 'Lawn or Hall Haldi Stage',
-          priceLabel: 'TODO: confirm tier price (e.g. ₹18,000+)',
+          priceLabel: 'Custom quote on WhatsApp',
           inclusions: [
             '12×9 ft floral stage with canopy',
             'Separate portrait corner and entrance arch',
@@ -266,11 +266,11 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
       recentSetup: {
         areaAndDate: 'Ulsoor · August 2025',
         summary:
-          'We set up a home Haldi backdrop in Ulsoor using fresh genda phool curtains, warm fairy lights, and low seating for the family morning ritual. TODO: add exact venue type and final client budget if you want them shown here.',
+          'In August 2025, we built an indoor Haldi backdrop in Ulsoor with white and pale-yellow satin drapes, a dense floral header of yellow, peach, white, and red blooms, and matching floral tie-backs on both sides.',
       },
       bookingSteps: [
         'Send your Haldi date, locality, and a photo of the room or terrace on WhatsApp.',
-        'Pick a marigold design and confirm the fixed quote after a free site check.',
+        'Pick a marigold design and confirm the fixed quote on WhatsApp.',
         'Our team arrives early, builds on freestanding frames, and clears up after rituals.',
       ],
     },
@@ -362,7 +362,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
         },
         {
           name: 'Clubhouse or Boutique Hall',
-          priceLabel: 'TODO: confirm tier price (e.g. ₹12,000–₹18,000)',
+          priceLabel: 'Custom quote on WhatsApp',
           inclusions: [
             '12×8 ft fresh-and-faux floral arch',
             'Couple sofa with side floral stands',
@@ -372,7 +372,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
         },
         {
           name: 'Banquet Stage & Entrance',
-          priceLabel: 'TODO: confirm tier price (e.g. ₹22,000+)',
+          priceLabel: 'Custom quote on WhatsApp',
           inclusions: [
             '16×10 ft custom floral stage backdrop',
             'Couple seating, risers, and carpet runner',
@@ -384,7 +384,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
       recentSetup: {
         areaAndDate: 'Girinagar · July 2025',
         summary:
-          'We built an engagement stage in Girinagar with a pastel floral backdrop, couple sofa framing, and warm stage lighting for evening family photos. TODO: add exact hall name and final client budget if you want them shown here.',
+          'In July 2025, we set up an engagement backdrop in Girinagar with white and pink drapes, a top floral cluster of pink, red, and white roses with matching side tie-backs, and a gold-trimmed cream tufted chair.',
       },
       bookingSteps: [
         'Share your engagement date, venue photos, and outfit palette on WhatsApp.',

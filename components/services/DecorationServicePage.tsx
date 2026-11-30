@@ -121,8 +121,19 @@ export default function DecorationServicePage({ config }: Props) {
   const serviceLocalities = getServiceLocalitiesFor(servicePath);
   const whyChoose = config.whyChoose ?? DEFAULT_WHY_CHOOSE;
   const faqs = faqsFor(config);
-  const workPhotos = workTiles(diversifyWorkImages(workForService(config.slug)).slice(0, 8));
+  const rawWorkPhotos = workTiles(diversifyWorkImages(workForService(config.slug)).slice(0, 8));
   const compact = config.compact;
+  const workPhotos = compact
+    ? rawWorkPhotos.map((tile) => {
+        if (tile.href) return tile;
+        const short = tile.alt
+          .replace(/\s+by\s+We Decor.*$/i, '')
+          .replace(/\s+in\s+(Bangalore|Bengaluru).*$/i, '')
+          .replace(/\s*—\s*(wide stage view|floral detail.*|full venue setup).*$/i, '')
+          .trim();
+        return { ...tile, caption: short || tile.caption };
+      })
+    : rawWorkPhotos;
 
   if (compact) {
     return (
