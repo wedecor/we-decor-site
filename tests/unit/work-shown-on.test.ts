@@ -46,8 +46,6 @@ describe('workShownOn locality grids', () => {
     expect(workForService('haldi-decoration').length).toBeGreaterThan(0);
     expect(workForService('birthday-decoration').length).toBeGreaterThan(0);
     expect(workForService('engagement-decoration').length).toBeGreaterThan(0);
-    expect(workForService('balloon-decoration').length).toBeGreaterThan(0);
-    expect(workForService('floral-decoration').length).toBeGreaterThan(0);
     expect(workForService('room-decoration').length).toBeGreaterThan(0);
   });
 

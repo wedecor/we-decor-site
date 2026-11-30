@@ -115,6 +115,22 @@ export type ServiceProcessStep = {
   detail: string;
 };
 
+export type CompactServicePackage = {
+  name: string;
+  priceLabel: string;
+  inclusions: string[];
+};
+
+export type CompactServiceConfig = {
+  whatWeSetUp: { label: string; detail: string }[];
+  packages: CompactServicePackage[];
+  recentSetup: {
+    areaAndDate: string;
+    summary: string;
+  };
+  bookingSteps: string[];
+};
+
 export type DecorationServicePageConfig = {
   slug: DecorationServiceSlug;
   /** SEO title segment (metadata unchanged in structure) */
@@ -160,6 +176,7 @@ export type DecorationServicePageConfig = {
   budgetConsiderations?: { intro: string; points: ServiceGuidanceItem[] };
   bookingProcess?: ServiceProcessStep[];
   setupTimeline?: ServiceProcessStep[];
+  compact?: CompactServiceConfig;
 };
 
 const LEGACY_DECORATION_SERVICE_PAGES: Record<
@@ -168,447 +185,238 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
 > = {
   'haldi-decoration': {
     slug: 'haldi-decoration',
-    title: 'Haldi Decoration in Bangalore — Home & Stage Setups from ₹5,000',
+    title: 'Haldi Decoration in Bangalore — From ₹5,000',
     description:
-      'Haldi ceremony decoration in Bangalore from ₹5,000 — home haldi setups with urli, marigold backdrops, floral canopies & apartment-friendly styling. 4.9★ rated.',
+      'Haldi decoration in Bangalore from ₹5,000. Marigold backdrops, brass urlis and home or terrace setups across Bengaluru. 4.9★ (82 Google reviews). Free quote.',
     serviceType: 'Haldi decoration',
     ogImage: SERVICE_IMAGES.haldi,
     coreServiceId: 'haldi-decoration',
     relatedHrefs: [
+      '/services/mehndi-decoration',
       '/services/floral-decoration',
       '/services/wedding-setup',
-      '/services/engagement-decoration',
+      '/services/flower-garlands-bouquets',
     ],
     eyebrow: 'Haldi ceremonies · Bangalore',
-    headline: 'Haldi Ceremony Decoration in Bangalore — Home & Stage Setups',
+    headline: 'Haldi Decoration in Bangalore',
     subheadline:
-      'Bright marigold backdrops, brass urli seating, and apartment-friendly turmeric floor protection planned for homes, clubhouses, and banquet halls across Bangalore.',
-    storyTitle: 'A practical haldi checklist',
-    storyParagraphs: [
-      'Share a venue photo, ceremony time, guest count, and the areas likely to get turmeric on them. We can then suggest a backdrop, seating, floor coverage, and a layout that keeps the ritual zone separate from the photo area.',
-      'For a simple home haldi, the focus can stay on a compact marigold frame and floor seating. Larger lawns and banquet spaces can accommodate an entry, ritual seating, and a separate portrait corner. Both budget-conscious and more detailed floral options are quoted after the brief is clear.',
-      'Morning events need a confirmed access time. For terraces and lawns, we also discuss shade, wind, rain cover, and where décor can be removed after the ceremony.',
-    ],
-    highlights: [
-      {
-        title: 'Turmeric-aware layout',
-        description: 'Separate ritual seating and photo areas where the venue allows.',
-      },
-      {
-        title: 'Early access planning',
-        description: 'Setup timing is agreed around morning rituals and venue access.',
-      },
-      {
-        title: 'Outdoor considerations',
-        description: 'Wind, sun, rain cover, and weighted décor are reviewed for open spaces.',
-      },
-      {
-        title: 'Removal after rituals',
-        description: 'Teardown requirements are confirmed in the event scope.',
-      },
-    ],
-    gallery: [GALLERY.haldi, GALLERY.wedding, GALLERY.birthday],
-    testimonial: {
-      quote:
-        'The marigold backdrop looked stunning in every photo. Setup was calm and finished before our families arrived.',
-      attribution: 'Haldi ceremony · South Bangalore',
-    },
-    trustSignals: [
-      'Quotes with itemized scope',
-      'Venue photos reviewed before quoting',
-      'Setup and removal timing confirmed',
-    ],
-    howWeCustomize: [
-      {
-        title: 'Ritual requirements',
-        description:
-          'We plan the haldi seating, splash zone, and photo area around your family’s ceremony flow.',
-      },
-      {
-        title: 'Venue conditions',
-        description:
-          'Home, lawn, terrace, and hall layouts are reviewed for access, shade, and practical support points.',
-      },
-      {
-        title: 'Colour and material direction',
-        description:
-          'Marigolds, drapes, rugs, and accents can follow a traditional, minimal, or floral-led look.',
-      },
-      {
-        title: 'Guest scale and budget',
-        description:
-          'The décor density and number of areas are shaped around the guest count and your priorities.',
-      },
-    ],
-    popularDecorationOptions: [
-      {
-        title: 'Brass urli marigold haldi setup',
-        description:
-          'Warm yellow and orange marigold garlands, brass urlis, and low seating for an intimate ceremony.',
-      },
-      {
-        title: 'Pastel haldi corner',
-        description: 'A softer floral-and-fabric direction for portraits and family photographs.',
-      },
-      {
-        title: 'Apartment terrace haldi decor',
-        description:
-          'Weather-aware seating, shade, and a separate photo zone for Bangalore apartment terraces and lawns.',
-      },
-    ],
-    suitableVenues: [
-      'Apartments and villas',
-      'Banquet halls',
-      'Lawns and gardens',
-      'Rooftop terraces',
-    ],
-    optionalAddOns: [
-      'Traditional Chappara decoration & coconut/banana leaf entrance backdrop',
-      'Turmeric-safe floor drop-cloth protection',
-      'Brass urlis and flower-petal bowls',
-      'Family portrait seating',
-      'Welcome signage',
-      'Post-ceremony removal',
-    ],
-    budgetConsiderations: {
-      intro:
-        'We do not use one-size-fits-all bundles; your quote follows the ceremony brief and site review.',
-      points: [
+      'Marigold backdrops, brass urlis, and turmeric-safe home or terrace setups across Bengaluru.',
+    storyTitle: 'Haldi setups',
+    storyParagraphs: [],
+    highlights: [],
+    gallery: [],
+    trustSignals: ['From ₹5,000', '4.9★ · 82 Google reviews'],
+    waPrefill:
+      "Hi We Decor! I'm looking for Haldi decoration in Bangalore. Date: _____. Locality: _____. Venue type: _____.",
+    compact: {
+      whatWeSetUp: [
         {
-          title: 'Floral density',
-          description:
-            'Fresh-flower quantity, colour mix, and coverage affect the materials required.',
+          label: 'Marigold backdrop frame',
+          detail: '8×8 ft or 10×8 ft freestanding frame with fresh yellow and orange marigold.',
         },
         {
-          title: 'Site conditions',
-          description:
-            'Outdoor anchoring, shade, weather backup, and early access can change the installation needs.',
+          label: 'Brass urlis and petals',
+          detail: 'Two to four brass urlis filled with water, marigold, and rose petals.',
         },
         {
-          title: 'Event zones',
-          description:
-            'A ritual area, seating, entry, and portrait backdrop each add separate work and materials.',
+          label: 'Bride or groom seating',
+          detail: 'Low wooden chowki or cane chair with yellow bolsters and cushions.',
+        },
+        {
+          label: 'Turmeric floor sheet',
+          detail: 'Protective floor mat under the seating zone so tiles stay clean.',
+        },
+        {
+          label: 'Lighting and drapes',
+          detail: 'Sheer yellow or white drapes with warm LED focus lights for morning photos.',
         },
       ],
+      packages: [
+        {
+          name: 'Home Haldi Setup',
+          priceLabel: 'From ₹5,000',
+          inclusions: [
+            '8×8 ft marigold and drape backdrop',
+            'Seating chowki with cushions',
+            '2 brass urlis with fresh petals',
+            'Turmeric floor sheet and teardown',
+          ],
+        },
+        {
+          name: 'Terrace or Clubhouse Haldi',
+          priceLabel: 'TODO: confirm tier price (e.g. ₹9,500–₹14,000)',
+          inclusions: [
+            '10×8 ft dense marigold and banana-leaf backdrop',
+            'Weighted stands for open terraces',
+            '4 brass urlis and side floral bunches',
+            'Warm focus lighting and cleanup',
+          ],
+        },
+        {
+          name: 'Lawn or Hall Haldi Stage',
+          priceLabel: 'TODO: confirm tier price (e.g. ₹18,000+)',
+          inclusions: [
+            '12×9 ft floral stage with canopy',
+            'Separate portrait corner and entrance arch',
+            'Full urli pathway and floral hangings',
+            'Early-morning crew load-in and strike',
+          ],
+        },
+      ],
+      recentSetup: {
+        areaAndDate: 'Ulsoor · August 2025',
+        summary:
+          'We set up a home Haldi backdrop in Ulsoor using fresh genda phool curtains, warm fairy lights, and low seating for the family morning ritual. TODO: add exact venue type and final client budget if you want them shown here.',
+      },
+      bookingSteps: [
+        'Send your Haldi date, locality, and a photo of the room or terrace on WhatsApp.',
+        'Pick a marigold design and confirm the fixed quote after a free site check.',
+        'Our team arrives early, builds on freestanding frames, and clears up after rituals.',
+      ],
     },
-    bookingProcess: [
-      {
-        step: 'Share the brief',
-        detail: 'Send the date, venue photos, ceremony time, guest count, and preferred style.',
-      },
-      {
-        step: 'Review the layout',
-        detail: 'We discuss ritual placement, photo space, access, and outdoor conditions.',
-      },
-      {
-        step: 'Confirm the scope',
-        detail: 'You receive a custom quote with the agreed décor areas and removal needs.',
-      },
-      {
-        step: 'Coordinate setup',
-        detail: 'We confirm venue entry and installation timing before the ceremony day.',
-      },
-    ],
-    setupTimeline: [
-      {
-        step: 'Before arrival',
-        detail: 'Venue access, ritual timing, and weather backup are reconfirmed.',
-      },
-      {
-        step: 'Installation',
-        detail: 'The team prepares the backdrop, seating, and floor coverage in the agreed window.',
-      },
-      {
-        step: 'After rituals',
-        detail: 'Removal is completed when included in the confirmed scope.',
-      },
-    ],
-    themes: [
-      {
-        name: 'Traditional marigold',
-        description:
-          'Classic yellow and orange marigold garlands with brass accents for a ritual-first home or lawn ceremony.',
-      },
-      {
-        name: 'Bohemian',
-        description:
-          'Layered florals, macramé, and soft drapes for a relaxed outdoor or terrace haldi.',
-      },
-      {
-        name: 'Minimalist white & yellow',
-        description:
-          'Clean white florals with restrained yellow accents for intimate apartment setups.',
-      },
-      {
-        name: 'Rustic outdoor',
-        description:
-          'Wooden crates, marigold pots, and fairy lights suited to farmhouses and open lawns.',
-      },
-      {
-        name: 'Pastel fusion',
-        description:
-          'Soft peach, ivory, and pale yellow tones for a contemporary family photo zone.',
-      },
-      {
-        name: 'Temple-inspired',
-        description:
-          'Structured floral frames and traditional motifs that photograph well for morning rituals.',
-      },
-    ],
-    waPrefill:
-      "Hi We Decor! I'd like haldi decoration in Bangalore. Date: _____. Venue: _____. Ceremony time: _____.",
     faqs: [
       {
-        question: 'Can you protect the area from turmeric stains?',
+        question: 'How much does Haldi decoration cost in Bangalore?',
         answer:
-          'We discuss the ritual area and available floor protection with you before quoting. Please share venue photos and any venue restrictions.',
+          'Home Haldi setups start from ₹5,000 for an 8×8 ft marigold backdrop, seating, and urlis. Larger terrace or hall setups cost more based on flower density and stage width.',
       },
       {
-        question: 'Do you decorate outdoor haldi venues?',
+        question: 'How long does Haldi setup take?',
         answer:
-          'Yes, subject to the venue conditions. We review shade, wind, rain backup, access, and where installations can be safely secured.',
+          'A home setup takes 90 minutes to 2 hours. For morning ceremonies, we arrive early so everything is ready before family rituals begin.',
       },
       {
-        question: 'What time do you set up for a morning haldi?',
+        question: 'Can you set up in apartments or on open terraces?',
         answer:
-          'Setup depends on venue access and the ceremony start time. Confirm both early so the team can plan the installation window.',
+          'Yes. We use freestanding frames with zero wall nails or tape. For open terraces, we bring weighted stands so wind does not tip the backdrop.',
       },
       {
-        question: 'Can the backdrop be separate from the haldi ritual area?',
+        question: 'Do you use fresh marigolds or artificial flowers?',
         answer:
-          'Yes. A separate portrait backdrop helps keep photos and seating usable while the ritual is underway, where space permits.',
+          'We mostly use fresh marigold, jasmine, and mango leaves sourced the same morning. Artificial florals are also available if you want a multi-day setup.',
       },
       {
-        question: 'Do you remove the décor after the event?',
+        question: 'How do you protect home tiles from turmeric stains?',
         answer:
-          'Removal can be included in the agreed scope. Let us know the venue checkout time when you enquire.',
-      },
-      {
-        question: 'Can I choose a simple haldi setup on a budget?',
-        answer:
-          'Yes. We can suggest a focused backdrop and seating arrangement after reviewing your space and priorities.',
-      },
-      {
-        question: 'What if the weather turns during an outdoor morning ceremony?',
-        answer:
-          'We discuss covered backup areas and which décor items can move indoors. Final decisions depend on the venue layout and access on the day.',
-      },
-      {
-        question: 'Can seating be placed away from the turmeric application area?',
-        answer:
-          'Where space allows, guest seating and portrait areas can be separated from the ritual zone so guests and cameras stay clearer of splash.',
+          'We lay a waterproof mat under the Haldi seating zone and keep guest chairs slightly back from the splash area.',
       },
     ],
   },
   'engagement-decoration': {
     slug: 'engagement-decoration',
-    title: 'Engagement & Roka Ceremony Decoration Bangalore — From ₹5,000',
+    title: 'Engagement Decoration in Bangalore — From ₹5,000',
     description:
-      'Engagement, Roka ceremony & Baat Pakki decoration in Bangalore from ₹5,000 — intimate home setups, couple stages, floral arches & ring plinths. 4.9★ rated.',
+      'Engagement and ring ceremony decoration in Bangalore from ₹5,000. Fresh floral stages, couple seating and hall setups. 4.9★ (82 Google reviews). Free quote.',
     serviceType: 'Engagement decoration',
     ogImage: SERVICE_IMAGES.engagement,
-    eyebrow: 'Engagement & Roka ceremonies · Bangalore',
-    headline: 'Engagement, Roka & Baat Pakki Decoration in Bangalore',
+    relatedHrefs: [
+      '/services/baat-pakki-decoration',
+      '/services/proposal-decoration',
+      '/services/wedding-setup',
+      '/services/reception-decoration',
+    ],
+    eyebrow: 'Engagement & ring ceremony · Bangalore',
+    headline: 'Engagement Decoration in Bangalore',
     subheadline:
-      'Chic floral arches, pastel stages, intimate Roka backdrops, and Baat Pakki ceremony setups planned for banquet halls and home celebrations in Bangalore.',
-    storyTitle: 'Plan the ceremony area first',
-    storyParagraphs: [
-      'An engagement setup works best when the ring exchange, family seating, and photographer positions are considered together. Send the venue dimensions or photos and we will suggest a backdrop scale that does not crowd the room.',
-      'For a home event, a compact floral or fabric frame may be enough. For a banquet or rooftop, you may want a stage, entry treatment, and a defined photo area. Colour choices can follow outfits, invitations, or a simple neutral palette.',
-      'The scope is quoted after the venue and event flow are reviewed, so you can decide between a restrained setup and a fuller event design.',
-    ],
-    highlights: [
-      {
-        title: 'Ring-exchange backdrop',
-        description: 'Sized after reviewing the couple seating and room width.',
-      },
-      {
-        title: 'Evening lighting plan',
-        description: 'Lighting needs are discussed with the venue for after-dark events.',
-      },
-      {
-        title: 'Family-photo space',
-        description: 'A clear area can be reserved for group portraits.',
-      },
-      {
-        title: 'Palette coordination',
-        description: 'Florals, drapes, and balloons can follow attire or invitation colours.',
-      },
-    ],
-    gallery: [
-      { src: SERVICE_IMAGES.engagement, caption: 'Engagement stage & florals' },
-      GALLERY.wedding,
-      GALLERY.haldi,
-    ],
-    testimonial: {
-      quote:
-        'Our engagement setup felt elegant and intimate. Guests kept asking who designed the florals.',
-      attribution: 'Engagement · Indiranagar',
-    },
-    trustSignals: [
-      'Venue photos reviewed before quoting',
-      'Itemized décor scope',
-      'Installation timing agreed in advance',
-    ],
-    howWeCustomize: [
-      {
-        title: 'Couple and family requirements',
-        description:
-          'The ring-exchange moment, family seating, and photography needs guide the layout.',
-      },
-      {
-        title: 'Venue proportions',
-        description:
-          'We size the focal backdrop around the room width, ceiling height, and guest movement.',
-      },
-      {
-        title: 'Visual style',
-        description:
-          'Florals, fabric, lighting, and colour can complement attire, invitations, or a chosen mood.',
-      },
-      {
-        title: 'Celebration scale',
-        description:
-          'A home gathering and a banquet function receive different zone planning and material quantities.',
-      },
-    ],
-    popularDecorationOptions: [
-      {
-        title: 'Ring exchange stage decoration Bangalore',
-        description: 'A clean, flower-led focal point for the ring exchange and portraits.',
-      },
-      {
-        title: 'Soft drape setting',
-        description:
-          'Layered fabric, 3200K warm photography lighting, and coordinated seating for an intimate ceremony.',
-      },
-      {
-        title: 'Boho pampas grass engagement backdrop',
-        description:
-          'Textured pampas grass, neutral blooms, and couple initials neon ring setup for modern venues.',
-      },
-    ],
-    suitableVenues: ['Private homes', 'Banquet halls', 'Hotels', 'Rooftop venues', 'Clubhouses'],
-    optionalAddOns: [
-      'Couple initials neon ring setup',
-      '3200K warm photography lighting',
-      'Couple seating',
-      'Family-photo corner',
-      'Welcome signage',
-      'Entry styling',
-    ],
-    budgetConsiderations: {
-      intro: 'Costs are guided by your venue, visual direction, and the areas you choose to style.',
-      points: [
+      'Floral ring-ceremony backdrops, couple seating, and warm lighting for homes and banquet halls.',
+    storyTitle: 'Engagement setups',
+    storyParagraphs: [],
+    highlights: [],
+    gallery: [],
+    trustSignals: ['From ₹5,000', '4.9★ · 82 Google reviews'],
+    waPrefill:
+      "Hi We Decor! I'm planning an engagement in Bangalore. Date: _____. Locality: _____. Venue type: _____.",
+    compact: {
+      whatWeSetUp: [
         {
-          title: 'Backdrop scale',
-          description:
-            'Dimensions, support structure, and floral or fabric coverage shape material needs.',
+          label: 'Floral ring-ceremony backdrop',
+          detail: '8×8 ft to 16×9 ft arch, circle, or panel frame with roses and greens.',
         },
         {
-          title: 'Lighting and florals',
-          description:
-            'The selected flower varieties, lighting treatment, and finish level affect the quote.',
+          label: 'Couple seating',
+          detail: 'Two-seater sofa or pair of high-back chairs styled to match your outfits.',
         },
         {
-          title: 'Additional zones',
-          description:
-            'Separate entry, seating, and portrait areas are scoped only when they serve the event.',
+          label: 'Ring-exchange plinth',
+          detail: 'Floral pedestal or centre table positioned cleanly for photos.',
+        },
+        {
+          label: 'Stage and warm lighting',
+          detail: 'LED warm par lights and fairy-light curtains for evening hall shoots.',
+        },
+        {
+          label: 'Entrance welcome board',
+          detail: 'Floral easel sign at the hall door or apartment lobby.',
         },
       ],
+      packages: [
+        {
+          name: 'Home Ring Ceremony',
+          priceLabel: 'From ₹5,000',
+          inclusions: [
+            '8×8 ft floral or drape backdrop',
+            'Compact ring-exchange table styling',
+            'Warm fairy lights and neon or name sign',
+            'Setup and next-day or same-evening teardown',
+          ],
+        },
+        {
+          name: 'Clubhouse or Boutique Hall',
+          priceLabel: 'TODO: confirm tier price (e.g. ₹12,000–₹18,000)',
+          inclusions: [
+            '12×8 ft fresh-and-faux floral arch',
+            'Couple sofa with side floral stands',
+            'Warm stage wash lights',
+            'Welcome easel at the hall entrance',
+          ],
+        },
+        {
+          name: 'Banquet Stage & Entrance',
+          priceLabel: 'TODO: confirm tier price (e.g. ₹22,000+)',
+          inclusions: [
+            '16×10 ft custom floral stage backdrop',
+            'Couple seating, risers, and carpet runner',
+            'Full entrance arch and photo corner',
+            'Dedicated crew for tight hall slots',
+          ],
+        },
+      ],
+      recentSetup: {
+        areaAndDate: 'Girinagar · July 2025',
+        summary:
+          'We built an engagement stage in Girinagar with a pastel floral backdrop, couple sofa framing, and warm stage lighting for evening family photos. TODO: add exact hall name and final client budget if you want them shown here.',
+      },
+      bookingSteps: [
+        'Share your engagement date, venue photos, and outfit palette on WhatsApp.',
+        'Review layout options for your room or stage size with a fixed quote.',
+        'We install 2 to 3 hours before guests arrive and clear up after the ceremony.',
+      ],
     },
-    bookingProcess: [
-      {
-        step: 'Send references',
-        detail: 'Share the date, venue images, couple preferences, and ceremony plan.',
-      },
-      {
-        step: 'Plan the focal area',
-        detail: 'We review the ring-exchange layout, sightlines, and photography requirements.',
-      },
-      {
-        step: 'Approve your quote',
-        detail: 'A custom scope records the selected materials, areas, and access needs.',
-      },
-      {
-        step: 'Confirm venue access',
-        detail: 'Installation timing is aligned with the venue and event schedule.',
-      },
-    ],
-    setupTimeline: [
-      {
-        step: 'Venue coordination',
-        detail: 'Access, loading, and power availability are checked before the event.',
-      },
-      {
-        step: 'Build the setting',
-        detail: 'The backdrop, seating, and any lighting are installed in the approved window.',
-      },
-      { step: 'Final styling check', detail: 'We complete finish details before guests arrive.' },
-    ],
-    themes: [
-      {
-        name: 'Classic red & gold',
-        description: 'Rich red florals with gold drapes for a traditional ring-ceremony stage.',
-      },
-      {
-        name: 'Pastel garden',
-        description: 'Soft pinks, greens, and garden blooms for lawn or clubhouse engagements.',
-      },
-      {
-        name: 'Royal purple & silver',
-        description: 'Deep purple accents with metallic silver for an evening banquet look.',
-      },
-      {
-        name: 'Rustic vintage',
-        description: 'Wooden textures, fairy lights, and muted florals for intimate venues.',
-      },
-      {
-        name: 'Modern minimalist',
-        description: 'Clean lines, monochrome palette, and a focused couple seating backdrop.',
-      },
-      {
-        name: 'Tropical',
-        description: 'Palm leaves, orchids, and warm lighting for outdoor terrace engagements.',
-      },
-    ],
-    waPrefill:
-      "Hi We Decor! I'm planning an engagement in Bangalore. Date: _____. Venue: _____. Theme ideas: _____.",
     faqs: [
       {
-        question: 'Do you provide home decoration for Roka and Baat Pakki ceremonies in Bangalore?',
+        question: 'How much does engagement decoration cost in Bangalore?',
         answer:
-          'Yes. We design intimate floral backdrops, ring-exchange plinths, family seating frames, and entrance welcome signs for Roka and Baat Pakki celebrations at home or in banquet halls from ₹5,000.',
+          'Home engagement backdrops start from ₹5,000. Clubhouse and banquet hall stages with couple seating, lighting, and an entrance arch cost more depending on width and flower volume.',
       },
       {
-        question: 'Can you decorate a small engagement at home?',
+        question: 'How early do you set up for a ring ceremony?',
         answer:
-          'Yes. Share photos, room dimensions, and the ceremony plan so we can recommend a backdrop that fits the available space.',
+          'Home setups take around 2 hours. Banquet hall stages need 2.5 to 4 hours, so we match our arrival to your hall access slot.',
       },
       {
-        question: 'Do you handle ring ceremony stages?',
+        question: 'Can you decorate a small engagement in an apartment?',
         answer:
-          'We can scope a couple backdrop or stage along with seating and photo requirements after reviewing the venue.',
+          'Yes. We scale the frame to fit between your sofa and doorway using freestanding bases that leave zero marks on walls.',
       },
       {
-        question: 'Can décor match our outfits or invitation colours?',
+        question: 'Do you use fresh flowers or artificial flowers?',
         answer:
-          'Yes. Send references or colour swatches and we will discuss practical material and floral options.',
+          'We use fresh roses, orchids, and gypsophila for key focal points, or a fresh-plus-faux mix for wide banquet stages to keep costs balanced.',
       },
       {
-        question: 'Is lighting included for an evening engagement?',
+        question: 'Is stage lighting included for evening engagements?',
         answer:
-          'Lighting is planned based on the venue’s existing setup and the areas you want highlighted. It is listed clearly in the quote.',
-      },
-      {
-        question: 'Can you create a photo area separate from the stage?',
-        answer:
-          'Where the venue has room, we can include a separate portrait corner so the ceremony backdrop is not continuously occupied.',
-      },
-      {
-        question: 'How early should I book engagement décor?',
-        answer:
-          'Enquire once your date and venue access window are known. Lead time helps with planning materials and installation.',
+          'Yes. Warm LED focus lights are included in hall packages so the couple faces and florals photograph evenly without harsh shadows.',
       },
     ],
   },
@@ -653,11 +461,6 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
       { src: '/services/corporate.webp', caption: 'Brand-aligned stage decoration' },
       { src: collectionSrc('corporate event', 1), caption: 'Office celebration, Bengaluru' },
     ],
-    testimonial: {
-      quote:
-        'Our launch backdrop looked sharp on stage and in press photos. Setup was punctual and professional.',
-      attribution: 'Corporate milestone · Electronic City',
-    },
     trustSignals: [
       'GST invoices available for corporate bookings',
       'Itemized quotes for approval',
@@ -883,11 +686,6 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
       },
     ],
     gallery: [GALLERY.tent, GALLERY.birthday, GALLERY.wedding],
-    testimonial: {
-      quote:
-        'The balloon arch was the highlight of our lawn party. Team was quick and the colours were perfect.',
-      attribution: 'Birthday · HSR Layout',
-    },
     trustSignals: [
       'Site photos reviewed before quoting',
       'Weather considerations discussed',
@@ -1103,10 +901,6 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
       },
     ],
     gallery: [GALLERY.birthday, GALLERY.wedding, GALLERY.haldi],
-    testimonial: {
-      quote: 'The bridal room looked like a boutique hotel suite. Every detail felt thoughtful.',
-      attribution: 'Bridal room · Jayanagar',
-    },
     trustSignals: [
       'Room photos reviewed before quoting',
       'Access timing confirmed with organiser',
@@ -1323,11 +1117,6 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
       },
     ],
     gallery: [GALLERY.wedding, GALLERY.haldi, GALLERY.tent],
-    testimonial: {
-      quote:
-        'Our mandap and reception felt cohesive and luxurious. The team understood our vision immediately.',
-      attribution: 'Wedding · Whitefield',
-    },
     trustSignals: [
       'Venue photos reviewed before quoting',
       'Itemized wedding scope',
@@ -1563,11 +1352,6 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
       },
     ],
     gallery: [GALLERY.birthday, GALLERY.tent, GALLERY.wedding],
-    testimonial: {
-      quote:
-        'Our living room transformation made my daughter’s day. Setup was quick and spotless after.',
-      attribution: 'Kids birthday · Bellandur',
-    },
     trustSignals: [
       'Room photos reviewed before quoting',
       'Surprise timing confirmed with organiser',
@@ -1764,11 +1548,6 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
       },
     ],
     gallery: [GALLERY.birthday, GALLERY.tent, GALLERY.haldi],
-    testimonial: {
-      quote:
-        'The theme was cohesive from entrance to cake table. Worth every rupee for how the photos turned out.',
-      attribution: 'Adult birthday · Koramangala',
-    },
     trustSignals: [
       'Custom quotes after venue review',
       'Venue photos reviewed before quoting',
@@ -2013,10 +1792,6 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
       },
     ],
     gallery: [GALLERY.haldi, GALLERY.wedding, GALLERY.birthday],
-    testimonial: {
-      quote: 'Our photographer said it was the best haldi backdrop they had shot this season.',
-      attribution: 'Haldi · North Bangalore',
-    },
     trustSignals: [
       'Venue photos reviewed before quoting',
       'Backdrop placement agreed before setup',
@@ -2210,11 +1985,6 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
       },
     ],
     gallery: [GALLERY.wedding, GALLERY.haldi, GALLERY.tent],
-    testimonial: {
-      quote:
-        'The stage looked regal without feeling heavy. Florals were fresh through the reception.',
-      attribution: 'Reception · Malleshwaram',
-    },
     trustSignals: [
       'Venue dimensions reviewed before quoting',
       'Itemized stage scope',

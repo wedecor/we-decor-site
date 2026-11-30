@@ -16,6 +16,8 @@ import { diversifyWorkImages, workTiles } from '@/lib/work-tiles';
 import LocationGallery from '@/components/LocationGallery';
 import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/local-seo/constants';
 
+const GOOGLE_MAPS_REVIEWS_URL = 'https://www.google.com/maps?cid=13638941846970428801';
+
 /**
  * Occasions and venues were rows of pill chips — decoration standing in for
  * information. A separated inline list says the same thing and reads as text.
@@ -119,7 +121,252 @@ export default function DecorationServicePage({ config }: Props) {
   const serviceLocalities = getServiceLocalitiesFor(servicePath);
   const whyChoose = config.whyChoose ?? DEFAULT_WHY_CHOOSE;
   const faqs = faqsFor(config);
-  const workPhotos = workTiles(diversifyWorkImages(workForService(config.slug)).slice(0, 12));
+  const workPhotos = workTiles(diversifyWorkImages(workForService(config.slug)).slice(0, 8));
+  const compact = config.compact;
+
+  if (compact) {
+    return (
+      <article className="bg-lux-bg text-lux-ivory" data-has-sticky-wa>
+        {/* 1. Hero */}
+        <section className="relative min-h-[72vh] md:min-h-[76vh] flex items-end overflow-hidden pt-[var(--nav-height)]">
+          <Image
+            src={config.ogImage}
+            alt={`${config.headline} — event decoration by We Decor in Bangalore`}
+            fill
+            priority
+            className="object-cover object-center lux-image-cinematic"
+            sizes="100vw"
+            quality={75}
+          />
+          <div className="absolute inset-0 lux-overlay-gradient" aria-hidden />
+          <div className="absolute inset-0 lux-hero-cinematic-side opacity-85" aria-hidden />
+          <div className="absolute inset-0 lux-hero-vignette" aria-hidden />
+
+          <div className="relative z-10 w-full lux-container pb-14 md:pb-20">
+            <SiteBreadcrumbs
+              className="mb-6 text-lux-muted/90"
+              items={decorationServiceCrumbs(config)}
+            />
+            <p className="lux-eyebrow mb-4">{config.eyebrow}</p>
+            <h1 className="font-display text-4xl md:text-5xl lg:text-[3.5rem] font-light leading-[1.12] max-w-3xl tracking-tight">
+              {config.headline}
+            </h1>
+            <p className="mt-5 text-lg md:text-xl text-lux-muted max-w-2xl leading-relaxed">
+              {config.subheadline}
+            </p>
+            <div className="mt-8 flex flex-col sm:flex-row gap-4">
+              <TrackedWhatsAppLink
+                href={whatsappHref}
+                source={source}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="lux-btn-primary"
+              >
+                WhatsApp for a quote
+              </TrackedWhatsAppLink>
+              <Link href="/contact" className="lux-btn-secondary">
+                Enquire online
+              </Link>
+            </div>
+            <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-lux-muted">
+              <p>
+                From{' '}
+                <span className="text-lux-gold font-medium">
+                  ₹{startingPrice.toLocaleString('en-IN')}
+                </span>
+              </p>
+              <span className="opacity-40" aria-hidden>
+                ·
+              </span>
+              <a
+                href={GOOGLE_MAPS_REVIEWS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-lux-ivory underline decoration-lux-gold/60 underline-offset-4 hover:text-lux-gold transition-colors"
+              >
+                {GOOGLE_RATING}★ · {GOOGLE_REVIEW_COUNT} Google reviews
+              </a>
+            </div>
+          </div>
+        </section>
+
+        {/* 2. Real gallery for this event (max 8; hidden if 0) */}
+        {workPhotos.length > 0 ? (
+          <section className="lux-section-tight bg-lux-bg">
+            <div className="lux-container">
+              <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                <div>
+                  <p className="lux-eyebrow mb-3">Recent work</p>
+                  <h2 className="lux-heading-sm">{config.serviceType} photos from Bangalore</h2>
+                </div>
+                <Link
+                  href="/gallery"
+                  className="text-lux-gold text-sm font-medium hover:underline shrink-0"
+                >
+                  Full gallery →
+                </Link>
+              </div>
+              <LocationGallery
+                items={workPhotos}
+                source={`service_gallery:${config.slug}`}
+                priorityCount={4}
+              />
+            </div>
+          </section>
+        ) : null}
+
+        {/* 3. What we set up */}
+        <section className="lux-section-tight lux-section-alt border-y border-white/[0.06]">
+          <div className="lux-container">
+            <p className="lux-eyebrow mb-3">Included in a setup</p>
+            <h2 className="lux-heading-sm mb-10">What we set up</h2>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              {compact.whatWeSetUp.map((item) => (
+                <div key={item.label} className="lux-surface p-6">
+                  <h3 className="font-display text-xl text-lux-ivory mb-2">{item.label}</h3>
+                  <p className="text-sm text-lux-muted leading-relaxed">{item.detail}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* 4. Packages */}
+        <section className="lux-section-tight bg-lux-bg">
+          <div className="lux-container">
+            <p className="lux-eyebrow mb-3">Pricing</p>
+            <h2 className="lux-heading-sm mb-10">Packages</h2>
+            <div className="grid md:grid-cols-3 gap-6">
+              {compact.packages.map((pkg) => (
+                <div key={pkg.name} className="lux-surface p-6 flex flex-col">
+                  <h3 className="font-display text-2xl text-lux-ivory">{pkg.name}</h3>
+                  <p className="mt-2 text-lux-gold font-medium text-sm">{pkg.priceLabel}</p>
+                  <ul className="mt-5 space-y-2.5 text-sm text-lux-muted list-disc pl-5">
+                    {pkg.inclusions.map((inc) => (
+                      <li key={inc}>{inc}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* 5. Recent setup */}
+        <section className="lux-section-tight lux-section-alt border-y border-white/[0.06]">
+          <div className="lux-container lux-measure">
+            <p className="lux-eyebrow mb-3">Recent setup</p>
+            <h2 className="lux-heading-sm mb-4">{compact.recentSetup.areaAndDate}</h2>
+            <p className="text-base md:text-lg text-lux-muted leading-relaxed">
+              {compact.recentSetup.summary}
+            </p>
+            <p className="mt-6">
+              <a
+                href={GOOGLE_MAPS_REVIEWS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-lux-gold text-sm font-medium hover:underline"
+              >
+                Read our {GOOGLE_REVIEW_COUNT} Google reviews →
+              </a>
+            </p>
+          </div>
+        </section>
+
+        {/* 6. How booking works */}
+        <section className="lux-section-tight bg-lux-bg">
+          <div className="lux-container lux-measure">
+            <p className="lux-eyebrow mb-3">Process</p>
+            <h2 className="lux-heading-sm mb-8">How booking works</h2>
+            <ol className="space-y-4 list-none p-0 m-0">
+              {compact.bookingSteps.map((step, i) => (
+                <li key={step} className="lux-surface px-6 py-4 flex items-baseline gap-4">
+                  <span className="font-display text-xl text-lux-gold shrink-0">0{i + 1}</span>
+                  <span className="text-sm md:text-base text-lux-ivory">{step}</span>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        {/* 7. FAQ */}
+        <section className="lux-section-tight lux-section-alt border-y border-white/[0.06]">
+          <div className="lux-container lux-measure">
+            <p className="lux-eyebrow mb-3">FAQ</p>
+            <h2 className="lux-heading-sm mb-10">Common questions</h2>
+            <div className="space-y-3">
+              {faqs.map((faq) => (
+                <details key={faq.q} className="lux-surface group">
+                  <summary className="cursor-pointer list-none px-6 py-5 font-medium text-lux-ivory flex justify-between items-center gap-4">
+                    {faq.q}
+                    <span className="text-lux-gold text-lg group-open:rotate-45 transition-transform duration-200">
+                      +
+                    </span>
+                  </summary>
+                  <p className="px-6 pb-5 text-sm text-lux-muted leading-relaxed -mt-1">{faq.a}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* 8. Final CTA + 3-4 related services */}
+        <section className="lux-section bg-lux-bg" id="contact">
+          <div className="lux-container lux-measure">
+            <div className="lux-panel p-10 md:p-14 text-center">
+              <p className="lux-eyebrow mb-4">Book your date</p>
+              <h2 className="lux-heading-sm mb-5">Send your date and venue photo</h2>
+              <p className="text-lux-muted leading-relaxed max-w-lg mx-auto">
+                Message us on WhatsApp with your event date, area, and guest count for a fixed
+                quote.
+              </p>
+              <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+                <TrackedWhatsAppLink
+                  href={whatsappHref}
+                  source={source}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="lux-btn-primary"
+                >
+                  Chat on WhatsApp
+                </TrackedWhatsAppLink>
+                <TrackedPhoneLink href={phoneHref} source={source} className="lux-btn-secondary">
+                  Call {CONTACT.displayNumbers[0]}
+                </TrackedPhoneLink>
+              </div>
+              <div className="mt-10 pt-8 border-t border-white/[0.08]">
+                <p className="text-xs uppercase tracking-[0.18em] text-lux-muted mb-4">
+                  Related services
+                </p>
+                <ul className="flex flex-wrap justify-center gap-x-6 gap-y-2 list-none p-0 m-0 text-sm">
+                  {relatedServices.slice(0, 4).map((rel) => (
+                    <li key={rel.href}>
+                      <Link href={rel.href} className="text-lux-gold hover:underline">
+                        {rel.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div className="fixed bottom-0 inset-x-0 z-40 p-4 pb-[max(1rem,env(safe-area-inset-bottom))] md:hidden bg-lux-bg/96 border-t border-white/[0.06]">
+          <TrackedWhatsAppLink
+            href={whatsappHref}
+            source={`${source}_sticky_bar`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="lux-btn-primary w-full text-center text-sm py-3.5"
+          >
+            WhatsApp quote
+          </TrackedWhatsAppLink>
+        </div>
+        <div className="h-24 md:hidden" aria-hidden />
+      </article>
+    );
+  }
   const isLongForm = Boolean(
     config.styles?.length ||
     config.included?.length ||
@@ -191,7 +438,18 @@ export default function DecorationServicePage({ config }: Props) {
             {config.trustSignals.map((signal) => (
               <li key={signal} className="flex items-center gap-2">
                 <span className="h-1 w-1 rounded-full bg-lux-gold/80" aria-hidden />
-                {signal}
+                {signal.includes('Google reviews') ? (
+                  <a
+                    href={GOOGLE_MAPS_REVIEWS_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline decoration-lux-gold/60 underline-offset-4 hover:text-lux-gold transition-colors"
+                  >
+                    {signal}
+                  </a>
+                ) : (
+                  signal
+                )}
               </li>
             ))}
           </ul>
@@ -565,7 +823,7 @@ export default function DecorationServicePage({ config }: Props) {
             <LocationGallery
               items={workPhotos}
               source={`service_gallery:${config.slug}`}
-              priorityCount={3}
+              priorityCount={4}
             />
           </div>
         </section>
@@ -623,9 +881,14 @@ export default function DecorationServicePage({ config }: Props) {
             </p>
           )}
           <p className="mt-10">
-            <Link href="/reviews" className="text-lux-gold text-sm font-medium hover:underline">
-              Read more client reviews →
-            </Link>
+            <a
+              href={GOOGLE_MAPS_REVIEWS_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-lux-gold text-sm font-medium hover:underline"
+            >
+              Read our {GOOGLE_REVIEW_COUNT} Google reviews →
+            </a>
           </p>
         </div>
       </section>

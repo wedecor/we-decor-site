@@ -60,8 +60,26 @@ describe('portfolio manifest (work-images.ts)', () => {
   });
 
   it('every service page has at least one real photograph to show', () => {
-    // All service pages now have at least one real photograph in the manifest.
-    const KNOWN_EMPTY: string[] = [];
+    // Slugs with 0 direct/alsoFor photos hide their gallery until real or approved photos are tagged in Deploy 2–4.
+    const KNOWN_EMPTY: string[] = [
+      'tent-balloon-setup',
+      'nikah-decoration',
+      'balloon-decoration',
+      'anniversary-decoration',
+      'floral-decoration',
+      'terrace-decoration',
+      'reception-decoration',
+      'roka-decoration',
+      'valima-decoration',
+      'mehndi-decoration',
+      'bridal-shower-decoration',
+      'housewarming-decoration',
+      'baat-pakki-decoration',
+      'shukrana-decoration',
+      'half-saree-decoration',
+      'bridal-entry-decoration',
+      'flower-garlands-bouquets',
+    ];
     const empty = DECORATION_SERVICE_SLUGS.filter(
       (s) => workForService(s).length === 0 && !KNOWN_EMPTY.includes(s)
     );

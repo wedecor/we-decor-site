@@ -16,6 +16,8 @@ export type WorkImage = {
   occasion: string;
   /** Service page slug this belongs on */
   service: string;
+  /** Optional extra service page slugs where this photo is also appropriate. */
+  alsoFor?: string[];
   /** Locality slug where it was actually shot; null when unverified. */
   areaSlug: string | null;
   date: string;
@@ -79,18 +81,18 @@ export const WORK: WorkImage[] = [
   {file: 'engagement/engagement-girinagar-2025-07-13-2.webp',occasion: 'Engagement',service: 'engagement-decoration',areaSlug: 'girinagar',date: '2025-07-13',width: 900,height: 1600,orientation: 'portrait',alt: 'Luxury engagement stage decoration with pastel roses and 3200K warm lighting — wide stage view by We Decor in Girinagar, Bengaluru'},
   {file: 'engagement/engagement-girinagar-2025-07-13-3.webp',occasion: 'Engagement',service: 'engagement-decoration',areaSlug: 'girinagar',date: '2025-07-13',width: 900,height: 1600,orientation: 'portrait',alt: 'Luxury engagement stage decoration with pastel roses and 3200K warm lighting — floral detail & lighting view by We Decor in Girinagar, Bengaluru'},
   {file: 'engagement/engagement-girinagar-2025-07-13-4.webp',occasion: 'Engagement',service: 'engagement-decoration',areaSlug: 'girinagar',date: '2025-07-13',width: 900,height: 1600,orientation: 'portrait',alt: 'Luxury engagement stage decoration with pastel roses and 3200K warm lighting — full venue setup by We Decor in Girinagar, Bengaluru'},
-  {file: 'naming-ceremony/naming-ceremony-hsr-layout-2025-07-13-1.webp',occasion: 'Naming ceremony',service: 'baby-shower-decoration',areaSlug: 'hsr-layout',date: '2025-07-13',width: 900,height: 1600,orientation: 'portrait',alt: 'Traditional naming ceremony and Naamakaranam floral cradle and backdrop decoration by We Decor in HSR Layout, Bengaluru'},
-  {file: 'naming-ceremony/naming-ceremony-hsr-layout-2025-07-13-2.webp',occasion: 'Naming ceremony',service: 'baby-shower-decoration',areaSlug: 'hsr-layout',date: '2025-07-13',width: 900,height: 1600,orientation: 'portrait',alt: 'Traditional naming ceremony and Naamakaranam floral cradle and backdrop decoration — wide stage view by We Decor in HSR Layout, Bengaluru'},
-  {file: 'naming-ceremony/naming-ceremony-hsr-layout-2025-07-13-3.webp',occasion: 'Naming ceremony',service: 'baby-shower-decoration',areaSlug: 'hsr-layout',date: '2025-07-13',width: 900,height: 1600,orientation: 'portrait',alt: 'Traditional naming ceremony and Naamakaranam floral cradle and backdrop decoration — floral detail & lighting view by We Decor in HSR Layout, Bengaluru'},
-  {file: 'naming-ceremony/naming-ceremony-hsr-layout-2025-07-13-4.webp',occasion: 'Naming ceremony',service: 'baby-shower-decoration',areaSlug: 'hsr-layout',date: '2025-07-13',width: 900,height: 1600,orientation: 'portrait',alt: 'Traditional naming ceremony and Naamakaranam floral cradle and backdrop decoration — full venue setup by We Decor in HSR Layout, Bengaluru'},
+  {file: 'naming-ceremony/naming-ceremony-hsr-layout-2025-07-13-1.webp',occasion: 'Naming ceremony',service: 'naming-ceremony-decoration',areaSlug: 'hsr-layout',date: '2025-07-13',width: 900,height: 1600,orientation: 'portrait',alt: 'Traditional naming ceremony and Naamakaranam floral cradle and backdrop decoration by We Decor in HSR Layout, Bengaluru'},
+  {file: 'naming-ceremony/naming-ceremony-hsr-layout-2025-07-13-2.webp',occasion: 'Naming ceremony',service: 'naming-ceremony-decoration',areaSlug: 'hsr-layout',date: '2025-07-13',width: 900,height: 1600,orientation: 'portrait',alt: 'Traditional naming ceremony and Naamakaranam floral cradle and backdrop decoration — wide stage view by We Decor in HSR Layout, Bengaluru'},
+  {file: 'naming-ceremony/naming-ceremony-hsr-layout-2025-07-13-3.webp',occasion: 'Naming ceremony',service: 'naming-ceremony-decoration',areaSlug: 'hsr-layout',date: '2025-07-13',width: 900,height: 1600,orientation: 'portrait',alt: 'Traditional naming ceremony and Naamakaranam floral cradle and backdrop decoration — floral detail & lighting view by We Decor in HSR Layout, Bengaluru'},
+  {file: 'naming-ceremony/naming-ceremony-hsr-layout-2025-07-13-4.webp',occasion: 'Naming ceremony',service: 'naming-ceremony-decoration',areaSlug: 'hsr-layout',date: '2025-07-13',width: 900,height: 1600,orientation: 'portrait',alt: 'Traditional naming ceremony and Naamakaranam floral cradle and backdrop decoration — full venue setup by We Decor in HSR Layout, Bengaluru'},
   {file: 'birthday/birthday-bengaluru-2025-07-23-1.webp',occasion: 'Birthday',service: 'birthday-decoration',areaSlug: null,date: '2025-07-23',width: 1600,height: 900,orientation: 'landscape',alt: 'Birthday party organic pastel and metallic chrome balloon arch backdrop by We Decor, Bengaluru'},
   {file: 'birthday/birthday-bengaluru-2025-07-23-2.webp',occasion: 'Birthday',service: 'birthday-decoration',areaSlug: null,date: '2025-07-23',width: 1600,height: 900,orientation: 'landscape',alt: 'Birthday party organic pastel and metallic chrome balloon arch backdrop — wide stage view by We Decor, Bengaluru'},
   {file: 'birthday/birthday-bengaluru-2025-07-23-3.webp',occasion: 'Birthday',service: 'birthday-decoration',areaSlug: null,date: '2025-07-23',width: 1600,height: 900,orientation: 'landscape',alt: 'Birthday party organic pastel and metallic chrome balloon arch backdrop — floral detail & lighting view by We Decor, Bengaluru'},
   {file: 'birthday/birthday-bengaluru-2025-07-23-4.webp',occasion: 'Birthday',service: 'birthday-decoration',areaSlug: null,date: '2025-07-23',width: 900,height: 1600,orientation: 'portrait',alt: 'Birthday party organic pastel and metallic chrome balloon arch backdrop — full venue setup by We Decor, Bengaluru'},
-  {file: 'naming/naming-bengaluru-2025-07-25-1.webp',occasion: 'Naming ceremony',service: 'baby-shower-decoration',areaSlug: null,date: '2025-07-25',width: 900,height: 1600,orientation: 'portrait',alt: 'Baby naming ceremony marigold and pastel floral arch with cradle styling by We Decor, Bengaluru'},
-  {file: 'naming/naming-bengaluru-2025-07-25-2.webp',occasion: 'Naming ceremony',service: 'baby-shower-decoration',areaSlug: null,date: '2025-07-25',width: 900,height: 1600,orientation: 'portrait',alt: 'Baby naming ceremony marigold and pastel floral arch with cradle styling — wide stage view by We Decor, Bengaluru'},
-  {file: 'naming/naming-bengaluru-2025-07-25-3.webp',occasion: 'Naming ceremony',service: 'baby-shower-decoration',areaSlug: null,date: '2025-07-25',width: 900,height: 1600,orientation: 'portrait',alt: 'Baby naming ceremony marigold and pastel floral arch with cradle styling — floral detail & lighting view by We Decor, Bengaluru'},
-  {file: 'naming/naming-bengaluru-2025-07-25-4.webp',occasion: 'Naming ceremony',service: 'baby-shower-decoration',areaSlug: null,date: '2025-07-25',width: 900,height: 1600,orientation: 'portrait',alt: 'Baby naming ceremony marigold and pastel floral arch with cradle styling — full venue setup by We Decor, Bengaluru'},
+  {file: 'naming/naming-bengaluru-2025-07-25-1.webp',occasion: 'Naming ceremony',service: 'naming-ceremony-decoration',areaSlug: null,date: '2025-07-25',width: 900,height: 1600,orientation: 'portrait',alt: 'Baby naming ceremony marigold and pastel floral arch with cradle styling by We Decor, Bengaluru'},
+  {file: 'naming/naming-bengaluru-2025-07-25-2.webp',occasion: 'Naming ceremony',service: 'naming-ceremony-decoration',areaSlug: null,date: '2025-07-25',width: 900,height: 1600,orientation: 'portrait',alt: 'Baby naming ceremony marigold and pastel floral arch with cradle styling — wide stage view by We Decor, Bengaluru'},
+  {file: 'naming/naming-bengaluru-2025-07-25-3.webp',occasion: 'Naming ceremony',service: 'naming-ceremony-decoration',areaSlug: null,date: '2025-07-25',width: 900,height: 1600,orientation: 'portrait',alt: 'Baby naming ceremony marigold and pastel floral arch with cradle styling — floral detail & lighting view by We Decor, Bengaluru'},
+  {file: 'naming/naming-bengaluru-2025-07-25-4.webp',occasion: 'Naming ceremony',service: 'naming-ceremony-decoration',areaSlug: null,date: '2025-07-25',width: 900,height: 1600,orientation: 'portrait',alt: 'Baby naming ceremony marigold and pastel floral arch with cradle styling — full venue setup by We Decor, Bengaluru'},
   {file: 'baby-shower/baby-shower-sarjapur-road-2025-07-26-1.webp',occasion: 'Baby shower',service: 'baby-shower-decoration',areaSlug: 'sarjapur-road',date: '2025-07-26',width: 896,height: 1600,orientation: 'portrait',alt: 'Baby shower pastel Oh Baby balloon ring and floral backdrop decoration by We Decor in Sarjapur Road, Bengaluru'},
   {file: 'baby-shower/baby-shower-sarjapur-road-2025-07-26-2.webp',occasion: 'Baby shower',service: 'baby-shower-decoration',areaSlug: 'sarjapur-road',date: '2025-07-26',width: 900,height: 1600,orientation: 'portrait',alt: 'Baby shower pastel Oh Baby balloon ring and floral backdrop decoration — wide stage view by We Decor in Sarjapur Road, Bengaluru'},
   {file: 'baby-shower/baby-shower-sarjapur-road-2025-07-26-3.webp',occasion: 'Baby shower',service: 'baby-shower-decoration',areaSlug: 'sarjapur-road',date: '2025-07-26',width: 1197,height: 1600,orientation: 'portrait',alt: 'Baby shower pastel Oh Baby balloon ring and floral backdrop decoration — floral detail & lighting view by We Decor in Sarjapur Road, Bengaluru'},
@@ -130,10 +132,10 @@ export const WORK: WorkImage[] = [
   {file: 'birthday/birthday-domlur-2025-08-23-2.webp',occasion: 'Birthday',service: 'birthday-decoration',areaSlug: 'domlur',date: '2025-08-23',width: 900,height: 1600,orientation: 'portrait',alt: 'First birthday theme backdrop with balloon arch and neon name signage — wide stage view by We Decor in Domlur, Bengaluru'},
   {file: 'birthday/birthday-domlur-2025-08-23-3.webp',occasion: 'Birthday',service: 'birthday-decoration',areaSlug: 'domlur',date: '2025-08-23',width: 900,height: 1600,orientation: 'portrait',alt: 'First birthday theme backdrop with balloon arch and neon name signage — floral detail & lighting view by We Decor in Domlur, Bengaluru'},
   {file: 'birthday/birthday-domlur-2025-08-23-4.webp',occasion: 'Birthday',service: 'birthday-decoration',areaSlug: 'domlur',date: '2025-08-23',width: 900,height: 1600,orientation: 'portrait',alt: 'First birthday theme backdrop with balloon arch and neon name signage — full venue setup by We Decor in Domlur, Bengaluru'},
-  {file: 'naming/naming-wilson-garden-2025-08-23-1.webp',occasion: 'Naming ceremony',service: 'baby-shower-decoration',areaSlug: 'wilson-garden',date: '2025-08-23',width: 900,height: 1600,orientation: 'portrait',alt: 'Home and hall naming ceremony stage backdrop with fresh flower garlands by We Decor in Wilson Garden, Bengaluru'},
-  {file: 'naming/naming-wilson-garden-2025-08-23-2.webp',occasion: 'Naming ceremony',service: 'baby-shower-decoration',areaSlug: 'wilson-garden',date: '2025-08-23',width: 900,height: 1600,orientation: 'portrait',alt: 'Home and hall naming ceremony stage backdrop with fresh flower garlands — wide stage view by We Decor in Wilson Garden, Bengaluru'},
-  {file: 'naming/naming-wilson-garden-2025-08-23-3.webp',occasion: 'Naming ceremony',service: 'baby-shower-decoration',areaSlug: 'wilson-garden',date: '2025-08-23',width: 900,height: 1600,orientation: 'portrait',alt: 'Home and hall naming ceremony stage backdrop with fresh flower garlands — floral detail & lighting view by We Decor in Wilson Garden, Bengaluru'},
-  {file: 'naming/naming-wilson-garden-2025-08-23-4.webp',occasion: 'Naming ceremony',service: 'baby-shower-decoration',areaSlug: 'wilson-garden',date: '2025-08-23',width: 900,height: 1600,orientation: 'portrait',alt: 'Home and hall naming ceremony stage backdrop with fresh flower garlands — full venue setup by We Decor in Wilson Garden, Bengaluru'},
+  {file: 'naming/naming-wilson-garden-2025-08-23-1.webp',occasion: 'Naming ceremony',service: 'naming-ceremony-decoration',areaSlug: 'wilson-garden',date: '2025-08-23',width: 900,height: 1600,orientation: 'portrait',alt: 'Home and hall naming ceremony stage backdrop with fresh flower garlands by We Decor in Wilson Garden, Bengaluru'},
+  {file: 'naming/naming-wilson-garden-2025-08-23-2.webp',occasion: 'Naming ceremony',service: 'naming-ceremony-decoration',areaSlug: 'wilson-garden',date: '2025-08-23',width: 900,height: 1600,orientation: 'portrait',alt: 'Home and hall naming ceremony stage backdrop with fresh flower garlands — wide stage view by We Decor in Wilson Garden, Bengaluru'},
+  {file: 'naming/naming-wilson-garden-2025-08-23-3.webp',occasion: 'Naming ceremony',service: 'naming-ceremony-decoration',areaSlug: 'wilson-garden',date: '2025-08-23',width: 900,height: 1600,orientation: 'portrait',alt: 'Home and hall naming ceremony stage backdrop with fresh flower garlands — floral detail & lighting view by We Decor in Wilson Garden, Bengaluru'},
+  {file: 'naming/naming-wilson-garden-2025-08-23-4.webp',occasion: 'Naming ceremony',service: 'naming-ceremony-decoration',areaSlug: 'wilson-garden',date: '2025-08-23',width: 900,height: 1600,orientation: 'portrait',alt: 'Home and hall naming ceremony stage backdrop with fresh flower garlands — full venue setup by We Decor in Wilson Garden, Bengaluru'},
   {file: 'haldi/haldi-bengaluru-2025-08-25-1.webp',occasion: 'Haldi',service: 'haldi-decoration',areaSlug: null,date: '2025-08-25',width: 900,height: 1600,orientation: 'portrait',alt: 'Haldi ceremony marigold canopy and traditional seating backdrop decoration by We Decor, Bengaluru'},
   {file: 'haldi/haldi-bengaluru-2025-08-25-2.webp',occasion: 'Haldi',service: 'haldi-decoration',areaSlug: null,date: '2025-08-25',width: 900,height: 1600,orientation: 'portrait',alt: 'Haldi ceremony marigold canopy and traditional seating backdrop decoration — wide stage view by We Decor, Bengaluru'},
   {file: 'haldi/haldi-bengaluru-2025-08-25-3.webp',occasion: 'Haldi',service: 'haldi-decoration',areaSlug: null,date: '2025-08-25',width: 900,height: 1600,orientation: 'portrait',alt: 'Haldi ceremony marigold canopy and traditional seating backdrop decoration — floral detail & lighting view by We Decor, Bengaluru'},
@@ -146,10 +148,10 @@ export const WORK: WorkImage[] = [
   {file: 'baby-shower/baby-shower-richmond-town-2025-08-31-2.webp',occasion: 'Baby shower',service: 'baby-shower-decoration',areaSlug: 'richmond-town',date: '2025-08-31',width: 900,height: 1600,orientation: 'portrait',alt: 'Home and clubhouse baby shower backdrop with pastel balloons and warm lights — wide stage view by We Decor in Richmond Town, Bengaluru'},
   {file: 'baby-shower/baby-shower-richmond-town-2025-08-31-3.webp',occasion: 'Baby shower',service: 'baby-shower-decoration',areaSlug: 'richmond-town',date: '2025-08-31',width: 900,height: 1600,orientation: 'portrait',alt: 'Home and clubhouse baby shower backdrop with pastel balloons and warm lights — floral detail & lighting view by We Decor in Richmond Town, Bengaluru'},
   {file: 'baby-shower/baby-shower-richmond-town-2025-08-31-4.webp',occasion: 'Baby shower',service: 'baby-shower-decoration',areaSlug: 'richmond-town',date: '2025-08-31',width: 900,height: 1600,orientation: 'portrait',alt: 'Home and clubhouse baby shower backdrop with pastel balloons and warm lights — full venue setup by We Decor in Richmond Town, Bengaluru'},
-  {file: 'naming-ceremony/naming-ceremony-jayanagar-2025-09-04-1.webp',occasion: 'Naming ceremony',service: 'baby-shower-decoration',areaSlug: 'jayanagar',date: '2025-09-04',width: 1600,height: 900,orientation: 'landscape',alt: 'Traditional naming ceremony and Naamakaranam floral cradle and backdrop decoration by We Decor in Jayanagar, Bengaluru'},
-  {file: 'naming-ceremony/naming-ceremony-jayanagar-2025-09-04-2.webp',occasion: 'Naming ceremony',service: 'baby-shower-decoration',areaSlug: 'jayanagar',date: '2025-09-04',width: 1600,height: 900,orientation: 'landscape',alt: 'Traditional naming ceremony and Naamakaranam floral cradle and backdrop decoration — wide stage view by We Decor in Jayanagar, Bengaluru'},
-  {file: 'naming-ceremony/naming-ceremony-jayanagar-2025-09-04-3.webp',occasion: 'Naming ceremony',service: 'baby-shower-decoration',areaSlug: 'jayanagar',date: '2025-09-04',width: 1600,height: 900,orientation: 'landscape',alt: 'Traditional naming ceremony and Naamakaranam floral cradle and backdrop decoration — floral detail & lighting view by We Decor in Jayanagar, Bengaluru'},
-  {file: 'naming-ceremony/naming-ceremony-jayanagar-2025-09-04-4.webp',occasion: 'Naming ceremony',service: 'baby-shower-decoration',areaSlug: 'jayanagar',date: '2025-09-04',width: 1600,height: 900,orientation: 'landscape',alt: 'Traditional naming ceremony and Naamakaranam floral cradle and backdrop decoration — full venue setup by We Decor in Jayanagar, Bengaluru'},
+  {file: 'naming-ceremony/naming-ceremony-jayanagar-2025-09-04-1.webp',occasion: 'Naming ceremony',service: 'naming-ceremony-decoration',areaSlug: 'jayanagar',date: '2025-09-04',width: 1600,height: 900,orientation: 'landscape',alt: 'Traditional naming ceremony and Naamakaranam floral cradle and backdrop decoration by We Decor in Jayanagar, Bengaluru'},
+  {file: 'naming-ceremony/naming-ceremony-jayanagar-2025-09-04-2.webp',occasion: 'Naming ceremony',service: 'naming-ceremony-decoration',areaSlug: 'jayanagar',date: '2025-09-04',width: 1600,height: 900,orientation: 'landscape',alt: 'Traditional naming ceremony and Naamakaranam floral cradle and backdrop decoration — wide stage view by We Decor in Jayanagar, Bengaluru'},
+  {file: 'naming-ceremony/naming-ceremony-jayanagar-2025-09-04-3.webp',occasion: 'Naming ceremony',service: 'naming-ceremony-decoration',areaSlug: 'jayanagar',date: '2025-09-04',width: 1600,height: 900,orientation: 'landscape',alt: 'Traditional naming ceremony and Naamakaranam floral cradle and backdrop decoration — floral detail & lighting view by We Decor in Jayanagar, Bengaluru'},
+  {file: 'naming-ceremony/naming-ceremony-jayanagar-2025-09-04-4.webp',occasion: 'Naming ceremony',service: 'naming-ceremony-decoration',areaSlug: 'jayanagar',date: '2025-09-04',width: 1600,height: 900,orientation: 'landscape',alt: 'Traditional naming ceremony and Naamakaranam floral cradle and backdrop decoration — full venue setup by We Decor in Jayanagar, Bengaluru'},
   {file: 'proposal/proposal-bengaluru-2025-09-11-1.webp',occasion: 'Proposal',service: 'proposal-decoration',areaSlug: null,date: '2025-09-11',width: 1600,height: 900,orientation: 'landscape',alt: 'Rooftop terrace cabana tent and fairy-light proposal setup by We Decor, Bengaluru'},
   {file: 'proposal/proposal-bengaluru-2025-09-11-2.webp',occasion: 'Proposal',service: 'proposal-decoration',areaSlug: null,date: '2025-09-11',width: 1600,height: 900,orientation: 'landscape',alt: 'Rooftop terrace cabana tent and fairy-light proposal setup — wide stage view by We Decor, Bengaluru'},
   {file: 'proposal/proposal-bengaluru-2025-09-11-3.webp',occasion: 'Proposal',service: 'proposal-decoration',areaSlug: null,date: '2025-09-11',width: 1600,height: 900,orientation: 'landscape',alt: 'Rooftop terrace cabana tent and fairy-light proposal setup — floral detail & lighting view by We Decor, Bengaluru'},
@@ -452,7 +454,7 @@ export const WORK: WorkImage[] = [
   {file: 'engagement/engagement-bengaluru-2026-06-23-1.webp',occasion: 'Engagement',service: 'engagement-decoration',areaSlug: null,date: '2026-06-23',width: 900,height: 1600,orientation: 'portrait',alt: 'Contemporary engagement ceremony stage decoration with ivory drapes and florals by We Decor, Bengaluru'},
   {file: 'engagement/engagement-bengaluru-2026-06-23-2.webp',occasion: 'Engagement',service: 'engagement-decoration',areaSlug: null,date: '2026-06-23',width: 900,height: 1600,orientation: 'portrait',alt: 'Contemporary engagement ceremony stage decoration with ivory drapes and florals — wide stage view by We Decor, Bengaluru'},
   {file: 'engagement/engagement-bengaluru-2026-06-23-3.webp',occasion: 'Engagement',service: 'engagement-decoration',areaSlug: null,date: '2026-06-23',width: 900,height: 1600,orientation: 'portrait',alt: 'Contemporary engagement ceremony stage decoration with ivory drapes and florals — floral detail & lighting view by We Decor, Bengaluru'},
-  {file: 'naming-ceremony/naming-ceremony-bengaluru-2026-06-28-1.webp',occasion: 'Naming ceremony',service: 'baby-shower-decoration',areaSlug: null,date: '2026-06-28',width: 900,height: 1600,orientation: 'portrait',alt: 'Baby naming ceremony marigold and pastel floral arch with cradle styling by We Decor, Bengaluru'},
+  {file: 'naming-ceremony/naming-ceremony-bengaluru-2026-06-28-1.webp',occasion: 'Naming ceremony',service: 'naming-ceremony-decoration',areaSlug: null,date: '2026-06-28',width: 900,height: 1600,orientation: 'portrait',alt: 'Baby naming ceremony marigold and pastel floral arch with cradle styling by We Decor, Bengaluru'},
   {file: 'anniversary/anniversary-jayanagar-2026-07-12-1.webp',occasion: 'Anniversary',service: 'home-decoration',areaSlug: 'jayanagar',date: '2026-07-12',width: 900,height: 1600,orientation: 'portrait',alt: 'Anniversary ceremony stage and backdrop decoration by We Decor in Jayanagar, Bengaluru'},
   {file: 'anniversary/anniversary-jayanagar-2026-07-12-2.webp',occasion: 'Anniversary',service: 'home-decoration',areaSlug: 'jayanagar',date: '2026-07-12',width: 900,height: 1600,orientation: 'portrait',alt: 'Anniversary ceremony stage and backdrop decoration — wide stage view by We Decor in Jayanagar, Bengaluru'},
   {file: 'anniversary/anniversary-jayanagar-2026-07-12-3.webp',occasion: 'Anniversary',service: 'home-decoration',areaSlug: 'jayanagar',date: '2026-07-12',width: 900,height: 1600,orientation: 'portrait',alt: 'Anniversary ceremony stage and backdrop decoration — floral detail & lighting view by We Decor in Jayanagar, Bengaluru'},
@@ -509,59 +511,11 @@ export const WORK: WorkImage[] = [
 export const workForArea = (slug: string): WorkImage[] =>
   WORK.filter((w) => w.areaSlug === slug);
 
-const SERVICE_FALLBACK_OCCASIONS: Record<string, readonly string[]> = {
-  'wedding-setup': ['Wedding', 'Reception', 'Engagement'],
-  'nikah-decoration': ['Wedding', 'Reception', 'Bridal room'],
-  'floral-decoration': ['Wedding', 'Reception', 'Haldi'],
-  'balloon-decoration': ['Birthday', 'Baby shower'],
-  'room-decoration': ['Bridal room', 'Anniversary'],
-  'anniversary-decoration': ['Anniversary', 'Bridal room'],
-  'proposal-decoration': ['Proposal', 'Anniversary'],
-  'tent-balloon-setup': ['Proposal', 'Anniversary', 'Bridal room'],
-  'terrace-decoration': ['Proposal', 'Haldi'],
-  'corporate-decoration': ['Corporate', 'Reception'],
-  'car-decoration': ['Wedding car', 'Wedding'],
-  'naming-ceremony-decoration': ['Naming ceremony', 'Baby shower'],
-  'reception-decoration': ['Reception', 'Wedding'],
-  'roka-decoration': ['Engagement', 'Proposal'],
-  'valima-decoration': ['Reception', 'Wedding'],
-  'mehndi-decoration': ['Mehndi', 'Haldi'],
-  'bridal-shower-decoration': ['Bridal shower', 'Bridal room'],
-  'housewarming-decoration': ['Haldi', 'Wedding'],
-  'baat-pakki-decoration': ['Engagement', 'Proposal'],
-  'shukrana-decoration': ['Wedding', 'Reception'],
-  'half-saree-decoration': ['Haldi', 'Engagement'],
-  'bridal-entry-decoration': ['Wedding', 'Reception'],
-  'flower-garlands-bouquets': ['Wedding', 'Engagement'],
-};
-
 export const workForService = (slug: string): WorkImage[] => {
-  const direct = WORK.filter((w) => w.service === slug);
-  if (direct.length > 0) return direct;
-  if (slug === 'wedding-setup') {
-    return WORK.filter((w) => w.service === 'wedding-decoration');
-  }
-  if (slug === 'naming-ceremony-decoration') {
-    const naming = WORK.filter((w) => w.occasion === 'Naming ceremony');
-    return naming.length > 0 ? naming : WORK.filter((w) => w.occasion === 'Baby shower');
-  }
-  if (slug === 'reception-decoration') {
-    const reception = WORK.filter((w) => w.occasion === 'Reception');
-    return reception.length > 0 ? reception : WORK.filter((w) => w.occasion === 'Wedding');
-  }
-  if (slug === 'mehndi-decoration') {
-    const mehndi = WORK.filter((w) => w.occasion === 'Mehndi');
-    return mehndi.length > 0 ? mehndi : WORK.filter((w) => w.occasion === 'Haldi');
-  }
-  if (slug === 'bridal-shower-decoration') {
-    const bridal = WORK.filter((w) => w.occasion === 'Bridal shower');
-    return bridal.length > 0 ? bridal : WORK.filter((w) => w.occasion === 'Bridal room');
-  }
-  const occasions = SERVICE_FALLBACK_OCCASIONS[slug];
-  if (occasions) {
-    return WORK.filter((w) => occasions.includes(w.occasion));
-  }
-  return [];
+  const canonical = slug === 'wedding-setup' ? 'wedding-decoration' : slug;
+  return WORK.filter(
+    (w) => w.service === slug || w.service === canonical || w.alsoFor?.includes(slug)
+  );
 };
 
 export const workForOccasion = (occasion: string): WorkImage[] =>
