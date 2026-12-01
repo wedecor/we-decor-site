@@ -1,4 +1,5 @@
 import { SERVICE_IMAGES } from '@/lib/images';
+import { FLORAL_START_INR } from '@/lib/content/pricing-tiers';
 import { HIGH_INTENT_SERVICE_PAGES } from '@/lib/services/high-intent-service-pages';
 import { getRelatedServiceHrefsFor } from '@/lib/seo/internal-links';
 import { workForService, workUrl } from '@/app/(site)/_data/work-images';
@@ -187,9 +188,8 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
 > = {
   'haldi-decoration': {
     slug: 'haldi-decoration',
-    title: 'Haldi Decoration in Bangalore — From ₹5,000',
-    description:
-      'Haldi decoration in Bangalore from ₹5,000. Marigold backdrops, brass urlis and home or terrace setups across Bengaluru. 4.9★ (82 Google reviews). Free quote.',
+    title: `Haldi Decoration in Bangalore — From ₹${FLORAL_START_INR.toLocaleString('en-IN')}`,
+    description: `Haldi decoration in Bangalore from ₹${FLORAL_START_INR.toLocaleString('en-IN')}. Marigold backdrops, brass urlis and home or terrace setups across Bengaluru. 4.9★ (82 Google reviews). Free quote.`,
     serviceType: 'Haldi decoration',
     ogImage: SERVICE_IMAGES.haldi,
     coreServiceId: 'haldi-decoration',
@@ -202,7 +202,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
     eyebrow: 'Haldi ceremonies · Bangalore',
     headline: 'Haldi Decoration in Bangalore',
     subheadline:
-      'Marigold backdrops, brass urlis, and turmeric-safe home or terrace setups across Bengaluru.',
+      'Marigold backdrops, brass urlis, and home or terrace setups across all of Bangalore.',
     storyTitle: 'Haldi setups',
     storyParagraphs: [],
     highlights: [],
