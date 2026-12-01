@@ -108,7 +108,7 @@ export default function NorthBlrSections({
           <h2 className="lux-heading-sm mb-4">Transparent starting prices</h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
             <div className="rounded-xl border border-white/10 bg-white/[0.02] p-4">
-              <p className="text-lux-muted">Garlands &amp; bouquets</p>
+              <p className="text-lux-muted">Garland orders</p>
               <p className="mt-1 text-lg font-medium text-lux-gold">
                 From {formatInr(GARLAND_START_INR)}
               </p>

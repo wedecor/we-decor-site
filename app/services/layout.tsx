@@ -8,7 +8,7 @@ const SERVICE_COUNT = INDEXABLE_SERVICE_PATHS.filter((p) => p !== '/services/dec
 export const metadata: Metadata = pageMetadata({
   path: '/services',
   title: 'Event Decor Services in Bangalore — From ₹1,500',
-  description: `Explore all ${SERVICE_COUNT} event decoration services in Bangalore — garlands from ₹1,500, birthday decor from ₹3,000, haldi & weddings from ₹5,000. ${GOOGLE_RATING}★ (${GOOGLE_REVIEW_COUNT} reviews).`,
+  description: `Explore all ${SERVICE_COUNT} event decoration services in Bangalore — garland orders from ₹1,500, birthday decor from ₹3,000, haldi & weddings from ₹5,000. ${GOOGLE_RATING}★ (${GOOGLE_REVIEW_COUNT} reviews).`,
 });
 
 export default function ServicesLayout({ children }: { children: React.ReactNode }) {
