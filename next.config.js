@@ -347,6 +347,16 @@ const nextConfig = {
         ],
       },
       {
+        source: '/',
+        headers: [
+          {
+            key: 'Link',
+            value:
+              '</llms.txt>; rel="describedby"; type="text/plain", </sitemap.xml>; rel="sitemap"; type="application/xml"',
+          },
+        ],
+      },
+      {
         source: '/robots.txt',
         headers: [{ key: 'Cache-Control', value: 'public, max-age=3600' }],
       },

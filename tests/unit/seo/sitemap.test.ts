@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import sitemap from '@/app/sitemap';
-import robots from '@/app/robots';
+import robots from '@/lib/seo/robots';
 import { SITE_URL } from '@/lib/site';
 import { INDEXABLE_ROUTES, REDIRECT_ONLY_PATHS, ALL_ROUTES } from './_routes';
 

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import robots from '@/app/robots';
+import robots, { CONTENT_SIGNAL_LINE, renderRobotsTxt } from '@/lib/seo/robots';
 import { SITE_URL } from '@/lib/site';
 
 describe('robots.txt', () => {
@@ -28,5 +28,10 @@ describe('robots.txt', () => {
     expect(agents).toContain('PerplexityBot');
     expect(agents).toContain('ClaudeBot');
     expect(agents).toContain('Google-Extended');
+  });
+
+  it('includes Content-Signal under the User-Agent: * group', () => {
+    const txt = renderRobotsTxt();
+    expect(txt).toContain(`User-Agent: *\n${CONTENT_SIGNAL_LINE}`);
   });
 });
