@@ -18,6 +18,7 @@ import NikahValimaExtras from '@/components/services/NikahValimaExtras';
 import RoomNikahSection from '@/components/services/RoomNikahSection';
 import GarlandPriceSection from '@/components/services/GarlandPriceSection';
 import HowWeWorkAndCancellation from '@/components/services/HowWeWorkAndCancellation';
+import HaldiPackagesSection from '@/components/services/HaldiPackagesSection';
 import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT, REPLY_PROMISE } from '@/lib/local-seo/constants';
 
 const GOOGLE_MAPS_REVIEWS_URL = 'https://www.google.com/maps?cid=13638941846970428801';
@@ -403,6 +404,7 @@ export default function DecorationServicePage({ config }: Props) {
         <RoomNikahSection slug={config.slug} />
         <GarlandPriceSection slug={config.slug} />
         <HowWeWorkAndCancellation />
+        <HaldiPackagesSection slug={config.slug} />
 
         <div className="fixed bottom-0 inset-x-0 z-40 p-4 pb-[max(1rem,env(safe-area-inset-bottom))] md:hidden bg-lux-bg/96 border-t border-white/[0.06]">
           <TrackedWhatsAppLink
@@ -1052,6 +1054,7 @@ export default function DecorationServicePage({ config }: Props) {
       <RoomNikahSection slug={config.slug} />
       <GarlandPriceSection slug={config.slug} />
       <HowWeWorkAndCancellation />
+      <HaldiPackagesSection slug={config.slug} />
 
       <div className="fixed bottom-0 inset-x-0 z-40 p-4 pb-[max(1rem,env(safe-area-inset-bottom))] md:hidden bg-lux-bg/96 border-t border-white/[0.06]">
         <TrackedWhatsAppLink
