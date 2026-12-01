@@ -255,7 +255,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: 'nikah-walima-shukrana-decoration-cost-bangalore',
     title: 'Nikah, Walima & Shukrana Decoration Cost in Bangalore (2026 Guide)',
     description:
-      'Practical 2026 cost guide for Nikah, Walima & Shukrana decoration in Bangalore — Aqd signing tables, parda / separate seating, banquet stages, and home setups from ₹5,000.',
+      '2026 cost guide for Nikah, Walima & Shukrana decoration in Bangalore — Aqd signing tables, parda / separate seating, banquet stages & home setups from ₹5,000.',
     datePublished: '2026-11-13',
     dateModified: '2026-11-19',
     readingTimeMinutes: 8,

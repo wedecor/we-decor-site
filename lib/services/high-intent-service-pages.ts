@@ -1993,7 +1993,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       },
       title: 'Wedding Car Decoration in Bangalore — From ₹2,500',
       description:
-        'Wedding car decoration in Bangalore from ₹2,500. Decorated using paint-safe tape with fresh rose bonnets, handle ribbons and vidai car styling across Bengaluru. 4.9★ (82 Google reviews).',
+        'Wedding car decoration in Bangalore from ₹2,500, decorated using paint-safe tape. Fresh rose bonnets, ribbons & vidai car styling. 4.9★ (82 Google reviews).',
       serviceType: 'Car decoration',
       ogImage: '/work/car/wedding-car-floral-decoration-bangalore.webp',
       eyebrow: 'Wedding car styling · Bangalore',
