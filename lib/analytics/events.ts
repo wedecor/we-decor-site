@@ -44,9 +44,8 @@ export function trackFormSubmit(
 }
 
 /**
- * A user requested a quote — the primary business conversion for We Decor.
- * Fired alongside `trackWhatsAppClick` (every WhatsApp CTA here represents a
- * quote request) and on successful contact-form submission.
+ * A user requested a quote via the contact form — fired on successful
+ * contact-form submission (before navigating to `/thank-you`).
  */
 export function trackQuoteRequest(source: string, params: EventParams = {}): void {
   trackEvent('quote_request', { cta_source: source, ...params });
