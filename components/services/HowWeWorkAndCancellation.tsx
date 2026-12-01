@@ -4,12 +4,12 @@ const STEPS = [
   {
     step: '01',
     title: 'Site visit / photos on WhatsApp',
-    detail: 'Share 2–3 photos of your room or hall on WhatsApp, or book a free site visit.',
+    detail: 'Share 2–3 photos of your room or hall on WhatsApp, or we can arrange a site visit.',
   },
   {
     step: '02',
     title: 'Floor plan + quote',
-    detail: 'Receive a clear layout plan and an itemized quote with zero hidden charges.',
+    detail: 'Receive a clear layout plan and an itemized quote for your event.',
   },
   {
     step: '03',

@@ -55,8 +55,7 @@ export default function NikahValimaExtras({ slug }: { slug: string }) {
             Options include floral or draped parda partitions for separate seating, a fresh-flower
             phoolon ki chadar walkway, coordinated doli and bridal entry styling, a nikah room
             add-on with canopy drapes and candles, and fresh gajre and haar for the bride&apos;s
-            side. Every frame is freestanding with zero wall drilling, and our crew handles morning
-            setup and post-event teardown.
+            side. Our crew handles morning setup and post-event teardown.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             {RELATED_CEREMONY_LINKS.filter((item) => item.href !== `/services/${slug}`).map(
