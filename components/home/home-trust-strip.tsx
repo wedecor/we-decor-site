@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { CONTACT } from '@/lib/contact';
 import TrackedWhatsAppLink from '@/components/analytics/TrackedWhatsAppLink';
 import { SERVED_AREA_COUNT } from '@/lib/local-seo/locality-count';
-import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/local-seo/constants';
+import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT, REPLY_PROMISE } from '@/lib/local-seo/constants';
 
 /**
  * Above-the-fold trust strip — reinforces the homepage SERP promise (price floor,
@@ -46,7 +46,7 @@ export default function HomeTrustStrip() {
               rel="noopener noreferrer"
               className="text-sm text-lux-secondary whitespace-nowrap transition-colors duration-500 hover:text-lux-ivory"
             >
-              <span className="text-lux-gold-soft font-medium">WhatsApp</span> replies within hours
+              <span className="text-lux-gold-soft font-medium">WhatsApp</span> · {REPLY_PROMISE}
             </TrackedWhatsAppLink>
           </li>
         </ul>

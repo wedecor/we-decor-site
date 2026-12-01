@@ -183,10 +183,12 @@ export const OPENING_HOURS = {
   // Schema.org convention for a 24-hour business (GBP: Open 24 hours).
   opens: '00:00',
   closes: '23:59',
-  replyAnytime: 'We reply any time',
-  displayHome: `${GEO.city} · We reply any time`,
-  displayFooter: `${GEO.cityAlternate} · We reply any time`,
+  replyPromise: 'Reply within 1 hour, 9am–10pm',
+  displayHome: `${GEO.city} · Reply within 1 hour, 9am–10pm`,
+  displayFooter: `${GEO.cityAlternate} · Reply within 1 hour, 9am–10pm`,
 } as const;
+
+export const REPLY_PROMISE = OPENING_HOURS.replyPromise;
 
 /**
  * Google Business Profile aggregate rating for JSON-LD.

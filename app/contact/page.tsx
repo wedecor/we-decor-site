@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import nextDynamic from 'next/dynamic';
 import { pageMetadata } from '@/lib/metadata';
 import { CONTACT } from '@/lib/contact';
+import { REPLY_PROMISE } from '@/lib/local-seo/constants';
 import { formatPostalAddressText } from '@/lib/schema/_helpers';
 import TrackedWhatsAppLink from '@/components/analytics/TrackedWhatsAppLink';
 import TrackedPhoneLink from '@/components/analytics/TrackedPhoneLink';
@@ -63,7 +64,7 @@ export default async function ContactPage() {
             </h1>
             <p className="lux-body mt-7">
               Tell us the date, venue, and atmosphere you envision. We respond with a thoughtful
-              proposal — most enquiries receive a reply within a few hours.
+              proposal — {REPLY_PROMISE}.
             </p>
             <address className="lux-body-sm mt-6 not-italic text-lux-secondary">
               {formatPostalAddressText()}
