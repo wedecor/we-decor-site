@@ -43,7 +43,7 @@ const SERVICE_LINKS: Record<ServiceKey, { href: string; label: string; price: st
   Wedding: { href: '/services/wedding-setup', label: 'Wedding Decoration', price: 'From ₹5,000' },
   Haldi: {
     href: '/services/haldi-decoration',
-    label: 'Haldi & Mehndi Decoration',
+    label: 'Haldi Decoration',
     price: 'From ₹5,000',
   },
   Engagement: {

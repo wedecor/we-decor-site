@@ -51,7 +51,7 @@ export const BLOG_POSTS: BlogPost[] = [
     tags: ['haldi', 'wedding', 'checklist', 'bangalore'],
     paragraphs: [
       'Haldi looks soft in photos and chaotic in real life. Turmeric gets everywhere. If you decorate like a clean indoor birthday, you will regret it by lunch. This list is what we actually check before we leave a Bangalore home or lawn.',
-      'Confirm the place first: bride home, groom home, clubhouse, or lawn. Morning light is nicer for photos but terraces get hot fast. Afternoon events need shade. Write the access time down — many apartments only allow setup after a certain hour.',
+      'Confirm the place first: bride home, groom home, clubhouse, or lawn. Morning light is nicer for photos but terraces get hot fast. Afternoon events need shade. Write the access time down — many apartments only allow setup after a certain hour. For full setup options and /blog/haldi-decoration-cost-bangalore pricing, see /services/haldi-decoration.',
       'Protect the floor. Washable cloth under mats. No expensive light carpets in the throwing zone. Keep brass bowls and spare towels behind the backdrop, not as Instagram props that get ruined in ten minutes.',
       'Seating: elders need chairs at the back. Front can be mats if that is your tradition. Leave a path for the person applying haldi and for the photographer. Packed floor seating with no gap means someone sits on a cable.',
       'Backdrop: marigold still wins for a reason. Yellow, orange, mango leaves. Contemporary couples add white jasmine or a simple name board. Keep it wide enough for family group shots — about seven feet is a good minimum.',
@@ -139,7 +139,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'haldi-decoration-cost-bangalore',
-    title: 'Haldi Decoration Cost in Bangalore (2026 Home, Terrace & Hall Prices)',
+    title: 'Haldi Decoration Cost in Bangalore (2026)',
     description:
       'Compare 2026 Haldi & Mehndi decoration costs in Bangalore — home marigold & urli setups (from ₹5,000), Chappara canopies, terrace & lawn stages.',
     datePublished: '2026-06-12',
@@ -151,8 +151,8 @@ export const BLOG_POSTS: BlogPost[] = [
     relatedServiceLabel: 'Haldi Decoration Packages',
     tags: ['haldi', 'mehndi', 'pricing', 'cost', 'bangalore', 'wedding'],
     paragraphs: [
-      'When families in Bangalore plan a Haldi or Mehndi ceremony, decoration pricing is often opaque. At We Decor Events, our Haldi and Mehndi ceremony decoration in Bangalore starts from ₹5,000 with transparent line items based on your venue size, fresh floral volume, and ritual layout.',
-      'Home & Apartment Living Room Haldi (Starts from ₹5,000): Designed for 2BHK and 3BHK living rooms and covered balconies in Basavanagudi, Jayanagar, JP Nagar, BTM Layout, and HSR Layout. Standard setups include a traditional yellow fabric and fresh marigold garland backdrop, genda phool strings, traditional seating stool/chowki, waterproof floor drop-cloth protection, brass urlis, and warm ambient lighting.',
+      'When families in Bangalore plan a Haldi or Mehndi ceremony, decoration pricing is often opaque. At /services/haldi-decoration, our Haldi and Mehndi ceremony decoration in Bangalore starts from ₹5,000 with transparent line items based on your venue size, fresh floral volume, and ritual layout.',
+      'Home & Apartment Living Room Haldi (Starts from ₹5,000): Designed for 2BHK and 3BHK living rooms and covered balconies across all of Bangalore. Standard setups include a traditional yellow fabric and fresh marigold garland backdrop, genda phool strings, traditional seating stool/chowki, brass urlis, and warm ambient lighting.',
       'Traditional Chappara, Banana-Leaf & Coconut-Leaf Setups: For South Indian and Kannada pre-wedding rituals across independent homes in Malleshwaram, Rajajinagar, and Banashankari, we weave fresh coconut-leaf Chappara entrance canopies, banana-stem pillars, mango-leaf torans, and fragrant jasmine strings.',
       'Mehndi & Sangeet Canopy Combos: Afternoon Mehndi gatherings often pair colourful Rajasthani umbrella drapes, gota patti backdrops, bolsters, and shaded seating for the bride and henna artists. Combining morning Haldi and afternoon Mehndi on the same modular frame is one of the smartest ways to save on /services/mehndi-decoration.',
       'Terrace, Courtyard & Clubhouse Setups: For larger family gatherings in society clubhouses across Whitefield, Sarjapur Road, and Bellandur, outdoor frames use weighted truss bases so afternoon winds never disturb drapes or marigold strings.',
