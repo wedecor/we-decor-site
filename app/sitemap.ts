@@ -32,7 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const servicePages: MetadataRoute.Sitemap = INDEXABLE_SERVICE_PATHS.map((path) => ({
     url: `${base}${path}`,
     lastModified:
-      path === '/services/haldi-decoration' ? new Date('2026-12-02T00:00:00Z') : siteLastModified,
+      path === '/services/haldi-decoration' ? new Date('2026-12-01T22:00:00Z') : siteLastModified,
     changeFrequency: 'monthly' as const,
     priority: path === '/services/haldi-decoration' ? 0.85 : 0.75,
   }));
