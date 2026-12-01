@@ -202,7 +202,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'Banquet Hall & Hotel Engagement Stages (16ft–24ft+): Built for 150–400+ guests across convention halls and hotels in Jayanagar, MG Road, Indiranagar, and Hebbal. Features multi-layered architectural floral arches, dense fresh rose, hydrangea, and orchid arrangements, stage carpeting, suspended chandeliers, and a coordinated entrance floral tunnel.',
       'What Changes Engagement Stage Cost: Fresh flower density (focal floral pockets vs. an all-flower wall), stage width, couple sofa rental, and whether you pair the stage with a separate family photo booth corner are the main cost drivers.',
       '3200K Portrait Lighting for Ring Exchange Photos: Harsh white banquet tube lights wash out silk sarees and lehengas. We configure warm 3200K LED par lights and uplighters focused around the couple seating so your photographer captures crisp, natural skin tones.',
-      'Compare all 25 event starting rates on /pricing or explore real stage designs on /services/engagement-decoration and /services/baat-pakki-decoration. Share your venue name or living-room photo on WhatsApp for an itemized quote and free site visit across Bangalore.',
+      'Compare starting prices for every celebration on /pricing or explore real stage designs on /services/engagement-decoration and /services/baat-pakki-decoration. Share your venue name or living-room photo on WhatsApp for an itemized quote and free site visit across Bangalore.',
     ],
   },
   {
@@ -296,7 +296,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'Home Roka, Chunni Chadana & Tilak Setups (Starts from ₹5,000): For pre-wedding family ceremonies, explore /services/baat-pakki-decoration. A home Roka setup frames your 3-seater living-room sofa with a 6ft–8ft floral ring or draped arch, warm 3200K lighting, and a dedicated shagun thal display table.',
       'Baat Pakki, Mangni & Nischayathartham Gatherings (Starts from ₹5,000): When two families meet formally at home or in a hotel private dining room, see /services/baat-pakki-decoration for understated ivory-and-rose backdrops, brass urlis, and mithai/tambulam platter styling that keep conversation and dining paths completely clear.',
       'Zero-Drill Apartment Protection: Across 2BHK and 3BHK flats in JP Nagar, Jayanagar, Whitefield, Marathahalli, Bellandur, and HSR Layout, we use weighted freestanding bases with protective floor pads—never wall nails or paint-peeling tape.',
-      'How to Get an Exact Quote: Compare starting prices for all 25 celebrations on /pricing, or send 2–3 photos of your living room wall or clubhouse along with your ceremony date on WhatsApp for a transparent quote.',
+      'How to Get an Exact Quote: Compare starting prices for every celebration on /pricing, or send 2–3 photos of your living room wall or clubhouse along with your ceremony date on WhatsApp for a transparent quote.',
     ],
   },
   {
