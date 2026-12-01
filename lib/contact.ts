@@ -4,7 +4,7 @@
 /** E.164 digits only (no +) for wa.me / tel: hrefs */
 export const PHONE_E164 = {
   primary: '918880544452',
-  // TODO: Confirm whether +91 9591232166 is on WhatsApp; keep as tel: link only until confirmed.
+  // Secondary number is tel:-only (not on WhatsApp; all wa.me links use primary 918880544452).
   secondary: '919591232166',
 } as const;
 
