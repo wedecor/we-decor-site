@@ -194,7 +194,7 @@ export const GENERATED_LOCATIONS = [
     venueTypes: ['family homes', 'community halls', 'banquet halls', 'apartments'],
     heroTagline: 'Top-Rated Event Decorators in JP Nagar',
     bodyCopy:
-      'We Decor Events provides premier event and party decoration across all phases of JP Nagar (Phases 1 to 9). From intimate birthday balloon setups in apartments like Brigade Millennium and Elita Promenade to grand wedding and reception stages near Sarakki Signal, Delmia Circle, and Kanakapura Road, our team brings flawless execution right to your doorstep. We specialize in home Haldi marigold backdrops with floor-safe urli seating, romantic bedroom styling, baby shower cradle florals, and corporate celebrations. With transparent pricing starting from ₹3,000 for birthdays and ₹5,000 for floral ceremony backdrops, free pre-event site visits, and rapid 45-minute dispatch from our South Bangalore hub, we ensure your JP Nagar celebration is stress-free, society-compliant, and beautifully decorated.',
+      'We Decor Events provides event and party decoration across all phases of JP Nagar (Phases 1 to 9). From intimate birthday balloon setups in apartments like Brigade Millennium and Elita Promenade to grand wedding and reception stages near Sarakki Signal, Delmia Circle, and Kanakapura Road, our team brings complete setup and teardown right to your doorstep. We style home Haldi marigold backdrops with urli seating, romantic bedroom styling, baby shower cradle florals, and corporate celebrations. With transparent pricing starting from ₹3,000 for birthdays and ₹5,000 for floral ceremony backdrops, and free pre-event site visits anywhere in Bangalore, we make your JP Nagar celebration straightforward to book.',
     uniqueFAQ: [],
     waPrefill:
       'Hi We Decor! I need event decoration in JP Nagar (Phase: ____). Occasion: _____. Date: _____.',
@@ -474,7 +474,7 @@ export const GENERATED_LOCATIONS = [
     venueTypes: ['apartments', 'community halls', 'independent homes'],
     heroTagline: 'Wilson Garden Event & Stage Decorators',
     bodyCopy:
-      'Sitting beside Lalbagh and Double Road, Wilson Garden blends old-bungalow family functions with modern apartment and banquet gatherings near Hombegowda Nagar. From fresh floral reception stages and nikah backdrops to surprise room and birthday balloon setups, our nearby Basavanagudi team coordinates swift load-ins and damage-free installations.',
+      'Sitting beside Lalbagh and Double Road, Wilson Garden blends old-bungalow family functions with modern apartment and banquet gatherings near Hombegowda Nagar. From fresh floral reception stages and nikah backdrops to surprise room and birthday balloon setups, our nearby Basavanagudi team coordinates swift load-ins and complete teardown.',
     uniqueFAQ: [],
     waPrefill: "Hi! I'm planning an event in Wilson Garden.",
   },
@@ -498,7 +498,7 @@ export const GENERATED_LOCATIONS = [
     venueTypes: ['apartments', 'gated communities', 'clubhouses'],
     heroTagline: 'Bilekahalli Apartment & Clubhouse Decorators',
     bodyCopy:
-      'Along the Bannerghatta Road belt opposite IIM Bangalore and Arekere Gate, Bilekahalli is packed with gated apartments and society party halls hosting first birthdays, housewarmings, and pre-wedding rituals. We bring freestanding arches, pastel balloon garlands, and compact marigold backdrops engineered for society lift dimensions and zero wall damage.',
+      'Along the Bannerghatta Road belt opposite IIM Bangalore and Arekere Gate, Bilekahalli is packed with gated apartments and society party halls hosting first birthdays, housewarmings, and pre-wedding rituals. We bring freestanding arches, pastel balloon garlands, and compact marigold backdrops sized for society lifts and clubhouses.',
     uniqueFAQ: [],
     waPrefill: "Hi! I'm planning an event in Bilekahalli.",
   },
@@ -510,7 +510,7 @@ export const GENERATED_LOCATIONS = [
     venueTypes: ['apartments', 'community halls', 'independent homes'],
     heroTagline: 'Girinagar Home & Ceremony Decoration',
     bodyCopy:
-      'Girinagar families host upanayanams, seemanthams, haldi ceremonies, and children’s birthdays across independent homes, terraces, and community halls between Banashankari and Hosakerehalli. Our setups pair fresh chrysanthemum, rose, and marigold work with clean fabric drapes and floor-safe stands tailored to residential rooms.',
+      'Girinagar families host upanayanams, seemanthams, haldi ceremonies, and children’s birthdays across independent homes, terraces, and community halls between Banashankari and Hosakerehalli. Our setups pair fresh chrysanthemum, rose, and marigold work with clean fabric drapes and freestanding stands tailored to residential rooms.',
     uniqueFAQ: [],
     waPrefill: "Hi! I'm planning an event in Girinagar.",
   },

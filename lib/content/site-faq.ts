@@ -50,7 +50,7 @@ export const SITE_FAQS = [
   {
     question: 'Can you decorate a haldi ceremony at home or in an apartment?',
     answer:
-      'Yes. Most of our haldi work is in homes and apartment clubhouses. We use freestanding frames rather than nails, put floor protection under the urli and seating because turmeric travels, and keep the ritual area compact so cleanup is quick. Tell us about lift access and society timing when you enquire.',
+      'Yes. Most of our haldi work is in homes and apartment clubhouses. We use freestanding frames and keep the ritual area compact so cleanup is quick. Tell us about lift access and society timing when you enquire.',
   },
   {
     question: 'How early should wedding or engagement decoration be booked?',

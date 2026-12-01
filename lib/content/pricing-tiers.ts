@@ -96,8 +96,7 @@ export const PRICING_PACKAGES: readonly PricingPackage[] = [
     name: 'Home Haldi Decoration',
     category: 'Weddings & Ceremonies',
     priceFrom: FLORAL_START_INR,
-    description:
-      'Fresh marigold backdrops, brass urlis, and turmeric-safe floor protection for homes, terraces, and lawns.',
+    description: 'Fresh marigold backdrops and brass urlis for homes, terraces, and lawns.',
     servicePageHref: '/services/haldi-decoration',
   },
   {
@@ -115,7 +114,7 @@ export const PRICING_PACKAGES: readonly PricingPackage[] = [
     category: 'Weddings & Ceremonies',
     priceFrom: FLORAL_START_INR,
     description:
-      'Dignified floral backdrops, Aqd signing table setups, and parda-friendly layouts for homes and Shadi Mahals.',
+      'Floral backdrops, Aqd signing table setups, and parda / separate seating for homes and banquet halls.',
     servicePageHref: '/services/nikah-decoration',
   },
   {
@@ -178,7 +177,7 @@ export const PRICING_PACKAGES: readonly PricingPackage[] = [
     category: 'Family Celebrations',
     priceFrom: FLORAL_START_INR,
     description:
-      'Fresh floral cradle (thottil) styling, custom baby name signage, and apartment-safe backdrop frames.',
+      'Fresh floral cradle (thottil) styling, custom baby name signage, and backdrop frames.',
     servicePageHref: '/services/naming-ceremony-decoration',
   },
   {
@@ -195,8 +194,7 @@ export const PRICING_PACKAGES: readonly PricingPackage[] = [
     name: 'Home Event Decoration',
     category: 'Family Celebrations',
     priceFrom: BALLOON_START_INR,
-    description:
-      'Living-room and terrace setups scaled for 2BHK/3BHK apartments and villas with zero wall damage.',
+    description: 'Living-room and terrace setups scaled for apartments, homes, and villas.',
     servicePageHref: '/services/home-decoration',
   },
   {
@@ -322,7 +320,7 @@ export const PRICING_FAQS: readonly { question: string; answer: string }[] = [
   {
     question: 'How much does birthday decoration at home cost?',
     answer:
-      'Birthday decoration at home in Bangalore starts from ₹3,000, covering an apartment-safe balloon garland or ring backdrop and cake-table styling. Custom character cutouts, neon signs, shimmer walls, and additional zones can be added based on your room size.',
+      'Birthday decoration at home in Bangalore starts from ₹3,000, covering a balloon garland or ring backdrop and cake-table styling. Custom character cutouts, neon signs, shimmer walls, and additional zones can be added based on your room size.',
   },
   {
     question: 'How much is wedding car decoration?',

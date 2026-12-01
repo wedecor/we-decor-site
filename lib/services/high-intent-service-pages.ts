@@ -55,7 +55,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       eyebrow: 'Nikah ceremony · Bangalore',
       headline: 'Nikah Decoration in Bangalore',
       subheadline:
-        'Floral Nikah stages, Aqd signing tables, parda partitions, and couple seating for homes, community halls, and Shadi Mahals.',
+        'Floral Nikah stages, Aqd signing tables, parda partitions, and couple seating for homes, apartments and banquet halls across all of Bangalore.',
       storyTitle: 'Nikah setups',
       storyParagraphs: [],
       highlights: [],
@@ -118,7 +118,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             ],
           },
           {
-            name: 'Shadi Mahal Nikah Stage',
+            name: 'Banquet Nikah Stage',
             priceLabel: 'Custom quote on WhatsApp',
             inclusions: [
               '16×10 ft multi-arch floral stage',
@@ -143,7 +143,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         {
           question: 'How much does Nikah decoration cost in Bangalore?',
           answer:
-            'Home Nikah setups start from ₹5,000 for a floral backdrop and Aqd table. Community hall and Shadi Mahal stages cost more depending on stage width, flower volume, and parda partitions.',
+            'Home Nikah setups start from ₹5,000 for a floral backdrop and Aqd table. Banquet hall stages cost more depending on stage width, flower volume, and parda partitions.',
         },
         {
           question: 'Do you set up parda partitions for the Nikah ceremony?',
@@ -157,13 +157,12 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         },
         {
           question: 'Can you set up in apartments or older houses without wall damage?',
-          answer:
-            'Yes. All frames stand on weighted bases with zero nails or tape, and fold flat to fit narrow staircases.',
+          answer: 'Yes. All frames stand on weighted bases and fold flat to fit narrow staircases.',
         },
         {
           question: 'How early do you install for a morning or afternoon Nikah?',
           answer:
-            'Home setups take around 2 hours. Shadi Mahal stages take 3 to 4 hours, so we arrive early to finish before guests arrive.',
+            'Home setups take around 2 hours. Banquet hall stages take 3 to 4 hours, so we arrive early to finish before guests arrive.',
         },
       ],
     },
@@ -184,7 +183,10 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             detail: 'Balloon strings along railings and doorways.',
           },
           { label: 'Foil letters and numbers', detail: 'Names, ages or short messages.' },
-          { label: 'Freestanding frames', detail: 'No nails or tape on your walls.' },
+          {
+            label: 'Freestanding frames',
+            detail: 'Weighted freestanding frames for homes and halls.',
+          },
         ],
         packages: [
           {
@@ -588,7 +590,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         {
           question: 'Can you set up inside an apartment living room?',
           answer:
-            'Yes. Our frames sit cleanly behind your sofa or dining area with weighted bases and zero wall nails or tape.',
+            'Yes. Our frames sit cleanly behind your sofa or dining area with weighted freestanding bases.',
         },
         {
           question: 'How early should I book?',
@@ -1288,7 +1290,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
               'Balloon arch or ring behind your sofa',
               'Warm fairy lights',
               'Cake-table styling',
-              'Zero-drill freestanding setup',
+              'Freestanding setup',
             ],
           },
           {
@@ -2433,7 +2435,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       storyTitle: 'Built for evening lighting, guest queues, and couple portraits',
       storyParagraphs: [
         'Unlike a morning muhurtham mandap, an evening wedding reception stage lives under chandelier illumination and DSLR camera flashes for four to five hours straight. We engineer backdrop width, matte drapery, floral height, and warm 3200K lighting so couple skin tones and attire stay rich without harsh white glare.',
-        'Across Bangalore choultries, Palace Grounds pavilions, and hotel banquets in Malleshwaram, Jayanagar, JP Nagar, Hebbal, and Whitefield, we coordinate load-in slots with venue managers and scale stages smoothly from 12ft intimate frames to grand 24ft+ banquet facades.',
+        'Across homes, apartments and banquet halls across all of Bangalore, we coordinate load-in slots with venue managers and scale stages smoothly from 12ft intimate frames to grand 24ft+ banquet facades.',
         'If your reception follows a morning wedding in the same hall, our crew executes rapid 2–3 hour stage turnovers—swapping traditional mandap columns for evening crystal chandeliers, fresh rose arches, and coordinated couple loveseats before guests return.',
       ],
       highlights: [
@@ -2738,7 +2740,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
           },
           {
             label: 'Hall entrance arch',
-            detail: 'Floral doorway arch and welcome board at the Shadi Mahal or hotel lobby.',
+            detail: 'Floral doorway arch and welcome board at the banquet hall or hotel lobby.',
           },
         ],
         packages: [
@@ -2753,7 +2755,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             ],
           },
           {
-            name: 'Shadi Mahal Walima Stage',
+            name: 'Banquet Walima Stage',
             priceLabel: 'Custom quote on WhatsApp',
             inclusions: [
               '16×10 ft multi-pillar floral stage',
@@ -2779,7 +2781,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             'In October 2025, we styled a Walima reception stage in Nagarbhavi with criss-cross white drapes, five gold pillars with white and lavender floral clusters, tall gold candle stands, and a white-and-gold diwan.',
         },
         bookingSteps: [
-          'Send your Walima date, Shadi Mahal or hotel name, and stage size on WhatsApp.',
+          'Send your Walima date, venue type, and stage size on WhatsApp.',
           'Pick your backdrop palette and confirm the fixed quote on WhatsApp.',
           'Our crew installs 3 to 4 hours before dinner and clears up after the reception.',
         ],
@@ -2788,12 +2790,12 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         {
           question: 'How much does Walima stage decoration cost in Bangalore?',
           answer:
-            'Simple reception backdrops start from ₹5,000. Full Shadi Mahal and banquet hall Walima stages with couple diwans, chandeliers, and entrance arches are quoted based on stage width and floral density.',
+            'Simple reception backdrops start from ₹5,000. Full banquet hall Walima stages with couple diwans, chandeliers, and entrance arches are quoted based on stage width and floral density.',
         },
         {
-          question: 'Do you decorate Shadi Mahals and hotel banquet halls?',
+          question: 'Do you decorate banquet halls and hotels?',
           answer:
-            'Yes. We work across Shadi Mahals, convention halls, and hotel ballrooms in Bengaluru and coordinate load-in directly with the hall manager.',
+            'Yes. We work across homes, apartments and banquet halls across all of Bangalore and coordinate load-in directly with the hall manager.',
         },
         {
           question: 'What colours work best for an evening Walima reception?',
@@ -2906,8 +2908,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         },
         {
           title: 'Home-to-venue flexibility',
-          description:
-            'Apartment-safe freestanding frames or full banquet lawn setups across Bangalore.',
+          description: 'Freestanding frames or full banquet lawn setups across all of Bangalore.',
         },
       ],
       gallery: [
@@ -2974,7 +2975,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         },
         {
           title: 'Indoor vs. outdoor rigging',
-          description: 'Weighted outdoor stands for terraces; slim zero-drill frames for flats.',
+          description: 'Weighted outdoor stands for terraces; slim freestanding frames for flats.',
         },
       ],
       popularDecorationOptions: [
@@ -3131,7 +3132,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         {
           title: 'Hotel, café & home ready',
           description:
-            'Damage-free freestanding frames ideal for Bangalore hotels, private dining rooms, and flats.',
+            'Freestanding frames ideal for Bangalore hotels, private dining rooms, and flats.',
         },
         {
           title: 'Dessert & mimosa table accents',
@@ -3155,8 +3156,8 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       whyChooseUsEyebrow: 'Why bridesmaids book We Decor',
       whyChoose: [
         {
-          title: 'Zero wall marks',
-          text: 'Hotels and rented apartments stay damage-free with weighted stands and gentle clips.',
+          title: 'Freestanding frames',
+          text: 'Weighted stands and freestanding frames work cleanly in hotels and apartments.',
         },
         {
           title: 'Custom colour palettes',
@@ -3355,7 +3356,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         {
           title: 'Zero-mark fresh paint protection',
           description:
-            'No nails, heavy tape, or dripping water—safe for brand-new paint and polished wood.',
+            'Fresh marigold, jasmine, and mango-leaf garlands styled for doors and staircases.',
         },
       ],
       gallery: [
@@ -3506,8 +3507,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         },
         {
           question: 'Will garlands stain or scratch newly painted walls?',
-          answer:
-            'No. We use soft satin ribbons and paint-safe fixing points with zero nails or harsh tape.',
+          answer: 'We tie garlands with soft satin ribbons and freestanding frames.',
         },
       ],
     },
@@ -3599,7 +3599,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         bookingSteps: [
           'Send a photo of your living room or clubhouse and your ceremony date on WhatsApp.',
           'Pick a compact floral frame and confirm the fixed quote on WhatsApp.',
-          'We set up in 90 minutes with zero wall marks and clear up after the function.',
+          'We set up in 90 minutes and clear up after the function.',
         ],
       },
       faqs: [

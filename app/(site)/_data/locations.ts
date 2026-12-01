@@ -73,15 +73,15 @@ const TEMPLATES: Record<ServiceKey, (c: Ctx) => string> = {
   'Home Decor': ({ name, city, landmarks, venueTypes }) => {
     const lm = joinList(pick(landmarks, 2));
     return (
-      `Damage-free home event decoration in ${name}, ${city} for intimate haldi, engagement, birthday, pooja, and baby shower celebrations. ` +
-      `Designed for apartments and independent houses${lm ? ` near ${lm}` : ''} using painter-safe adhesive tapes, spill-proof floor tarps for turmeric rituals, and compact backdrops that fit living rooms and balconies seamlessly.`
+      `Home event decoration in ${name}, ${city} for intimate haldi, engagement, birthday, pooja, and baby shower celebrations. ` +
+      `Designed for apartments and independent houses${lm ? ` near ${lm}` : ''} with compact backdrops that fit living rooms and balconies.`
     );
   },
   'Balloon Decor': ({ name, city, landmarks, venueTypes }) => {
     const lm = joinList(pick(landmarks, 2));
     return (
       `Custom organic balloon garlands, arches, and backdrop ring setups in ${name}, ${city}. ` +
-      `Crafted with premium double-stuffed matte, pastel, and chrome balloons${lm ? ` around ${lm}` : ''} on sturdy free-standing frames with zero drilling or wall damage.`
+      `Crafted with premium double-stuffed matte, pastel, and chrome balloons${lm ? ` around ${lm}` : ''} on sturdy freestanding frames.`
     );
   },
   'Car Decor': ({ name, city, landmarks, venueTypes }) => {
@@ -106,7 +106,7 @@ const TEMPLATES: Record<ServiceKey, (c: Ctx) => string> = {
     return (
       `Bright, traditional haldi decor in ${name}, ${city} with marigolds, haldi-friendly seating and easy cleanup. ` +
       `We build compact, photo-rich stages for ${vt}${vt ? ' ' : ''}${lm ? `around ${lm} ` : ''}` +
-      `and coordinate entry, water points and floor protection so families can focus on the rituals.`
+      `and coordinate entry and water points so families can focus on the rituals.`
     );
   },
   Engagement: ({ name, city, landmarks, venueTypes }) => {

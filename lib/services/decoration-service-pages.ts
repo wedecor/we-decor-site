@@ -2217,7 +2217,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
       {
         question: 'How do you handle turmeric near floral backdrops?',
         answer:
-          'We prefer placing portrait backdrops away from the main application area when space allows, and we discuss floor protection options with you beforehand.',
+          'We prefer placing portrait backdrops away from the main application area when space allows.',
       },
       {
         question: 'What should we send for a weather-aware outdoor backdrop quote?',

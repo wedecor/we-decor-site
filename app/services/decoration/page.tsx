@@ -93,7 +93,7 @@ export default function DecorationPage() {
         sections: [
           {
             heading: 'Mandap, Choultry & Banquet Stage Architecture',
-            body: 'From classic ivory-and-gold reception facades to traditional South Indian banana-stem and marigold mandaps, we coordinate directly with Bangalore convention halls, hotels, and Shadi Mahals to complete load-in 2–3 hours ahead of guest entry.',
+            body: 'From classic ivory-and-gold reception facades to traditional South Indian banana-stem and marigold mandaps, we coordinate directly with homes, apartments and banquet halls across all of Bangalore to complete load-in 2–3 hours ahead of guest entry.',
           },
           {
             heading: 'Zero-Damage Apartment & Living-Room Backdrops',

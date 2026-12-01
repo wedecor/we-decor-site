@@ -463,7 +463,7 @@ export const LOCALITY_FAQS: Record<string, FAQItem[]> = {
     },
     {
       q: 'Can you decorate apartment clubhouses in JP Nagar like Brigade Millennium or Elita Promenade?',
-      a: 'Yes. We regularly style living rooms, clubhouses, and terraces across major JP Nagar communities like Brigade Millennium, Elita Promenade, GR Lavender, and Shriram Surabhi. We coordinate with society security on vendor entry, lift permissions, and use damage-free, zero-nail mounting methods to protect walls and ceilings.',
+      a: 'Yes. We regularly style living rooms, clubhouses, and terraces across major JP Nagar communities like Brigade Millennium, Elita Promenade, GR Lavender, and Shriram Surabhi using freestanding backdrop frames.',
     },
     {
       q: 'How much does birthday balloon decoration at home cost in JP Nagar?',
@@ -475,7 +475,7 @@ export const LOCALITY_FAQS: Record<string, FAQItem[]> = {
     },
     {
       q: 'How do you prevent turmeric stains during home Haldi ceremonies in JP Nagar?',
-      a: 'For home Haldi ceremonies in JP Nagar apartments and independent houses, we lay heavy-duty waterproof floor drop-cloths and decorative carpets beneath the brass urli and seating area to protect marble and vitrified tiles from turmeric splashes. All backdrops are mounted on freestanding self-supported frames.',
+      a: 'For home Haldi ceremonies in JP Nagar apartments and independent houses, we set up the brass urli and seating area on freestanding self-supported frames.',
     },
     {
       q: 'Do you decorate banquet halls near Sarakki Signal, Kanakapura Road, and Outer Ring Road?',
@@ -1095,7 +1095,7 @@ export const LOCALITY_FAQS: Record<string, FAQItem[]> = {
     },
     {
       q: 'Do you handle haldi in a flat rather than a hall?',
-      a: 'Regularly. A flat haldi needs floor protection and a compact seating arrangement more than it needs a large stage, because turmeric travels. We bring sheeting and keep the ritual area tight so cleanup is quick. If the balcony is part of the plan, say so, since that changes how we anchor anything tall.',
+      a: 'Regularly. A flat haldi needs a compact seating arrangement more than a large stage. We keep the ritual area tight so cleanup is quick. If the balcony is part of the plan, say so, since that changes how we anchor anything tall.',
     },
     {
       q: 'How far in advance should an anniversary be booked?',
@@ -1235,7 +1235,7 @@ export const LOCALITY_FAQS: Record<string, FAQItem[]> = {
     },
     {
       q: 'What does a haldi setup need that other events do not?',
-      a: 'Floor protection and a compact ritual area. Turmeric stains and it travels further than families expect, so we sheet the floor and keep the seating tight rather than spreading the setup across the room. Yellow and marigold do the visual work, so the budget goes into volume rather than variety.',
+      a: 'A compact ritual area and balanced floral framing. We keep the seating tight rather than spreading the setup across the room. Yellow and marigold do the visual work, so the budget goes into volume rather than variety.',
     },
     {
       q: 'Can the same setup carry into an evening function?',
@@ -1287,7 +1287,7 @@ export const LOCALITY_FAQS: Record<string, FAQItem[]> = {
     },
     {
       q: 'What does a haldi in a community hall need?',
-      a: 'Floor protection, a compact ritual seating area and a backdrop that photographs well from the front. Large halls swallow a small setup, so volume matters more than detail. We check pillar positions on the visit, since a backdrop that ignores a column looks unfinished once guests are seated.',
+      a: 'A compact ritual seating area and a backdrop that photographs well from the front. Large halls swallow a small setup, so volume matters more than detail. We check pillar positions on the visit, since a backdrop that ignores a column looks unfinished once guests are seated.',
     },
     {
       q: 'How quickly can you set up along Bannerghatta Road?',
