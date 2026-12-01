@@ -1,10 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import {
-  AREA_PHOTOS,
-  GARLAND_PRICES,
-  NORTH_BLR_SLUGS,
-  VENUE_ALLOWLIST,
-} from '@/lib/local-seo/north-blr';
+import { workForArea } from '@/app/(site)/_data/work-images';
+import { AREA_PHOTOS, GARLAND_PRICES, VENUE_ALLOWLIST } from '@/lib/local-seo/north-blr';
 
 describe('north-blr data model', () => {
   it('only uses venues present in VENUE_ALLOWLIST', () => {
@@ -23,18 +19,20 @@ describe('north-blr data model', () => {
     }
   });
 
+  it('matches every AREA_PHOTOS entry to a work-images entry with the same file and areaSlug', () => {
+    expect(AREA_PHOTOS.length).toBeGreaterThan(0);
+    for (const photo of AREA_PHOTOS) {
+      const workEntries = workForArea(photo.area);
+      const match = workEntries.find((w) => w.file === photo.file && w.areaSlug === photo.area);
+      expect(match).toBeDefined();
+    }
+  });
+
   it('never assigns the same photo src to multiple areas', () => {
     const seenSrc = new Set<string>();
     for (const photo of AREA_PHOTOS) {
       expect(seenSrc.has(photo.src)).toBe(false);
       seenSrc.add(photo.src);
-    }
-  });
-
-  it('provides at least 3 photos for each of the 7 north Bangalore areas', () => {
-    for (const slug of NORTH_BLR_SLUGS) {
-      const count = AREA_PHOTOS.filter((p) => p.area === slug).length;
-      expect(count).toBeGreaterThanOrEqual(3);
     }
   });
 

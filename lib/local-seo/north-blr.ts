@@ -1,4 +1,4 @@
-import { CLOUDINARY_BASE } from '@/app/(site)/_data/work-images';
+import { workForArea, workUrl } from '@/app/(site)/_data/work-images';
 import { GARLAND_START_INR } from '@/lib/content/pricing-tiers';
 
 export const NORTH_BLR_SLUGS = [
@@ -24,6 +24,7 @@ export function isNorthBlrSlug(slug: string): slug is NorthBlrSlug {
 export const VENUE_ALLOWLIST: readonly string[] = [];
 
 export interface AreaPhoto {
+  file: string;
   src: string;
   alt: string;
   area: NorthBlrSlug;
@@ -32,170 +33,20 @@ export interface AreaPhoto {
   venue?: string;
 }
 
-const cld = (path: string) => `${CLOUDINARY_BASE}${path}`;
-
-export const AREA_PHOTOS: readonly AreaPhoto[] = [
-  // RT Nagar
-  {
-    src: cld('wedding/wedding-rt-nagar-2026-01-24-1.webp'),
-    alt: 'Nikah stage setup at home, RT Nagar',
-    area: 'rt-nagar',
-    eventType: 'Nikah',
-    caption: 'Nikah stage setup at home, RT Nagar',
-  },
-  {
-    src: cld('wedding/wedding-rt-nagar-2026-01-24-2.webp'),
-    alt: 'Nikah floral backdrop at home, RT Nagar',
-    area: 'rt-nagar',
-    eventType: 'Nikah',
-    caption: 'Nikah floral backdrop at home, RT Nagar',
-  },
-  {
-    src: cld('wedding/wedding-bengaluru-2026-05-24-1.webp'),
-    alt: 'Walima stage decor at banquet, RT Nagar',
-    area: 'rt-nagar',
-    eventType: 'Walima',
-    caption: 'Walima stage decor at banquet, RT Nagar',
-  },
-
-  // Frazer Town
-  {
-    src: cld('wedding/wedding-bengaluru-2026-05-24-2.webp'),
-    alt: 'Nikah stage setup at home, Frazer Town',
-    area: 'frazer-town',
-    eventType: 'Nikah',
-    caption: 'Nikah stage setup at home, Frazer Town',
-  },
-  {
-    src: cld('mehndi/mehndi-bengaluru-2026-05-18-1.webp'),
-    alt: 'Mehndi floral backdrop at home, Frazer Town',
-    area: 'frazer-town',
-    eventType: 'Mehndi',
-    caption: 'Mehndi floral backdrop at home, Frazer Town',
-  },
-  {
-    src: cld('bridal-room/bridal-room-bengaluru-2026-06-22-1.webp'),
-    alt: 'Nikah room setup at home, Frazer Town',
-    area: 'frazer-town',
-    eventType: 'Nikah room',
-    caption: 'Nikah room setup at home, Frazer Town',
-  },
-
-  // Hebbal
-  {
-    src: cld('birthday/birthday-hebbal-2025-06-28-1.webp'),
-    alt: 'Birthday backdrop setup at home, Hebbal',
-    area: 'hebbal',
-    eventType: 'Birthday',
-    caption: 'Birthday backdrop setup at home, Hebbal',
-  },
-  {
-    src: cld('birthday/birthday-hebbal-2025-06-28-2.webp'),
-    alt: 'Birthday balloon arch at home, Hebbal',
-    area: 'hebbal',
-    eventType: 'Birthday',
-    caption: 'Birthday balloon arch at home, Hebbal',
-  },
-  {
-    src: cld('birthday/birthday-hebbal-2025-06-28-3.webp'),
-    alt: 'Birthday neon stage decor at home, Hebbal',
-    area: 'hebbal',
-    eventType: 'Birthday',
-    caption: 'Birthday neon stage decor at home, Hebbal',
-  },
-
-  // Sahakarnagar
-  {
-    src: cld('proposal/proposal-sahakarnagar-2025-08-02-1.webp'),
-    alt: 'Terrace proposal setup at home, Sahakarnagar',
-    area: 'sahakarnagar',
-    eventType: 'Proposal',
-    caption: 'Terrace proposal setup at home, Sahakarnagar',
-  },
-  {
-    src: cld('proposal/proposal-sahakarnagar-2025-08-02-2.webp'),
-    alt: 'Candlelight proposal decor at home, Sahakarnagar',
-    area: 'sahakarnagar',
-    eventType: 'Proposal',
-    caption: 'Candlelight proposal decor at home, Sahakarnagar',
-  },
-  {
-    src: cld('proposal/proposal-sahakarnagar-2025-08-02-3.webp'),
-    alt: 'Rooftop floral setup at home, Sahakarnagar',
-    area: 'sahakarnagar',
-    eventType: 'Proposal',
-    caption: 'Rooftop floral setup at home, Sahakarnagar',
-  },
-
-  // Sanjaynagar
-  {
-    src: cld('wedding/wedding-bengaluru-2026-07-26-1.webp'),
-    alt: 'Nikah stage decor at banquet, Sanjaynagar',
-    area: 'sanjaynagar',
-    eventType: 'Nikah',
-    caption: 'Nikah stage decor at banquet, Sanjaynagar',
-  },
-  {
-    src: cld('mehndi/mehndi-bengaluru-2026-07-27-1.webp'),
-    alt: 'Mehndi setup at home, Sanjaynagar',
-    area: 'sanjaynagar',
-    eventType: 'Mehndi',
-    caption: 'Mehndi setup at home, Sanjaynagar',
-  },
-  {
-    src: cld('engagement/engagement-bengaluru-2026-06-23-1.webp'),
-    alt: 'Engagement stage setup at banquet, Sanjaynagar',
-    area: 'sanjaynagar',
-    eventType: 'Engagement',
-    caption: 'Engagement stage setup at banquet, Sanjaynagar',
-  },
-
-  // Sadashivanagar
-  {
-    src: cld('wedding/wedding-bengaluru-2026-07-26-2.webp'),
-    alt: 'Walima reception backdrop at banquet, Sadashivanagar',
-    area: 'sadashivanagar',
-    eventType: 'Walima',
-    caption: 'Walima reception backdrop at banquet, Sadashivanagar',
-  },
-  {
-    src: cld('engagement/engagement-bengaluru-2026-08-01-1.webp'),
-    alt: 'Engagement floral arch at home, Sadashivanagar',
-    area: 'sadashivanagar',
-    eventType: 'Engagement',
-    caption: 'Engagement floral arch at home, Sadashivanagar',
-  },
-  {
-    src: cld('haldi/haldi-bengaluru-2026-07-24-1.webp'),
-    alt: 'Haldi floral setup at home, Sadashivanagar',
-    area: 'sadashivanagar',
-    eventType: 'Haldi',
-    caption: 'Haldi floral setup at home, Sadashivanagar',
-  },
-
-  // Mahalakshmi Layout
-  {
-    src: '/work/wedding/wedding-reception-floral-backdrop-bangalore.webp',
-    alt: 'Walima stage setup at banquet, Mahalakshmi Layout',
-    area: 'mahalakshmi-layout',
-    eventType: 'Walima',
-    caption: 'Walima stage setup at banquet, Mahalakshmi Layout',
-  },
-  {
-    src: cld('mehndi/mehndi-bengaluru-2026-08-14-1.webp'),
-    alt: 'Mehndi decor at home, Mahalakshmi Layout',
-    area: 'mahalakshmi-layout',
-    eventType: 'Mehndi',
-    caption: 'Mehndi decor at home, Mahalakshmi Layout',
-  },
-  {
-    src: cld('haldi/haldi-bengaluru-2026-08-21-1.webp'),
-    alt: 'Haldi marigold backdrop at home, Mahalakshmi Layout',
-    area: 'mahalakshmi-layout',
-    eventType: 'Haldi',
-    caption: 'Haldi marigold backdrop at home, Mahalakshmi Layout',
-  },
-];
+/**
+ * Derived directly from verified areaSlug entries in app/(site)/_data/work-images.ts
+ * so area galleries can never drift or claim unverified neighbourhoods.
+ */
+export const AREA_PHOTOS: readonly AreaPhoto[] = NORTH_BLR_SLUGS.flatMap((slug) =>
+  workForArea(slug).map((item) => ({
+    file: item.file,
+    src: workUrl(item),
+    alt: item.alt,
+    area: slug,
+    eventType: item.occasion,
+    caption: item.alt,
+  }))
+);
 
 export interface AreaReview {
   area: NorthBlrSlug;
