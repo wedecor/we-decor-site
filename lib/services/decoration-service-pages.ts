@@ -300,7 +300,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
       {
         question: 'Can you set up in apartments or on open terraces?',
         answer:
-          'Yes. We use freestanding frames with zero wall nails or tape. For open terraces, we bring weighted stands so wind does not tip the backdrop.',
+          'Yes. We use freestanding frames for backdrops. For open terraces, we bring weighted stands.',
       },
       {
         question: 'Do you use fresh marigolds or artificial flowers?',

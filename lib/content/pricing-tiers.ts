@@ -275,7 +275,7 @@ export const PRICING_PACKAGES: readonly PricingPackage[] = [
     category: 'Car & Corporate',
     priceFrom: CAR_START_INR,
     description:
-      'Paint-safe fresh rose, orchid, and ribbon bonnet arrangements installed at your doorstep.',
+      'Fresh rose, orchid, and ribbon bonnet arrangements, decorated using paint-safe tape at your doorstep.',
     servicePageHref: '/services/car-decoration',
   },
   {

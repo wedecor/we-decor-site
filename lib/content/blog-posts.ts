@@ -315,7 +315,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'A Half Saree (Langa Voni / Vonis) ceremony in Bangalore blends traditional South Indian morning rituals with family portrait moments at home, in a community hall, or at a temple-adjacent choultry. Custom setups start from ₹5,000 and focus on fresh floral backdrops, comfortable seating, and clean framing for elders and guests.',
       'Traditional Floral Backdrop & Colour Palette: Fresh yellow and orange marigolds, white jasmine strings, mango-leaf torans, and lotus or brass urli accents frame the ceremony naturally. Explore /services/half-saree-decoration and /services/floral-decoration for backdrop widths suited to living rooms, party halls, and kalyana mandapas.',
       'Ceremony Seating & Blessing Zone: Leave clear space in front of the backdrop for the ritual chair or decorated swing, plus a side table for thamboolam plates, lamps, and gifts. Keeping cables tucked behind the backdrop frame keeps group photos uncluttered.',
-      'Entrance Toran & Home Protection: For apartment living rooms and independent houses in Jayanagar, Basavanagudi, Malleshwaram, Rajajinagar, RT Nagar, and Whitefield, we use freestanding weighted frames and zero-drill mounting so painted walls stay untouched. See /services/home-decoration for apartment-safe options.',
+      'Entrance Toran & Living-Room Styling: For apartment living rooms and independent houses across all of Bangalore, we use freestanding weighted frames. See /services/home-decoration for home setup options.',
       'Booking & Honest Quote: Compare starting prices on /pricing or share your venue photos and ceremony date via /contact for an itemized quote.',
     ],
   },
@@ -353,7 +353,7 @@ export const BLOG_POSTS: BlogPost[] = [
     tags: ['housewarming', 'griha pravesh', 'reception stage', 'floral', 'bangalore'],
     paragraphs: [
       'Early-morning Griha Pravesh ceremonies and evening wedding receptions sit at opposite ends of the clock in Bangalore, yet both depend on punctual load-in and fresh flowers that hold up through the function. Custom floral setups for both start from ₹5,000.',
-      'Griha Pravesh & Puja Doorway Florals (From ₹5,000): Dawn muhurthams require fresh mango-leaf, marigold, and jasmine main-door torans, staircase or foyer accents, and a neat puja backdrop installed before guests arrive. Explore /services/housewarming-decoration and /services/floral-decoration for apartment-safe setups with zero wall nails.',
+      'Griha Pravesh & Puja Doorway Florals (From ₹5,000): Dawn muhurthams require fresh mango-leaf, marigold, and jasmine main-door torans, staircase or foyer accents, and a neat puja backdrop installed before guests arrive. Explore /services/housewarming-decoration and /services/floral-decoration for home and apartment setups.',
       'Evening Wedding Reception Stage Design: For convention halls, and hotel ballrooms across Bangalore, explore /services/reception-decoration for wide floral arches, warm 3200K portrait lighting, couple seating, and matching banquet entrance arches.',
       'Coordinating Society & Hall Access Windows: Share society MyGate vendor passes or banquet hall load-in hours a day ahead so our crew completes rigging cleanly before your muhurtham or reception entry.',
       'Transparent Pricing & Booking: Review starting rates on /pricing or send your venue photos and date through /contact for a clear, itemized quote.',
