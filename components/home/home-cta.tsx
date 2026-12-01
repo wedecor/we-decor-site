@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { CONTACT } from '@/lib/contact';
 import TrackedWhatsAppLink from '@/components/analytics/TrackedWhatsAppLink';
 import { PRICING_CTA_SHORT } from '@/lib/content/pricing-tiers';
+import { REPLY_PROMISE } from '@/lib/local-seo/constants';
 
 export default function HomeCta() {
   return (
@@ -11,7 +12,7 @@ export default function HomeCta() {
         <h2 className="lux-heading-sm mb-4">Tell us the date. We&apos;ll design the atmosphere.</h2>
         <p className="lux-body mb-8">
           Share your venue, guest count, and the feeling you want. We respond on WhatsApp with ideas
-          and a clear quote — usually within a few hours.
+          and a clear quote — {REPLY_PROMISE}.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <TrackedWhatsAppLink

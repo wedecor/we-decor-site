@@ -25,7 +25,7 @@ export default function Footer() {
               Designed for unforgettable celebrations.
             </p>
             <p className="lux-body-sm max-w-xs text-lux-secondary">
-              {`Luxury event decoration across ${BRAND.city}.`}
+              {`Premium decor, honest prices across ${BRAND.city}.`}
             </p>
             <a
               href={SOCIAL_PROFILES.instagram}
@@ -91,6 +91,7 @@ export default function Footer() {
             <p className="lux-eyebrow mb-5">Enquire</p>
             <ul className="space-y-3.5 text-sm font-light">
               <li>
+                {/* Secondary number +91 9591232166 is tel:-only; WhatsApp uses primary +91 8880544452. */}
                 <TrackedPhoneLink
                   href={`tel:${telLinks[0].raw}`}
                   source="footer"
@@ -101,7 +102,7 @@ export default function Footer() {
               </li>
               <li>
                 <TrackedWhatsAppLink
-                  href={CONTACT.waUrl()}
+                  href={CONTACT.waUrlForHome()}
                   source="footer"
                   className="lux-footer-link"
                   target="_blank"

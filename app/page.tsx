@@ -28,8 +28,8 @@ import CoreExploreLinks from '@/components/seo/CoreExploreLinks';
  */
 export const metadata: Metadata = pageMetadata({
   path: '/',
-  title: 'Event & Wedding Decorators in Bangalore — From ₹3,000',
-  description: `Affordable event & wedding decorators in Bangalore. Birthday, haldi, stage & balloon decor from ₹3,000. ${GOOGLE_RATING}★ from ${GOOGLE_REVIEW_COUNT} Google reviews. Free site visit.`,
+  title: 'Wedding & Event Decor in Bangalore — From ₹1,500',
+  description: `Premium wedding & event decor in Bangalore with honest, published prices — garlands from ₹1,500, haldi & weddings from ₹5,000. ${GOOGLE_RATING}★ from ${GOOGLE_REVIEW_COUNT} Google reviews.`,
   ogImage: '/og-banner.jpg',
 });
 
@@ -46,7 +46,7 @@ export default function HomePage() {
       <HomeCta />
       <HomeContact />
       <HomeFaq />
-      <CoreExploreLinks context="hub" showLocalities pageKey="home" heading="Areas we decorate" />
+      <CoreExploreLinks context="hub" showLocalities pageKey="home" heading="Areas we serve" />
     </>
   );
 }

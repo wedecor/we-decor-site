@@ -7,6 +7,7 @@ import TrackedPhoneLink from '@/components/analytics/TrackedPhoneLink';
 import SiteBreadcrumbs from '@/components/seo/SiteBreadcrumbs';
 import CoreExploreLinks from '@/components/seo/CoreExploreLinks';
 import { PARTNER_SERVICE_LINKS, RELATED_DECORATION_SERVICES } from '@/lib/seo/internal-links';
+import HowWeWorkAndCancellation from '@/components/services/HowWeWorkAndCancellation';
 
 /** Mirrors the trail this template renders, for the page's BreadcrumbList node. */
 export function partnerServiceCrumbs(title: string, path: string) {
@@ -162,6 +163,7 @@ export default function PartnerServicePage({
             </FadeIn>
           </div>
         </section>
+        <HowWeWorkAndCancellation />
       </div>
     </>
   );

@@ -7,7 +7,7 @@ import { buildServiceDetailGraph, withBreadcrumb } from '@/lib/schema';
 
 export const metadata: Metadata = pageMetadata({
   path: '/services/decoration',
-  title: 'Stage & Event Decoration in Bangalore — From ₹3,000',
+  title: 'Stage & Event Decoration in Bangalore — From ₹1,500',
   description:
     'Custom stage decoration, floral & balloon backdrops in Bangalore — birthdays from ₹3,000, haldi & wedding stages from ₹5,000. 4.9★ (82 Google reviews).',
   ogImage: '/services/engagement.webp',

@@ -14,7 +14,11 @@ import { BLOG_POSTS } from '@/lib/content/blog-posts';
 import { workForService } from '@/app/(site)/_data/work-images';
 import { diversifyWorkImages, workTiles } from '@/lib/work-tiles';
 import LocationGallery from '@/components/LocationGallery';
-import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/local-seo/constants';
+import NikahValimaExtras from '@/components/services/NikahValimaExtras';
+import RoomNikahSection from '@/components/services/RoomNikahSection';
+import GarlandPriceSection from '@/components/services/GarlandPriceSection';
+import HowWeWorkAndCancellation from '@/components/services/HowWeWorkAndCancellation';
+import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT, REPLY_PROMISE } from '@/lib/local-seo/constants';
 
 const GOOGLE_MAPS_REVIEWS_URL = 'https://www.google.com/maps?cid=13638941846970428801';
 
@@ -394,6 +398,11 @@ export default function DecorationServicePage({ config }: Props) {
             </div>
           </div>
         </section>
+
+        <NikahValimaExtras slug={config.slug} />
+        <RoomNikahSection slug={config.slug} />
+        <GarlandPriceSection slug={config.slug} />
+        <HowWeWorkAndCancellation />
 
         <div className="fixed bottom-0 inset-x-0 z-40 p-4 pb-[max(1rem,env(safe-area-inset-bottom))] md:hidden bg-lux-bg/96 border-t border-white/[0.06]">
           <TrackedWhatsAppLink
@@ -1002,7 +1011,7 @@ export default function DecorationServicePage({ config }: Props) {
             <h2 className="lux-heading-sm mb-5">Tell us about your date</h2>
             <p className="text-lux-muted leading-relaxed max-w-lg mx-auto">
               {config.ctaBody ??
-                'Share venue, guest count, and the atmosphere you envision. We reply with ideas and a clear quote — usually within a few hours.'}
+                `Share venue, guest count, and the atmosphere you envision. We reply with ideas and a clear quote — ${REPLY_PROMISE}.`}
             </p>
             <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
               <TrackedWhatsAppLink
@@ -1038,6 +1047,11 @@ export default function DecorationServicePage({ config }: Props) {
           </div>
         </div>
       </section>
+
+      <NikahValimaExtras slug={config.slug} />
+      <RoomNikahSection slug={config.slug} />
+      <GarlandPriceSection slug={config.slug} />
+      <HowWeWorkAndCancellation />
 
       <div className="fixed bottom-0 inset-x-0 z-40 p-4 pb-[max(1rem,env(safe-area-inset-bottom))] md:hidden bg-lux-bg/96 border-t border-white/[0.06]">
         <TrackedWhatsAppLink

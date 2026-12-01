@@ -55,9 +55,8 @@ const additionalServiceLinks = [
   { label: 'Fresh Flower Decoration', href: '/services/floral-decoration' },
   { label: 'Wedding Reception Stage', href: '/services/reception-decoration' },
   { label: 'Nikah Ceremony Decor', href: '/services/nikah-decoration' },
-  { label: 'Valima & Shukrana Stages', href: '/services/valima-decoration' },
-  { label: 'Roka Ceremony Decor', href: '/services/roka-decoration' },
-  { label: 'Baat Pakki & Mangni Decor', href: '/services/baat-pakki-decoration' },
+  { label: 'Walima / Valima Stages', href: '/services/valima-decoration' },
+  { label: 'Baat Pakki, Roka & Mangni Decor', href: '/services/baat-pakki-decoration' },
   { label: 'Naming Ceremony & Cradle', href: '/services/naming-ceremony-decoration' },
   { label: 'Mehndi Ceremony Decor', href: '/services/mehndi-decoration' },
   { label: 'Bridal Shower & Bride-to-Be', href: '/services/bridal-shower-decoration' },
@@ -71,7 +70,6 @@ const additionalServiceLinks = [
   { label: 'Half Saree Function Decor', href: '/services/half-saree-decoration' },
   { label: 'Bridal Entry & Doli Decor', href: '/services/bridal-entry-decoration' },
   { label: 'Flower Garlands & Bouquets', href: '/services/flower-garlands-bouquets' },
-  { label: 'Stage & Backdrop Styling', href: '/services/decoration' },
 ] as const;
 
 export default function HomeServices() {

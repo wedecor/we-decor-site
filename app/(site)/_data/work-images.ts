@@ -10,6 +10,8 @@
  * areaSlug it carries. See workShownOn() below.
  */
 
+import { isNorthBlrSlug } from '@/lib/local-seo/north-blr-slugs';
+
 export type WorkImage = {
   /** Path under the Cloudinary folder we-decor/web-set/ */
   file: string;
@@ -108,10 +110,10 @@ const ALL_WORK: WorkImage[] = [
   {file: 'engagement/engagement-hanumanthanagar-2025-07-27-2.webp',occasion: 'Engagement',service: 'baat-pakki-decoration',areaSlug: 'hanumanthanagar',date: '2025-07-27',width: 1600,height: 900,orientation: 'landscape',alt: 'Home Roka and ring ceremony circular floral backdrop and sofa framing — wide stage view by We Decor in Hanumanthanagar, Bengaluru'},
   {file: 'engagement/engagement-hanumanthanagar-2025-07-27-3.webp',occasion: 'Engagement',service: 'baat-pakki-decoration',areaSlug: 'hanumanthanagar',date: '2025-07-27',width: 1600,height: 900,orientation: 'landscape',alt: 'Home Roka and ring ceremony circular floral backdrop and sofa framing — floral detail & lighting view by We Decor in Hanumanthanagar, Bengaluru'},
   {file: 'engagement/engagement-hanumanthanagar-2025-07-27-4.webp',occasion: 'Engagement',service: 'baat-pakki-decoration',areaSlug: 'hanumanthanagar',date: '2025-07-27',width: 1600,height: 900,orientation: 'landscape',alt: 'Home Roka and ring ceremony circular floral backdrop and sofa framing — full venue setup by We Decor in Hanumanthanagar, Bengaluru'},
-  {file: 'proposal/proposal-sahakarnagar-2025-08-02-1.webp',occasion: 'Unsorted',service: 'unsorted',areaSlug: 'sahakarnagar',date: '2025-08-02',width: 1600,height: 739,orientation: 'landscape',alt: 'Romantic Marry Me neon sign and rose petal candlelight proposal decoration by We Decor in Sahakarnagar, Bengaluru'},
-  {file: 'proposal/proposal-sahakarnagar-2025-08-02-2.webp',occasion: 'Unsorted',service: 'unsorted',areaSlug: 'sahakarnagar',date: '2025-08-02',width: 1600,height: 739,orientation: 'landscape',alt: 'Romantic Marry Me neon sign and rose petal candlelight proposal decoration — wide stage view by We Decor in Sahakarnagar, Bengaluru'},
-  {file: 'proposal/proposal-sahakarnagar-2025-08-02-3.webp',occasion: 'Unsorted',service: 'unsorted',areaSlug: 'sahakarnagar',date: '2025-08-02',width: 1600,height: 720,orientation: 'landscape',alt: 'Romantic Marry Me neon sign and rose petal candlelight proposal decoration — floral detail & lighting view by We Decor in Sahakarnagar, Bengaluru'},
-  {file: 'proposal/proposal-sahakarnagar-2025-08-02-4.webp',occasion: 'Unsorted',service: 'unsorted',areaSlug: 'sahakarnagar',date: '2025-08-02',width: 1600,height: 720,orientation: 'landscape',alt: 'Romantic Marry Me neon sign and rose petal candlelight proposal decoration — full venue setup by We Decor in Sahakarnagar, Bengaluru'},
+  {file: 'proposal/proposal-sahakarnagar-2025-08-02-1.webp',occasion: 'Proposal',service: 'proposal-decoration',areaSlug: 'sahakarnagar',date: '2025-08-02',width: 1600,height: 739,orientation: 'landscape',alt: 'Romantic Marry Me neon sign and rose petal candlelight proposal decoration by We Decor in Sahakarnagar, Bengaluru'},
+  {file: 'proposal/proposal-sahakarnagar-2025-08-02-2.webp',occasion: 'Proposal',service: 'proposal-decoration',areaSlug: 'sahakarnagar',date: '2025-08-02',width: 1600,height: 739,orientation: 'landscape',alt: 'Romantic Marry Me neon sign and rose petal candlelight proposal decoration — wide stage view by We Decor in Sahakarnagar, Bengaluru'},
+  {file: 'proposal/proposal-sahakarnagar-2025-08-02-3.webp',occasion: 'Proposal',service: 'proposal-decoration',areaSlug: 'sahakarnagar',date: '2025-08-02',width: 1600,height: 720,orientation: 'landscape',alt: 'Romantic Marry Me neon sign and rose petal candlelight proposal decoration — floral detail & lighting view by We Decor in Sahakarnagar, Bengaluru'},
+  {file: 'proposal/proposal-sahakarnagar-2025-08-02-4.webp',occasion: 'Proposal',service: 'proposal-decoration',areaSlug: 'sahakarnagar',date: '2025-08-02',width: 1600,height: 720,orientation: 'landscape',alt: 'Romantic Marry Me neon sign and rose petal candlelight proposal decoration — full venue setup by We Decor in Sahakarnagar, Bengaluru'},
   {file: 'baby-shower/baby-shower-bengaluru-2025-08-02-1.webp',occasion: 'Unsorted',service: 'unsorted',areaSlug: null,date: '2025-08-02',width: 1600,height: 739,orientation: 'landscape',alt: 'Godh Bharai and Seemantham ceremony blessing chair and fresh floral stage setup by We Decor, Bengaluru'},
   {file: 'baby-shower/baby-shower-bengaluru-2025-08-02-2.webp',occasion: 'Unsorted',service: 'unsorted',areaSlug: null,date: '2025-08-02',width: 1600,height: 739,orientation: 'landscape',alt: 'Godh Bharai and Seemantham ceremony blessing chair and fresh floral stage setup — wide stage view by We Decor, Bengaluru'},
   {file: 'baby-shower/baby-shower-bengaluru-2025-08-02-3.webp',occasion: 'Unsorted',service: 'unsorted',areaSlug: null,date: '2025-08-02',width: 1600,height: 720,orientation: 'landscape',alt: 'Godh Bharai and Seemantham ceremony blessing chair and fresh floral stage setup — floral detail & lighting view by We Decor, Bengaluru'},
@@ -573,24 +575,31 @@ export type LocalityWork = {
 
 const MIN_TILES = 6;
 
-export function workShownOn(slug: string): LocalityWork {
-  const local = workForArea(slug);
-  if (local.length >= MIN_TILES) {
-    return { local, nearby: [], cityWideOnly: false };
-  }
+const NORTH_BLR_PRIORITY_SERVICES = new Set([
+  'nikah-decoration',
+  'valima-decoration',
+  'mehndi-decoration',
+  'shukrana-decoration',
+  'room-decoration',
+  'bridal-entry-decoration',
+]);
 
-  const pool = WORK.filter((w) => w.areaSlug !== slug);
-  const want = MIN_TILES - local.length;
+function pickFromPool(
+  pool: WorkImage[],
+  slug: string,
+  want: number,
+  picked: WorkImage[]
+): WorkImage[] {
   const n = pool.length;
-  const h = slugOffset(slug);
-  const start = h % Math.max(n, 1);
+  if (n === 0 || picked.length >= want) return picked;
 
+  const h = slugOffset(slug);
+  const start = h % n;
   const gcd = (a: number, b: number): number => (b === 0 ? a : gcd(b, a % b));
   let stride = (h % Math.max(n - 1, 1)) + 1;
   while (n > 1 && gcd(stride, n) !== 1) stride = (stride % (n - 1)) + 1;
 
-  const picked: WorkImage[] = [];
-  const seenOccasions = new Set<string>();
+  const seenOccasions = new Set(picked.map((w) => w.occasion));
   for (let pass = 0; pass < 2 && picked.length < want; pass += 1) {
     for (let i = 0; i < n && picked.length < want; i += 1) {
       const w = pool[(start + i * stride) % n];
@@ -601,6 +610,29 @@ export function workShownOn(slug: string): LocalityWork {
       picked.push(w);
     }
   }
+  return picked;
+}
+
+export function workShownOn(slug: string): LocalityWork {
+  const local = workForArea(slug);
+  if (local.length >= MIN_TILES) {
+    return { local, nearby: [], cityWideOnly: false };
+  }
+
+  const pool = WORK.filter((w) => w.areaSlug !== slug);
+  const want = MIN_TILES - local.length;
+  const picked: WorkImage[] = [];
+
+  if (isNorthBlrSlug(slug)) {
+    const priorityPool = pool.filter(
+      (w) =>
+        NORTH_BLR_PRIORITY_SERVICES.has(w.service) ||
+        (w.alsoFor ?? []).some((s) => NORTH_BLR_PRIORITY_SERVICES.has(s))
+    );
+    pickFromPool(priorityPool, slug, want, picked);
+  }
+
+  pickFromPool(pool, slug, want, picked);
 
   return { local, nearby: picked, cityWideOnly: local.length === 0 };
 }

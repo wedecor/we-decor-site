@@ -13,6 +13,7 @@ import { workForService } from '@/app/(site)/_data/work-images';
 import { diversifyWorkImages, workTiles } from '@/lib/work-tiles';
 import { buildBlogPostingGraph, withBreadcrumb } from '@/lib/schema';
 import { getAllBlogSlugs, getBlogPost, getRelatedPosts } from '@/lib/content/blog-posts';
+import { PRICING_PACKAGES } from '@/lib/content/pricing-tiers';
 import { RELATED_DECORATION_SERVICES } from '@/lib/seo/internal-links';
 
 const INLINE_PATH_LABELS: Record<string, string> = {
@@ -210,7 +211,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                   href="/pricing"
                   className="text-lux-ivory hover:text-lux-gold transition-colors"
                 >
-                  Compare all 25 package prices →
+                  Compare all {PRICING_PACKAGES.length} package prices →
                 </Link>
               </div>
             </aside>

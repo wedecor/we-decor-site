@@ -10,6 +10,7 @@ import { OCCASIONS, workForOccasion, workUrl } from '@/app/(site)/_data/work-ima
 import Link from 'next/link';
 import TrackedWhatsAppLink from '@/components/analytics/TrackedWhatsAppLink';
 import { CONTACT } from '@/lib/contact';
+import { REPLY_PROMISE } from '@/lib/local-seo/constants';
 
 export const metadata: Metadata = pageMetadata({
   path: '/gallery',
@@ -70,8 +71,7 @@ export default function GalleryPage() {
           <p className="lux-eyebrow mb-3">Get started</p>
           <h2 className="lux-heading-sm mb-4">Love what you see?</h2>
           <p className="text-lux-muted leading-relaxed mb-10">
-            Share your event date, venue, and the style that caught your eye — we&apos;ll put
-            together a personalised quote within hours.
+            Share your event date, venue, and the style that caught your eye — {REPLY_PROMISE}.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <TrackedWhatsAppLink

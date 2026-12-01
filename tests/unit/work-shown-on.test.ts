@@ -92,8 +92,8 @@ describe('workShownOn locality grids', () => {
         expect(heading).toBe('Our work across Bengaluru');
       }
     }
-    // 32 since Dec 2026: one locality's only photos were mislabelled and are now Unsorted.
-    expect(named).toBe(32);
+    // 33: Sahakarnagar proposal photos reclassified from Unsorted to Proposal.
+    expect(named).toBe(33);
   });
 
   it('diversifyWorkImages preserves all photos while separating consecutive angles of the same shoot', () => {

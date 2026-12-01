@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { REPLY_PROMISE } from '@/lib/local-seo/constants';
 import { pageMetadata } from '@/lib/metadata';
 import { CONTACT } from '@/lib/contact';
 import { SITE_EMAIL } from '@/lib/site';
@@ -31,8 +32,8 @@ const STEPS = [
     body: 'Your enquiry goes to Ilyas and Zakir directly, not to a queue. We look at the date, the venue and what you have described before replying.',
   },
   {
-    title: 'We reply within a few hours',
-    body: 'Usually on WhatsApp, because it is quicker for sharing photos and working through options. If you wrote in the evening, expect a reply the next morning.',
+    title: REPLY_PROMISE,
+    body: 'Usually on WhatsApp, because it is quicker for sharing photos and working through options. If you wrote late at night, expect a reply first thing at 9am.',
   },
   {
     title: 'We suggest a free site visit',

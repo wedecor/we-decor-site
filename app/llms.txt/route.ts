@@ -238,7 +238,7 @@ export async function GET() {
 - **InstaVendor Portfolio**: ${SOCIAL_PROFILES.instavendor}
 - **Magicpin Listing**: ${SOCIAL_PROFILES.magicpin}
 - **ServicesCorpo Listing**: ${SOCIAL_PROFILES.servicescorpo}
-- **Hours**: Open 24 hours per the Google Business Profile; enquiries answered any time. Setups are often same or next day, subject to crew availability.
+- **Hours**: Open 24 hours per the Google Business Profile; Reply within 1 hour, 9am–10pm. Setups are often same or next day, subject to crew availability.
 
 ## Core Pages
 - [Homepage](${base}/): Full overview of ${NAP.name}, transparent starting prices, and real event gallery.
