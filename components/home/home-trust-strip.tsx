@@ -9,7 +9,7 @@ import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/local-seo/constants';
  * verified rating, event count, and locality reach).
  */
 const trustItems = [
-  { value: 'From ₹3,000', label: 'transparent packages', href: '/pricing' },
+  { value: 'From ₹1,500', label: 'transparent packages', href: '/pricing' },
   { value: `${GOOGLE_RATING}★`, label: `${GOOGLE_REVIEW_COUNT}+ Google reviews`, href: '/reviews' },
   { value: '500+', label: 'events decorated', href: '/gallery' },
   { value: String(SERVED_AREA_COUNT), label: 'Bangalore areas served', href: '/locations' },
