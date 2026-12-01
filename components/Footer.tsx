@@ -25,7 +25,7 @@ export default function Footer() {
               Designed for unforgettable celebrations.
             </p>
             <p className="lux-body-sm max-w-xs text-lux-secondary">
-              {`Luxury event decoration across ${BRAND.city}.`}
+              {`Premium decor, honest prices across ${BRAND.city}.`}
             </p>
             <a
               href={SOCIAL_PROFILES.instagram}

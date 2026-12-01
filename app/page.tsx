@@ -29,7 +29,7 @@ import CoreExploreLinks from '@/components/seo/CoreExploreLinks';
 export const metadata: Metadata = pageMetadata({
   path: '/',
   title: 'Wedding & Event Decor in Bangalore — From ₹1,500',
-  description: `Affordable event & wedding decorators in Bangalore. Birthday, haldi, stage & balloon decor from ₹1,500. ${GOOGLE_RATING}★ from ${GOOGLE_REVIEW_COUNT} Google reviews. Free site visit.`,
+  description: `Premium decor, honest prices in Bangalore. Birthday, haldi, wedding & floral setups from ₹1,500 with transparent pricing. ${GOOGLE_RATING}★ from ${GOOGLE_REVIEW_COUNT} Google reviews.`,
   ogImage: '/og-banner.jpg',
 });
 
