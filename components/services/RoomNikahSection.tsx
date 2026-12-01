@@ -13,8 +13,7 @@ export default function RoomNikahSection({ slug }: { slug: string }) {
           Preparing a bridal or couple suite for a nikah or walima night calls for quiet, tactile
           details that photograph warmly without cluttering the room. We dress the bed and corners
           with sheer canopy nets, fresh rose petals, candles, a custom couple name board, and subtle
-          fragrance from fresh flowers. Every fixture is tied softly to headboards or freestanding
-          poles so furniture and paint stay untouched.
+          fragrance from fresh flowers.
         </p>
         <p className="mt-5 text-sm">
           <Link
