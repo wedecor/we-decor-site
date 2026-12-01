@@ -1274,7 +1274,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             detail: 'Curtain lights and warm LED spots for bright indoor family photos.',
           },
           {
-            label: 'Zero-mark floor bases',
+            label: 'Floor bases',
             detail: 'Weighted metal bases for living rooms and balconies.',
           },
           {
@@ -2314,7 +2314,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             inclusions: [
               'Floral cradle garland styling',
               '6×6 ft or 8×8 ft marigold and jasmine backdrop',
-              'Zero-mark freestanding frame',
+              'Freestanding frame',
               'Early-morning setup before muhurtham',
             ],
           },
@@ -3566,7 +3566,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             inclusions: [
               '6×6 ft floral ring or drape backdrop',
               'Warm fairy lights behind sofa',
-              'Zero-mark freestanding base',
+              'Freestanding base',
               'Same-evening or next-day teardown',
             ],
           },
@@ -3679,7 +3679,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             detail: 'Soft fairy lights or warm LED spots for calm evening gatherings.',
           },
           {
-            label: 'Zero-mark home stands',
+            label: 'Home stands',
             detail: 'Freestanding frames that fold flat for apartment lifts and staircases.',
           },
         ],

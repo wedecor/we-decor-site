@@ -419,7 +419,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
       {
         question: 'Can you decorate a small engagement in an apartment?',
         answer:
-          'Yes. We scale the frame to fit between your sofa and doorway using freestanding bases that leave zero marks on walls.',
+          'Yes. We scale the frame to fit between your sofa and doorway using freestanding bases.',
       },
       {
         question: 'Do you use fresh flowers or artificial flowers?',
