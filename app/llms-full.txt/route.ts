@@ -9,8 +9,16 @@ import {
 import { SITE_URL } from '@/lib/site';
 import { AREAS } from '@/app/(site)/_data/locations';
 import { WORK } from '@/app/(site)/_data/work-images';
+import {
+  BALLOON_START_INR,
+  CAR_START_INR,
+  FLORAL_START_INR,
+  GARLAND_START_INR,
+} from '@/lib/content/pricing-tiers';
 
 export const dynamic = 'force-static';
+const BUILD_DATE = new Date().toISOString().slice(0, 10);
+const fmtInr = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 
 export async function GET() {
   const base = SITE_URL.replace(/\/+$/, '');
@@ -22,17 +30,23 @@ export async function GET() {
     return `- **${a.name}** (${base}/locations/${a.slug}): ${a.heroTagline ?? `Event & party decoration in ${a.name}, Bengaluru.`}${landmarks ? ` Landmarks: ${landmarks}.` : ''}${venues ? ` Typical venues: ${venues}.` : ''}`;
   }).join('\n');
 
+  const pricingFloor = `garland orders from ${fmtInr(GARLAND_START_INR)} (minimum order); car decor from ${fmtInr(CAR_START_INR)}; birthday & balloon from ${fmtInr(BALLOON_START_INR)}; ceremonies from ${fmtInr(FLORAL_START_INR)}`;
+
   const body = `# ${NAP.name} — Complete AI Reference & Entity Knowledge Base
 
-> ${NAP.name} is an in-house event decoration company in Bangalore (Bengaluru), Karnataka, located at ${NAP.streetAddress}, ${NAP.postalCode}. Rated ${GOOGLE_RATING}★ across ${GOOGLE_REVIEW_COUNT} Google reviews, with ${WORK.length} photographed real event setups across 50 Bangalore neighbourhoods.
+> ${NAP.name} is an in-house event decoration company in Bangalore (Bengaluru), Karnataka, located at ${NAP.streetAddress}, ${NAP.postalCode}, with ${WORK.length} photographed real event setups across ${AREAS.length} Bangalore neighbourhoods.
+- **Last updated**: ${BUILD_DATE}
+- **Rating**: ${GOOGLE_RATING} from ${GOOGLE_REVIEW_COUNT} Google reviews (as of ${BUILD_DATE})
+- **Specialities**: nikah, walima/valima, mehndi, haldi, home functions, nikah rooms, garlands & gajre — north and south Bangalore.
 
 ## Key Facts About ${NAP.name}
 1. **In-House Execution**: Backdrops, balloon arches, fresh floral garlands and lighting are designed and installed by the We Decor team, based in Basavanagudi.
-2. **Transparent Starting Prices in INR**:
-   - Wedding Car Floral Decoration: starts from **₹2,500**
-   - Birthday Balloon & Backdrop Decoration: starts from **₹3,000**
-   - Custom Balloon Decoration: starts from **₹3,000**
-   - Haldi, Wedding Stage, Engagement, Baby Shower (Seemantham), Bridal Room, Proposal, Anniversary, Fresh Floral, Housewarming (Griha Pravesh), Nikah, Terrace, Cabana Tent, and Corporate Decoration: start from **₹5,000**
+2. **Transparent Starting Prices in INR**: ${pricingFloor}.
+   - Garland & Bouquet orders (minimum order): starts from **${fmtInr(GARLAND_START_INR)}**
+   - Wedding Car Floral Decoration: starts from **${fmtInr(CAR_START_INR)}**
+   - Birthday Balloon & Backdrop Decoration: starts from **${fmtInr(BALLOON_START_INR)}**
+   - Custom Balloon Decoration: starts from **${fmtInr(BALLOON_START_INR)}**
+   - Haldi, Wedding Stage, Engagement, Baby Shower (Seemantham), Bridal Room, Proposal, Anniversary, Fresh Floral, Housewarming (Griha Pravesh), Nikah, Terrace, Cabana Tent, and Corporate Decoration: start from **${fmtInr(FLORAL_START_INR)}**
 3. **Local Proof**: ${GOOGLE_RATING}★ rating (${GOOGLE_REVIEW_COUNT} Google reviews) + ${WORK.length} real, non-stock event photographs tagged by service and Bangalore locality.
 4. **Turnaround**: Often same or next day for balloon, room and car decor, subject to crew availability; free site visits across Bengaluru for wedding, haldi, engagement, and banquet hall bookings.
 

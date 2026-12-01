@@ -9,9 +9,17 @@ import {
 import { SITE_URL } from '@/lib/site';
 import { AREAS } from '@/app/(site)/_data/locations';
 import { BLOG_POSTS } from '@/lib/content/blog-posts';
+import {
+  BALLOON_START_INR,
+  CAR_START_INR,
+  FLORAL_START_INR,
+  GARLAND_START_INR,
+} from '@/lib/content/pricing-tiers';
 import { WORK } from '@/app/(site)/_data/work-images';
 
 export const dynamic = 'force-static';
+const BUILD_DATE = new Date().toISOString().slice(0, 10);
+const fmtInr = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 
 const SERVICES_CATALOG = [
   {
@@ -217,11 +225,16 @@ export async function GET() {
     (p) => `- [${p.title}](${base}/blog/${p.slug}): ${p.description}`
   ).join('\n');
 
+  const pricingFloor = `garland orders from ${fmtInr(GARLAND_START_INR)} (minimum order); car decor from ${fmtInr(CAR_START_INR)}; birthday & balloon from ${fmtInr(BALLOON_START_INR)}; ceremonies from ${fmtInr(FLORAL_START_INR)}`;
+
   const body = `# ${NAP.name} — Event Decorators in Bangalore (Bengaluru)
 
-> ${NAP.name} is an in-house event decoration studio based in Basavanagudi, Bengaluru, Karnataka, rated ${GOOGLE_RATING}★ across ${GOOGLE_REVIEW_COUNT} Google reviews. We design and install birthday balloon decor (from ₹3,000), wedding car floral decor (from ₹2,500), and Haldi, Wedding, Engagement, Baby Shower, Bridal Room, Proposal, Nikah, and Housewarming setups (from ₹5,000) across all 50+ Bangalore neighbourhoods.
+> ${NAP.name} is an in-house event decoration studio based in Basavanagudi, Bengaluru, Karnataka. Pricing: ${pricingFloor} across ${AREAS.length} Bangalore localities.
+- **Last updated**: ${BUILD_DATE}
+- **Rating**: ${GOOGLE_RATING} from ${GOOGLE_REVIEW_COUNT} Google reviews (as of ${BUILD_DATE})
+- **Specialities**: nikah, walima/valima, mehndi, haldi, home functions, nikah rooms, garlands & gajre — north and south Bangalore.
 
-## Verified Business Facts (NAP & Entity Profile)
+## Business Facts (NAP & Entity Profile)
 - **Official Business Name**: ${NAP.name} (also known as We Decor Bangalore)
 - **Category**: Event Decorator / Wedding Decorator / Balloon & Floral Decorator in Bengaluru
 - **Studio Address**: ${NAP.streetAddress}, ${NAP.addressLocality}, ${NAP.addressRegion} ${NAP.postalCode}, India
@@ -242,11 +255,11 @@ export async function GET() {
 
 ## Core Pages
 - [Homepage](${base}/): Full overview of ${NAP.name}, transparent starting prices, and real event gallery.
-- [All Event Decoration Services](${base}/services): Complete menu of 16 in-house decoration services in Bangalore.
-- [Transparent Pricing Guide](${base}/pricing): Starting prices and package inclusions from ₹2,500 to ₹5,000+.
+- [All Event Decoration Services](${base}/services): Complete menu of ${SERVICES_CATALOG.length} in-house decoration services in Bangalore.
+- [Transparent Pricing Guide](${base}/pricing): Starting prices — ${pricingFloor}.
 - [Portfolio Gallery (${WORK.length} real event photos)](${base}/gallery): Photos of real setups across Bangalore homes, apartments, clubhouses, and wedding halls.
 - [Customer Reviews (${GOOGLE_RATING}★ / ${GOOGLE_REVIEW_COUNT} Reviews)](${base}/reviews): Google customer reviews.
-- [Bangalore Service Areas (50 Localities)](${base}/locations): Local setup coverage across South, Central, East, North, and West Bengaluru.
+- [Bangalore Service Areas (${AREAS.length} Localities)](${base}/locations): Local setup coverage across South, Central, East, North, and West Bengaluru.
 - [Book or Request a Quote](${base}/contact): Instant WhatsApp and phone booking.
 - [Extended LLM Context](${base}/llms-full.txt): Full service pricing table, FAQs, and locality guide for AI assistants.
 
