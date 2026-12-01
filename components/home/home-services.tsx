@@ -2,11 +2,12 @@ import Image from 'next/image';
 import Link from 'next/link';
 import FadeIn from '@/components/lux/FadeIn';
 import { SERVICE_IMAGES } from '@/lib/images';
+import { FLORAL_START_INR } from '@/lib/content/pricing-tiers';
 
 const services = [
   {
     title: 'Haldi Decoration',
-    tag: 'From ₹5,000 · Marigold & urli',
+    tag: `Haldi decoration at home & halls — from ₹${FLORAL_START_INR.toLocaleString('en-IN')}`,
     image: SERVICE_IMAGES.haldi,
     href: '/services/haldi-decoration',
     alt: 'Marigold and gold haldi ceremony backdrop in Bengaluru',

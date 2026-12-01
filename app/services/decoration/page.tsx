@@ -20,9 +20,9 @@ const DECORATION_FAQS = [
       'Custom home and clubhouse balloon backdrops start from ₹3,000, wedding car decoration starts from ₹2,500, and fresh floral or draped ceremony backdrops for Haldi, Engagement, Roka, Baby Shower, Nikah, and Wedding receptions start from ₹5,000 across Bengaluru.',
   },
   {
-    question: 'Do you build freestanding backdrops without drilling into apartment walls?',
+    question: 'Do you use freestanding backdrops in apartments?',
     answer:
-      'Yes. Every home and apartment backdrop uses weighted, freestanding metal or wooden frames with floor-protection pads—requiring zero nails, screws, or paint-damaging tape.',
+      'Yes. We use weighted freestanding frames where possible and confirm any wall or ceiling mounting rules with you beforehand.',
   },
   {
     question: 'Can you style both traditional Chappara entrances and modern banquet stages?',
@@ -83,21 +83,20 @@ export default function DecorationPage() {
           'Baby Shower (Seemantham / Godh Bharai) & Namakarana cradle decor (from ₹5,000)',
           'Birthday & organic pastel/chrome balloon garlands at home (from ₹3,000)',
           'Romantic room reveals, candlelight dinners & Marry Me proposals (from ₹5,000)',
-          'Paint-safe doorstep wedding car floral & ribbon styling (from ₹2,500)',
+          'Doorstep wedding car floral & ribbon styling, decorated using paint-safe tape (from ₹2,500)',
         ],
         highlightTitle: 'Engineered for photography & venue rules',
         highlightBody:
           'Every backdrop is proportioned around your ceiling height, sofa or stage width, and ambient light. We pair matte fabrics and fresh KR Market blooms with warm 3200K portrait lighting so photographs never wash out under camera flash.',
-        highlightNote:
-          '4.9★ · 82 Google reviews · Free site visit across Bangalore · Zero-drill apartment guarantee.',
+        highlightNote: '4.9★ · 82 Google reviews · Free site visit anywhere in Bangalore.',
         sections: [
           {
             heading: 'Mandap, Choultry & Banquet Stage Architecture',
-            body: 'From classic ivory-and-gold reception facades to traditional South Indian banana-stem and marigold mandaps, we coordinate directly with Bangalore convention halls, hotels, and Shadi Mahals to complete load-in 2–3 hours ahead of guest entry.',
+            body: 'From classic ivory-and-gold reception facades to traditional South Indian banana-stem and marigold mandaps, we coordinate directly with homes, apartments and banquet halls across all of Bangalore to complete load-in 2–3 hours ahead of guest entry.',
           },
           {
-            heading: 'Zero-Damage Apartment & Living-Room Backdrops',
-            body: 'Most Bangalore pre-wedding and family milestones happen inside 2BHK/3BHK flats or society clubhouses. Our slim weighted stands sit flush behind 3-seater sofas without blocking walkways, and our waterproof floor drop-cloths protect tiles during Haldi rituals.',
+            heading: 'Apartment & Living-Room Backdrops',
+            body: 'Most Bangalore pre-wedding and family milestones happen inside 2BHK/3BHK flats or society clubhouses. Our slim weighted stands sit flush behind 3-seater sofas without blocking walkways.',
           },
           {
             heading: 'Fresh Floral Walls, Chappara & Botanical Arches',

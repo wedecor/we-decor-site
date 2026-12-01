@@ -1,10 +1,11 @@
 import { CANCELLATION_POLICY } from '@/lib/local-seo/north-blr';
+import { FREE_SITE_VISIT } from '@/lib/content/business-facts';
 
 const STEPS = [
   {
     step: '01',
     title: 'Site visit / photos on WhatsApp',
-    detail: 'Share 2–3 photos of your room or hall on WhatsApp, or we can arrange a site visit.',
+    detail: `Share photos on WhatsApp or book a ${FREE_SITE_VISIT}.`,
   },
   {
     step: '02',

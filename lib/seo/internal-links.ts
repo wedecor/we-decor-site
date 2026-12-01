@@ -625,7 +625,7 @@ export const SERVICE_LOCALITIES_BY_PATH: Record<string, readonly InternalLink[]>
     { href: '/locations/richmond-town', name: 'Richmond Town Walima décor' },
     { href: '/locations/ashok-nagar', name: 'Ashok Nagar Walima décor' },
     { href: '/locations/rt-nagar', name: 'RT Nagar Walima reception' },
-    { href: '/locations/chamrajpet', name: 'Chamrajpet Shadi Mahal décor' },
+    { href: '/locations/chamrajpet', name: 'Chamrajpet wedding & nikah décor' },
     { href: '/locations/btm-layout', name: 'BTM Layout Valima stages' },
     { href: '/locations/wilson-garden', name: 'Wilson Garden Shukrana florals' },
     { href: '/locations/bangalore', name: 'Celebrations in Bangalore' },

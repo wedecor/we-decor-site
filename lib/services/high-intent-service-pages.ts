@@ -55,7 +55,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       eyebrow: 'Nikah ceremony · Bangalore',
       headline: 'Nikah Decoration in Bangalore',
       subheadline:
-        'Floral Nikah stages, Aqd signing tables, parda partitions, and couple seating for homes, community halls, and Shadi Mahals.',
+        'Floral Nikah stages, Aqd signing tables, parda partitions, and couple seating for homes, apartments and banquet halls across all of Bangalore.',
       storyTitle: 'Nikah setups',
       storyParagraphs: [],
       highlights: [],
@@ -118,7 +118,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             ],
           },
           {
-            name: 'Shadi Mahal Nikah Stage',
+            name: 'Banquet Nikah Stage',
             priceLabel: 'Custom quote on WhatsApp',
             inclusions: [
               '16×10 ft multi-arch floral stage',
@@ -143,7 +143,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         {
           question: 'How much does Nikah decoration cost in Bangalore?',
           answer:
-            'Home Nikah setups start from ₹5,000 for a floral backdrop and Aqd table. Community hall and Shadi Mahal stages cost more depending on stage width, flower volume, and parda partitions.',
+            'Home Nikah setups start from ₹5,000 for a floral backdrop and Aqd table. Banquet hall stages cost more depending on stage width, flower volume, and parda partitions.',
         },
         {
           question: 'Do you set up parda partitions for the Nikah ceremony?',
@@ -157,13 +157,12 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         },
         {
           question: 'Can you set up in apartments or older houses without wall damage?',
-          answer:
-            'Yes. All frames stand on weighted bases with zero nails or tape, and fold flat to fit narrow staircases.',
+          answer: 'Yes. All frames stand on weighted bases and fold flat to fit narrow staircases.',
         },
         {
           question: 'How early do you install for a morning or afternoon Nikah?',
           answer:
-            'Home setups take around 2 hours. Shadi Mahal stages take 3 to 4 hours, so we arrive early to finish before guests arrive.',
+            'Home setups take around 2 hours. Banquet hall stages take 3 to 4 hours, so we arrive early to finish before guests arrive.',
         },
       ],
     },
@@ -184,7 +183,10 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             detail: 'Balloon strings along railings and doorways.',
           },
           { label: 'Foil letters and numbers', detail: 'Names, ages or short messages.' },
-          { label: 'Freestanding frames', detail: 'No nails or tape on your walls.' },
+          {
+            label: 'Freestanding frames',
+            detail: 'Weighted freestanding frames for homes and halls.',
+          },
         ],
         packages: [
           {
@@ -228,7 +230,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       eyebrow: 'Balloon styling · Bangalore',
       headline: 'Balloon Decoration in Bangalore — Arches, Rings & Garlands',
       subheadline:
-        'Balloon arches, ring backdrops and garlands for birthdays, bridal showers and home parties, on freestanding frames with no wall drilling.',
+        'Balloon arches, ring backdrops and garlands for birthdays, bridal showers and home parties, on freestanding frames.',
       storyTitle: 'Measure the wall before choosing the colours',
       storyParagraphs: [
         'A balloon setup looks best when its proportions suit the room. We check the usable wall, ceiling height, lift access and whether the venue permits fixtures before recommending an arch, garland or freestanding photo zone.',
@@ -269,7 +271,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         },
         {
           title: 'Venue-safe methods',
-          text: 'No damage-prone tape on society walls — we prefer freestanding frames and approved hanging points.',
+          text: 'We use freestanding frames and discuss any hanging points with you beforehand.',
         },
         {
           title: 'Heat-aware timing',
@@ -527,7 +529,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             detail: 'Dressed side table for cake cutting, fruit trays, and return gifts.',
           },
           {
-            label: 'Zero-damage stands',
+            label: 'Freestanding stands',
             detail: 'Weighted freestanding frames safe for painted apartment walls.',
           },
         ],
@@ -588,7 +590,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         {
           question: 'Can you set up inside an apartment living room?',
           answer:
-            'Yes. Our frames sit cleanly behind your sofa or dining area with weighted bases and zero wall nails or tape.',
+            'Yes. Our frames sit cleanly behind your sofa or dining area with weighted freestanding bases.',
         },
         {
           question: 'How early should I book?',
@@ -1248,7 +1250,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       eyebrow: 'Home celebrations · Bangalore',
       headline: 'Home Event Decoration in Bangalore',
       subheadline:
-        'Wall-safe living-room backdrops, balcony fairy lights, and compact setups built for Bangalore apartments and villas.',
+        'Living-room backdrops, balcony fairy lights, and compact setups built for Bangalore apartments and villas.',
       storyTitle: 'Home setups',
       storyParagraphs: [],
       highlights: [],
@@ -1272,8 +1274,8 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             detail: 'Curtain lights and warm LED spots for bright indoor family photos.',
           },
           {
-            label: 'Zero-mark floor bases',
-            detail: 'Weighted metal bases with rubber pads so paint and tiles stay untouched.',
+            label: 'Floor bases',
+            detail: 'Weighted metal bases for living rooms and balconies.',
           },
           {
             label: 'Quick teardown',
@@ -1288,7 +1290,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
               'Balloon arch or ring behind your sofa',
               'Warm fairy lights',
               'Cake-table styling',
-              'Zero-drill freestanding setup',
+              'Freestanding setup',
             ],
           },
           {
@@ -1332,7 +1334,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         {
           question: 'Will you drill or stick tape on painted apartment walls?',
           answer:
-            'No. We use weighted freestanding frames with protective floor pads so walls and paint stay completely untouched.',
+            'We use freestanding frames where possible and confirm any mounting points with you beforehand.',
         },
         {
           question: 'Can you bring frames up in a small apartment lift or staircase?',
@@ -1959,7 +1961,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       slug: 'car-decoration',
       compact: {
         whatWeSetUp: [
-          { label: 'Bonnet bouquet', detail: 'Fresh roses on a paint-safe suction base.' },
+          { label: 'Bonnet bouquet', detail: 'Fresh roses decorated using paint-safe tape.' },
           { label: 'Satin ribbons', detail: 'Ribbons drawn across the bonnet from the mirrors.' },
           { label: 'Door handle bows', detail: 'Small bows or flowers on each handle.' },
           { label: 'Rear flowers', detail: 'Flowers on the boot or rear window.' },
@@ -1991,22 +1993,22 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       },
       title: 'Wedding Car Decoration in Bangalore — From ₹2,500',
       description:
-        'Wedding car decoration in Bangalore from ₹2,500. Paint-safe fresh rose bonnets, handle ribbons and vidai car styling across Bengaluru. 4.9★ (82 Google reviews).',
+        'Wedding car decoration in Bangalore from ₹2,500, decorated using paint-safe tape. Fresh rose bonnets, ribbons & vidai car styling. 4.9★ (82 Google reviews).',
       serviceType: 'Car decoration',
       ogImage: '/work/car/wedding-car-floral-decoration-bangalore.webp',
       eyebrow: 'Wedding car styling · Bangalore',
-      headline: 'Wedding Car Decoration in Bangalore — Paint-Safe Floral Styling',
+      headline: 'Wedding Car Decoration in Bangalore — Floral & Ribbon Styling',
       subheadline:
-        'Fresh rose bonnet bouquets, satin ribbons and door bows, fixed with paint-safe suction mounts and styled at your doorstep.',
+        'Fresh rose bonnet bouquets, satin ribbons and door bows, decorated using paint-safe tape and styled at your doorstep.',
       storyTitle: 'Secure the details before the drive begins',
       storyParagraphs: [
-        'A wedding car has to travel, not just pose for a photo. We consider hood shape, sensors, lights, number plates and the route before selecting secure, paint-safe placement for flowers and ribbons.',
+        'A wedding car has to travel, not just pose for a photo. We consider hood shape, sensors, lights, number plates and the route before placing flowers and ribbons using paint-safe tape.',
         'A simple ribbon-and-board set is a practical value option. Premium fresh florals or a coordinated multi-car look need more time and vehicle-specific planning, especially when a rental company has restrictions.',
       ],
       highlights: [
         {
-          title: 'Paint-safe techniques',
-          description: 'No harsh adhesives — clips, ribbons, and floral foams placed thoughtfully.',
+          title: 'Decorated using paint-safe tape',
+          description: 'Clips, ribbons, paint-safe tape, and floral foams placed thoughtfully.',
         },
         {
           title: 'Just-married kits',
@@ -2029,7 +2031,11 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         img('wedding', 0, 'Fresh floral arrangements styled for wedding vehicle departures'),
         img('engagement', 1, 'Soft pastel and rose floral accents for vidai car styling'),
       ],
-      trustSignals: ['Paint-safe promise', 'Driver coordination', 'On-time departure focus'],
+      trustSignals: [
+        'Decorated using paint-safe tape',
+        'Driver coordination',
+        'On-time departure focus',
+      ],
       waPrefill:
         'Hi We Decor! I need wedding car styling in Bangalore. Car model: _____. Date: _____. Pickup: _____. Departure time: _____.',
       whyChooseUsEyebrow: 'Why wedding families book us',
@@ -2076,7 +2082,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         'Car type assessment',
         'Floral / ribbon scope as quoted',
         'On-location install at pickup point',
-        'Paint-safe fixing methods',
+        'Decorated using paint-safe tape',
         'Last-look check before departure',
         'Optional matching for second car',
       ],
@@ -2102,7 +2108,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             'We tailor the scope for the lead vehicle alone or coordinated family and wedding cars.',
         },
         {
-          title: 'Paint-safe materials',
+          title: 'Paint-safe tape & ribbons',
           description:
             'Ribbons, clips and floral mechanics are chosen to respect the vehicle finish and rental restrictions.',
         },
@@ -2114,7 +2120,8 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         },
         {
           title: 'Floral hood accents',
-          description: 'Paint-safe fresh or hybrid florals placed around the vehicle’s features.',
+          description:
+            'Fresh or hybrid florals placed around the vehicle’s features using paint-safe tape.',
         },
         {
           title: 'Vidai exit styling',
@@ -2221,12 +2228,12 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         '/services/engagement-decoration',
       ],
       ctaBody:
-        'Send the car model, pickup address, departure time and any rental restrictions for a paint-safe plan.',
+        'Send the car model, pickup address, departure time and any rental restrictions for a custom plan.',
       faqs: [
         {
           question: 'Will the car decoration damage paint or sensors?',
           answer:
-            'We use paint-safe fixing methods and keep decorations clear of lights, sensors and number plates. Tell us if the vehicle is rented or has any restrictions before we begin.',
+            'Cars are decorated using paint-safe tape and satin ribbons, keeping decorations clear of lights, sensors and number plates. Tell us if the vehicle is rented or has any restrictions before we begin.',
         },
         {
           question: 'How close to departure should the car be decorated?',
@@ -2307,7 +2314,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             inclusions: [
               'Floral cradle garland styling',
               '6×6 ft or 8×8 ft marigold and jasmine backdrop',
-              'Zero-mark freestanding frame',
+              'Freestanding frame',
               'Early-morning setup before muhurtham',
             ],
           },
@@ -2428,7 +2435,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       storyTitle: 'Built for evening lighting, guest queues, and couple portraits',
       storyParagraphs: [
         'Unlike a morning muhurtham mandap, an evening wedding reception stage lives under chandelier illumination and DSLR camera flashes for four to five hours straight. We engineer backdrop width, matte drapery, floral height, and warm 3200K lighting so couple skin tones and attire stay rich without harsh white glare.',
-        'Across Bangalore choultries, Palace Grounds pavilions, and hotel banquets in Malleshwaram, Jayanagar, JP Nagar, Hebbal, and Whitefield, we coordinate load-in slots with venue managers and scale stages smoothly from 12ft intimate frames to grand 24ft+ banquet facades.',
+        'Across homes, apartments and banquet halls across all of Bangalore, we coordinate load-in slots with venue managers and scale stages smoothly from 12ft intimate frames to grand 24ft+ banquet facades.',
         'If your reception follows a morning wedding in the same hall, our crew executes rapid 2–3 hour stage turnovers—swapping traditional mandap columns for evening crystal chandeliers, fresh rose arches, and coordinated couple loveseats before guests return.',
       ],
       highlights: [
@@ -2733,7 +2740,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
           },
           {
             label: 'Hall entrance arch',
-            detail: 'Floral doorway arch and welcome board at the Shadi Mahal or hotel lobby.',
+            detail: 'Floral doorway arch and welcome board at the banquet hall or hotel lobby.',
           },
         ],
         packages: [
@@ -2748,7 +2755,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             ],
           },
           {
-            name: 'Shadi Mahal Walima Stage',
+            name: 'Banquet Walima Stage',
             priceLabel: 'Custom quote on WhatsApp',
             inclusions: [
               '16×10 ft multi-pillar floral stage',
@@ -2774,7 +2781,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             'In October 2025, we styled a Walima reception stage in Nagarbhavi with criss-cross white drapes, five gold pillars with white and lavender floral clusters, tall gold candle stands, and a white-and-gold diwan.',
         },
         bookingSteps: [
-          'Send your Walima date, Shadi Mahal or hotel name, and stage size on WhatsApp.',
+          'Send your Walima date, venue type, and stage size on WhatsApp.',
           'Pick your backdrop palette and confirm the fixed quote on WhatsApp.',
           'Our crew installs 3 to 4 hours before dinner and clears up after the reception.',
         ],
@@ -2783,12 +2790,12 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         {
           question: 'How much does Walima stage decoration cost in Bangalore?',
           answer:
-            'Simple reception backdrops start from ₹5,000. Full Shadi Mahal and banquet hall Walima stages with couple diwans, chandeliers, and entrance arches are quoted based on stage width and floral density.',
+            'Simple reception backdrops start from ₹5,000. Full banquet hall Walima stages with couple diwans, chandeliers, and entrance arches are quoted based on stage width and floral density.',
         },
         {
-          question: 'Do you decorate Shadi Mahals and hotel banquet halls?',
+          question: 'Do you decorate banquet halls and hotels?',
           answer:
-            'Yes. We work across Shadi Mahals, convention halls, and hotel ballrooms in Bengaluru and coordinate load-in directly with the hall manager.',
+            'Yes. We work across homes, apartments and banquet halls across all of Bangalore and coordinate load-in directly with the hall manager.',
         },
         {
           question: 'What colours work best for an evening Walima reception?',
@@ -2901,8 +2908,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         },
         {
           title: 'Home-to-venue flexibility',
-          description:
-            'Apartment-safe freestanding frames or full banquet lawn setups across Bangalore.',
+          description: 'Freestanding frames or full banquet lawn setups across all of Bangalore.',
         },
       ],
       gallery: [
@@ -2969,7 +2975,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         },
         {
           title: 'Indoor vs. outdoor rigging',
-          description: 'Weighted outdoor stands for terraces; slim zero-drill frames for flats.',
+          description: 'Weighted outdoor stands for terraces; slim freestanding frames for flats.',
         },
       ],
       popularDecorationOptions: [
@@ -3126,7 +3132,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         {
           title: 'Hotel, café & home ready',
           description:
-            'Damage-free freestanding frames ideal for Bangalore hotels, private dining rooms, and flats.',
+            'Freestanding frames ideal for Bangalore hotels, private dining rooms, and flats.',
         },
         {
           title: 'Dessert & mimosa table accents',
@@ -3150,8 +3156,8 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       whyChooseUsEyebrow: 'Why bridesmaids book We Decor',
       whyChoose: [
         {
-          title: 'Zero wall marks',
-          text: 'Hotels and rented apartments stay damage-free with weighted stands and gentle clips.',
+          title: 'Freestanding frames',
+          text: 'Weighted stands and freestanding frames work cleanly in hotels and apartments.',
         },
         {
           title: 'Custom colour palettes',
@@ -3272,7 +3278,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         {
           question: 'Do Bangalore hotels allow your balloon & backdrop setups?',
           answer:
-            'Yes. We use freestanding frames and hotel-safe non-marking adhesives so suites and private dining rooms stay 100% undamaged.',
+            'We use freestanding frames and discuss any suite or venue rules with you beforehand.',
         },
         {
           question: 'Can you set up while we take the bride out for lunch?',
@@ -3348,9 +3354,9 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             'Fragrant jasmine, rose, and banana-leaf accents framed around your altar without blocking smoke or space.',
         },
         {
-          title: 'Zero-mark fresh paint protection',
+          title: 'Doorway & staircase garlands',
           description:
-            'No nails, heavy tape, or dripping water—safe for brand-new paint and polished wood.',
+            'Fresh marigold, jasmine, and mango-leaf garlands styled for doors and staircases.',
         },
       ],
       gallery: [
@@ -3365,7 +3371,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       whyChoose: [
         {
           title: 'Fresh-paint safe mounting',
-          text: 'We use soft satin ties and zero-residue methods to protect newly finished walls and doors.',
+          text: 'We use soft satin ties and freestanding frames for newly finished homes.',
         },
         {
           title: 'Pre-dawn punctuality',
@@ -3501,8 +3507,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         },
         {
           question: 'Will garlands stain or scratch newly painted walls?',
-          answer:
-            'No. We use soft satin ribbons and paint-safe fixing points with zero nails or harsh tape.',
+          answer: 'We tie garlands with soft satin ribbons and freestanding frames.',
         },
       ],
     },
@@ -3561,7 +3566,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             inclusions: [
               '6×6 ft floral ring or drape backdrop',
               'Warm fairy lights behind sofa',
-              'Zero-mark freestanding base',
+              'Freestanding base',
               'Same-evening or next-day teardown',
             ],
           },
@@ -3594,7 +3599,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         bookingSteps: [
           'Send a photo of your living room or clubhouse and your ceremony date on WhatsApp.',
           'Pick a compact floral frame and confirm the fixed quote on WhatsApp.',
-          'We set up in 90 minutes with zero wall marks and clear up after the function.',
+          'We set up in 90 minutes and clear up after the function.',
         ],
       },
       faqs: [
@@ -3611,7 +3616,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         {
           question: 'Do you tape or drill anything into painted apartment walls?',
           answer:
-            'Never. Every frame uses weighted freestanding bases with floor pads so your paint and tiles stay untouched.',
+            'We use freestanding frames where possible and confirm any wall fixing points with you beforehand.',
         },
         {
           question: 'How long does a home Roka or Baat Pakki setup take?',
@@ -3674,7 +3679,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             detail: 'Soft fairy lights or warm LED spots for calm evening gatherings.',
           },
           {
-            label: 'Zero-mark home stands',
+            label: 'Home stands',
             detail: 'Freestanding frames that fold flat for apartment lifts and staircases.',
           },
         ],
@@ -3792,8 +3797,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         },
         {
           title: 'Home or hall',
-          description:
-            'Freestanding frames at home, nothing nailed to walls. Full stage in a hall.',
+          description: 'Freestanding frames at home; full stage in a hall.',
         },
       ],
       gallery: [
@@ -3824,7 +3828,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         {
           question: 'Can you decorate at home without damaging the walls?',
           answer:
-            'Yes. We use freestanding frames and stands, so nothing is nailed or taped to your walls. We also lay a sheet under the flowers if you want to protect the floor.',
+            'We use freestanding frames and stands where possible, and confirm any fixing points with you beforehand.',
         },
         {
           question: 'Do you use traditional colours or can it be pastel?',

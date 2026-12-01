@@ -4,6 +4,7 @@ import {
   PRICING_SUMMARY,
   PRICING_CUSTOMIZED_LINE,
 } from '@/lib/content/pricing-tiers';
+import { SERVICE_AREA } from '@/lib/content/business-facts';
 
 /** Shared FAQ content — UI and FAQPage JSON-LD must import from here (no duplication). */
 export const SITE_FAQS = [
@@ -18,8 +19,7 @@ export const SITE_FAQS = [
   },
   {
     question: 'Which areas in Bangalore do you serve?',
-    answer:
-      'We serve Bengaluru across Koramangala, Whitefield, Indiranagar, Jayanagar, Hebbal, Malleshwaram, and surrounding localities within approximately 50 km.',
+    answer: `We serve ${SERVICE_AREA} — including Koramangala, Whitefield, Indiranagar, Jayanagar, Hebbal, Malleshwaram, and surrounding localities.`,
   },
   {
     question: 'Can you customize decorations for specific themes?',
@@ -50,7 +50,7 @@ export const SITE_FAQS = [
   {
     question: 'Can you decorate a haldi ceremony at home or in an apartment?',
     answer:
-      'Yes. Most of our haldi work is in homes and apartment clubhouses. We use freestanding frames rather than nails, put floor protection under the urli and seating because turmeric travels, and keep the ritual area compact so cleanup is quick. Tell us about lift access and society timing when you enquire.',
+      'Yes. Most of our haldi work is in homes and apartment clubhouses. We use freestanding frames and keep the ritual area compact so cleanup is quick. Tell us about lift access and society timing when you enquire.',
   },
   {
     question: 'How early should wedding or engagement decoration be booked?',

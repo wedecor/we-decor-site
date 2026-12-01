@@ -1,4 +1,5 @@
 import { SERVICE_IMAGES } from '@/lib/images';
+import { FLORAL_START_INR } from '@/lib/content/pricing-tiers';
 import { HIGH_INTENT_SERVICE_PAGES } from '@/lib/services/high-intent-service-pages';
 import { getRelatedServiceHrefsFor } from '@/lib/seo/internal-links';
 import { workForService, workUrl } from '@/app/(site)/_data/work-images';
@@ -187,9 +188,8 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
 > = {
   'haldi-decoration': {
     slug: 'haldi-decoration',
-    title: 'Haldi Decoration in Bangalore — From ₹5,000',
-    description:
-      'Haldi decoration in Bangalore from ₹5,000. Marigold backdrops, brass urlis and home or terrace setups across Bengaluru. 4.9★ (82 Google reviews). Free quote.',
+    title: `Haldi Decoration in Bangalore — From ₹${FLORAL_START_INR.toLocaleString('en-IN')}`,
+    description: `Haldi decoration in Bangalore from ₹${FLORAL_START_INR.toLocaleString('en-IN')}. Marigold backdrops, brass urlis and home or terrace setups across Bengaluru. 4.9★ (82 Google reviews). Free quote.`,
     serviceType: 'Haldi decoration',
     ogImage: SERVICE_IMAGES.haldi,
     coreServiceId: 'haldi-decoration',
@@ -202,7 +202,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
     eyebrow: 'Haldi ceremonies · Bangalore',
     headline: 'Haldi Decoration in Bangalore',
     subheadline:
-      'Marigold backdrops, brass urlis, and turmeric-safe home or terrace setups across Bengaluru.',
+      'Marigold backdrops, brass urlis, and home or terrace setups across all of Bangalore.',
     storyTitle: 'Haldi setups',
     storyParagraphs: [],
     highlights: [],
@@ -235,10 +235,6 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
           detail: 'Low wooden chowki or cane chair with yellow bolsters and cushions.',
         },
         {
-          label: 'Turmeric floor sheet',
-          detail: 'Protective floor mat under the seating zone so tiles stay clean.',
-        },
-        {
           label: 'Lighting and drapes',
           detail: 'Sheer yellow or white drapes with warm LED focus lights for morning photos.',
         },
@@ -251,7 +247,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
             '8×8 ft marigold and drape backdrop',
             'Seating chowki with cushions',
             '2 brass urlis with fresh petals',
-            'Turmeric floor sheet and teardown',
+            'Setup and teardown',
           ],
         },
         {
@@ -300,17 +296,12 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
       {
         question: 'Can you set up in apartments or on open terraces?',
         answer:
-          'Yes. We use freestanding frames with zero wall nails or tape. For open terraces, we bring weighted stands so wind does not tip the backdrop.',
+          'Yes. We use freestanding frames for backdrops. For open terraces, we bring weighted stands.',
       },
       {
         question: 'Do you use fresh marigolds or artificial flowers?',
         answer:
           'We mostly use fresh marigold, jasmine, and mango leaves sourced the same morning. Artificial florals are also available if you want a multi-day setup.',
-      },
-      {
-        question: 'How do you protect home tiles from turmeric stains?',
-        answer:
-          'We lay a waterproof mat under the Haldi seating zone and keep guest chairs slightly back from the splash area.',
       },
     ],
   },
@@ -428,7 +419,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
       {
         question: 'Can you decorate a small engagement in an apartment?',
         answer:
-          'Yes. We scale the frame to fit between your sofa and doorway using freestanding bases that leave zero marks on walls.',
+          'Yes. We scale the frame to fit between your sofa and doorway using freestanding bases.',
       },
       {
         question: 'Do you use fresh flowers or artificial flowers?',
@@ -2217,7 +2208,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
       {
         question: 'How do you handle turmeric near floral backdrops?',
         answer:
-          'We prefer placing portrait backdrops away from the main application area when space allows, and we discuss floor protection options with you beforehand.',
+          'We prefer placing portrait backdrops away from the main application area when space allows.',
       },
       {
         question: 'What should we send for a weather-aware outdoor backdrop quote?',

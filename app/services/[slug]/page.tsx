@@ -11,6 +11,7 @@ import {
   DECORATION_SERVICE_SLUGS,
   getDecorationServicePage,
 } from '@/lib/services/decoration-service-pages';
+import { HALDI_PACKAGES } from '@/lib/content/haldi-packages';
 
 type PageProps = { params: Promise<{ slug: string }> };
 
@@ -54,6 +55,8 @@ export default async function DecorationServiceRoute({ params }: PageProps) {
   const config = getDecorationServicePage(slug);
   if (!config) notFound();
 
+  const haldiPrices = slug === 'haldi-decoration' ? HALDI_PACKAGES.map((p) => p.priceFrom) : [];
+
   return (
     <>
       <SchemaScript
@@ -71,6 +74,30 @@ export default async function DecorationServiceRoute({ params }: PageProps) {
           siteBreadcrumbsToSchemaItems(decorationServiceCrumbs(config))
         )}
       />
+      {haldiPrices.length > 0 ? (
+        <SchemaScript
+          data={{
+            '@context': 'https://schema.org',
+            '@type': 'Service',
+            name: config.title,
+            url: absoluteUrl(`/services/${config.slug}`),
+            offers: {
+              '@type': 'AggregateOffer',
+              priceCurrency: 'INR',
+              lowPrice: Math.min(...haldiPrices),
+              highPrice: Math.max(...haldiPrices),
+              offerCount: HALDI_PACKAGES.length,
+              offers: HALDI_PACKAGES.map((pkg) => ({
+                '@type': 'Offer',
+                name: pkg.name,
+                priceCurrency: 'INR',
+                price: pkg.priceFrom,
+                url: absoluteUrl(`/services/${config.slug}`),
+              })),
+            },
+          }}
+        />
+      ) : null}
       <DecorationServicePage config={config} />
     </>
   );
