@@ -232,7 +232,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: 'home-decoration-ideas-bangalore-haldi-engagement-birthday',
     title: 'Home Decoration in Bangalore: Haldi, Engagement & Birthday Guide',
     description:
-      'Planning home decoration in Bangalore for haldi, engagement, birthdays and baby showers — apartment space, society lift rules, turmeric protection, costs from ₹3,000.',
+      'Planning home decoration in Bangalore for haldi, engagement, birthdays and baby showers — apartment space, society lift rules, home setup planning, costs from ₹3,000.',
     datePublished: '2026-03-01',
     readingTimeMinutes: 7,
     authorName: 'We Decor Events',

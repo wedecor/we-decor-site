@@ -462,8 +462,8 @@ export const LOCALITY_FAQS: Record<string, FAQItem[]> = {
       a: 'We provide comprehensive event decoration across all JP Nagar Phases (1st to 9th Phase) — including birthday balloon arches and cake backdrops from ₹3,000, traditional marigold Haldi setups with urli seating from ₹5,000, intimate engagement floral rings, baby shower cradle decor, and full wedding mandap styling for homes, clubhouses, and banquet halls.',
     },
     {
-      q: 'Can you decorate apartment clubhouses in JP Nagar like Brigade Millennium or Elita Promenade?',
-      a: 'Yes. We regularly style living rooms, clubhouses, and terraces across major JP Nagar communities like Brigade Millennium, Elita Promenade, GR Lavender, and Shriram Surabhi using freestanding backdrop frames.',
+      q: 'Can you decorate apartments, clubhouses and terraces in JP Nagar?',
+      a: 'Yes. We style apartments, clubhouses and terraces across JP Nagar using freestanding backdrop frames.',
     },
     {
       q: 'How much does birthday balloon decoration at home cost in JP Nagar?',
@@ -483,7 +483,7 @@ export const LOCALITY_FAQS: Record<string, FAQItem[]> = {
     },
     {
       q: 'Which phases of JP Nagar do you cover for decoration services?',
-      a: 'We cover every phase of JP Nagar: Phases 1, 2, 3, 4, 5, 6, 7 (Puttenahalli/Brigade Millennium), 8, and 9. Whether it is an independent house near JP Nagar Mini Forest or a high-rise flat on 24th Main, our teams provide prompt doorstep setup.',
+      a: 'We cover every phase of JP Nagar: Phases 1, 2, 3, 4, 5, 6, 7 (Puttenahalli), 8, and 9. Whether it is an independent house near JP Nagar Mini Forest or a high-rise flat on 24th Main, our teams provide prompt doorstep setup.',
     },
     {
       q: 'Can you provide traditional floral and Griha Pravesh decoration in JP Nagar?',
@@ -1307,7 +1307,7 @@ export const LOCALITY_FAQS: Record<string, FAQItem[]> = {
     },
     {
       q: 'Can you decorate a terrace haldi in Sanjaynagar?',
-      a: 'Yes. Many homes in Sanjaynagar have open terraces that work well for haldi. We bring weighted stands so the backdrop stays up in the wind, and a floor sheet to protect the tiles from turmeric. Tell us the terrace size and whether there is a power point nearby, and we will plan the setup around it.',
+      a: 'Yes. Many homes in Sanjaynagar have open terraces that work well for haldi. We bring weighted stands so the backdrop stays up in the wind. Tell us the terrace size and whether there is a power point nearby, and we will plan the setup around it.',
     },
     {
       q: 'How early should I book decoration in Sanjaynagar?',
@@ -1377,7 +1377,7 @@ export const LOCALITY_FAQS: Record<string, FAQItem[]> = {
     },
     {
       q: 'Do you use fresh marigold and jasmine for home functions?',
-      a: 'Yes. For haldi, naming ceremonies, housewarmings and pujas we mostly use fresh marigold, jasmine and rose. We use freestanding frames, so nothing is nailed or taped to your walls.',
+      a: 'Yes. For haldi, naming ceremonies, housewarmings and pujas we mostly use fresh marigold, jasmine and rose, using freestanding frames where possible.',
     },
     {
       q: 'Can you set up the same or next day in Mahalakshmi Layout?',

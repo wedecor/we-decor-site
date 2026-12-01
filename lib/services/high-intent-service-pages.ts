@@ -230,7 +230,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       eyebrow: 'Balloon styling · Bangalore',
       headline: 'Balloon Decoration in Bangalore — Arches, Rings & Garlands',
       subheadline:
-        'Balloon arches, ring backdrops and garlands for birthdays, bridal showers and home parties, on freestanding frames with no wall drilling.',
+        'Balloon arches, ring backdrops and garlands for birthdays, bridal showers and home parties, on freestanding frames.',
       storyTitle: 'Measure the wall before choosing the colours',
       storyParagraphs: [
         'A balloon setup looks best when its proportions suit the room. We check the usable wall, ceiling height, lift access and whether the venue permits fixtures before recommending an arch, garland or freestanding photo zone.',
@@ -271,7 +271,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         },
         {
           title: 'Venue-safe methods',
-          text: 'No damage-prone tape on society walls — we prefer freestanding frames and approved hanging points.',
+          text: 'We use freestanding frames and discuss any hanging points with you beforehand.',
         },
         {
           title: 'Heat-aware timing',
@@ -529,7 +529,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             detail: 'Dressed side table for cake cutting, fruit trays, and return gifts.',
           },
           {
-            label: 'Zero-damage stands',
+            label: 'Freestanding stands',
             detail: 'Weighted freestanding frames safe for painted apartment walls.',
           },
         ],
@@ -1250,7 +1250,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       eyebrow: 'Home celebrations · Bangalore',
       headline: 'Home Event Decoration in Bangalore',
       subheadline:
-        'Wall-safe living-room backdrops, balcony fairy lights, and compact setups built for Bangalore apartments and villas.',
+        'Living-room backdrops, balcony fairy lights, and compact setups built for Bangalore apartments and villas.',
       storyTitle: 'Home setups',
       storyParagraphs: [],
       highlights: [],
@@ -1275,7 +1275,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
           },
           {
             label: 'Zero-mark floor bases',
-            detail: 'Weighted metal bases with rubber pads so paint and tiles stay untouched.',
+            detail: 'Weighted metal bases for living rooms and balconies.',
           },
           {
             label: 'Quick teardown',
@@ -1334,7 +1334,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         {
           question: 'Will you drill or stick tape on painted apartment walls?',
           answer:
-            'No. We use weighted freestanding frames with protective floor pads so walls and paint stay completely untouched.',
+            'We use freestanding frames where possible and confirm any mounting points with you beforehand.',
         },
         {
           question: 'Can you bring frames up in a small apartment lift or staircase?',
@@ -2008,7 +2008,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       highlights: [
         {
           title: 'Decorated using paint-safe tape',
-          description: 'No harsh adhesives — clips, ribbons, and floral foams placed thoughtfully.',
+          description: 'Clips, ribbons, paint-safe tape, and floral foams placed thoughtfully.',
         },
         {
           title: 'Just-married kits',
@@ -3278,7 +3278,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         {
           question: 'Do Bangalore hotels allow your balloon & backdrop setups?',
           answer:
-            'Yes. We use freestanding frames and hotel-safe non-marking adhesives so suites and private dining rooms stay 100% undamaged.',
+            'We use freestanding frames and discuss any suite or venue rules with you beforehand.',
         },
         {
           question: 'Can you set up while we take the bride out for lunch?',
@@ -3354,7 +3354,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             'Fragrant jasmine, rose, and banana-leaf accents framed around your altar without blocking smoke or space.',
         },
         {
-          title: 'Zero-mark fresh paint protection',
+          title: 'Doorway & staircase garlands',
           description:
             'Fresh marigold, jasmine, and mango-leaf garlands styled for doors and staircases.',
         },
@@ -3371,7 +3371,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       whyChoose: [
         {
           title: 'Fresh-paint safe mounting',
-          text: 'We use soft satin ties and zero-residue methods to protect newly finished walls and doors.',
+          text: 'We use soft satin ties and freestanding frames for newly finished homes.',
         },
         {
           title: 'Pre-dawn punctuality',
@@ -3616,7 +3616,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         {
           question: 'Do you tape or drill anything into painted apartment walls?',
           answer:
-            'Never. Every frame uses weighted freestanding bases with floor pads so your paint and tiles stay untouched.',
+            'We use freestanding frames where possible and confirm any wall fixing points with you beforehand.',
         },
         {
           question: 'How long does a home Roka or Baat Pakki setup take?',
@@ -3797,8 +3797,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         },
         {
           title: 'Home or hall',
-          description:
-            'Freestanding frames at home, nothing nailed to walls. Full stage in a hall.',
+          description: 'Freestanding frames at home; full stage in a hall.',
         },
       ],
       gallery: [
@@ -3829,7 +3828,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         {
           question: 'Can you decorate at home without damaging the walls?',
           answer:
-            'Yes. We use freestanding frames and stands, so nothing is nailed or taped to your walls. We also lay a sheet under the flowers if you want to protect the floor.',
+            'We use freestanding frames and stands where possible, and confirm any fixing points with you beforehand.',
         },
         {
           question: 'Do you use traditional colours or can it be pastel?',
