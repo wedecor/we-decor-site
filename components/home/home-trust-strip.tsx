@@ -10,7 +10,7 @@ import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/local-seo/constants';
  */
 const trustItems = [
   { value: 'From ₹1,500', label: 'transparent packages', href: '/pricing' },
-  { value: `${GOOGLE_RATING}★`, label: `${GOOGLE_REVIEW_COUNT}+ Google reviews`, href: '/reviews' },
+  { value: `${GOOGLE_RATING}★`, label: `from ${GOOGLE_REVIEW_COUNT} Google reviews`, href: '/reviews' },
   { value: '500+', label: 'events decorated', href: '/gallery' },
   { value: String(SERVED_AREA_COUNT), label: 'Bangalore areas served', href: '/locations' },
 ] as const;
