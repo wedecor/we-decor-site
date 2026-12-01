@@ -1322,7 +1322,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
     description:
       'Wedding decoration in Bangalore from ₹5,000. Couple stages, floral mandaps, entrance arches and aisle flowers for halls and lawns. 4.9★ (82 Google reviews).',
     serviceType: 'Wedding decoration',
-    ogImage: SERVICE_IMAGES.engagement,
+    ogImage: '/work/wedding/wedding-reception-floral-backdrop-bangalore.webp',
     coreServiceId: 'wedding-decoration',
     relatedHrefs: [
       '/services/haldi-decoration',
@@ -2232,7 +2232,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
     description:
       'Wedding stage decoration in Bangalore from ₹5,000 — ceremony and reception stages planned around venue sightlines and schedule.',
     serviceType: 'Wedding decoration',
-    ogImage: SERVICE_IMAGES.engagement,
+    ogImage: '/work/wedding/wedding-reception-floral-backdrop-bangalore.webp',
     coreServiceId: 'wedding-decoration',
     eyebrow: 'Wedding stage planning',
     headline: 'Give the ceremony and reception their own jobs',
