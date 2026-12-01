@@ -46,7 +46,7 @@ export default function HomePage() {
       <HomeCta />
       <HomeContact />
       <HomeFaq />
-      <CoreExploreLinks context="hub" showLocalities pageKey="home" heading="Areas we decorate" />
+      <CoreExploreLinks context="hub" showLocalities pageKey="home" heading="Areas we serve" />
     </>
   );
 }
