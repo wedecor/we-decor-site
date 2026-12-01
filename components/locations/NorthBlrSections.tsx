@@ -89,6 +89,7 @@ export default function NorthBlrSections({
                       alt={photo.alt}
                       fill
                       loading="lazy"
+                      unoptimized
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="object-cover"
                     />
