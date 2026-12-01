@@ -11,6 +11,7 @@ import {
   DECORATION_SERVICE_SLUGS,
   getDecorationServicePage,
 } from '@/lib/services/decoration-service-pages';
+import { GARLAND_PRICES } from '@/lib/local-seo/north-blr';
 
 type PageProps = { params: Promise<{ slug: string }> };
 
@@ -54,6 +55,13 @@ export default async function DecorationServiceRoute({ params }: PageProps) {
   const config = getDecorationServicePage(slug);
   if (!config) notFound();
 
+  const pricedGarlands =
+    slug === 'flower-garlands-bouquets'
+      ? GARLAND_PRICES.filter(
+          (entry): entry is typeof entry & { price: number } => entry.price !== null
+        )
+      : [];
+
   return (
     <>
       <SchemaScript
@@ -71,6 +79,25 @@ export default async function DecorationServiceRoute({ params }: PageProps) {
           siteBreadcrumbsToSchemaItems(decorationServiceCrumbs(config))
         )}
       />
+      {pricedGarlands.length > 0 ? (
+        <SchemaScript
+          data={{
+            '@context': 'https://schema.org',
+            '@graph': pricedGarlands.map((entry) => ({
+              '@type': 'Product',
+              name: entry.item,
+              image: absoluteUrl(config.ogImage),
+              offers: {
+                '@type': 'Offer',
+                priceCurrency: 'INR',
+                price: entry.price,
+                availability: 'https://schema.org/InStock',
+                url: absoluteUrl(`/services/${config.slug}`),
+              },
+            })),
+          }}
+        />
+      ) : null}
       <DecorationServicePage config={config} />
     </>
   );
