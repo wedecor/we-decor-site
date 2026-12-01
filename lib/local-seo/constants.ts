@@ -156,7 +156,7 @@ export const CORE_DECORATION_SERVICES = [
     name: 'Car Decoration',
     serviceType: 'Car decoration',
     description:
-      'Paint-safe floral and ribbon wedding car decoration in Bangalore with vehicle-specific styling.',
+      'Wedding car floral and ribbon decoration in Bangalore, decorated using paint-safe tape with vehicle-specific styling.',
     path: '/services/car-decoration',
   },
   {

@@ -1959,7 +1959,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       slug: 'car-decoration',
       compact: {
         whatWeSetUp: [
-          { label: 'Bonnet bouquet', detail: 'Fresh roses on a paint-safe suction base.' },
+          { label: 'Bonnet bouquet', detail: 'Fresh roses decorated using paint-safe tape.' },
           { label: 'Satin ribbons', detail: 'Ribbons drawn across the bonnet from the mirrors.' },
           { label: 'Door handle bows', detail: 'Small bows or flowers on each handle.' },
           { label: 'Rear flowers', detail: 'Flowers on the boot or rear window.' },
@@ -1991,21 +1991,21 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       },
       title: 'Wedding Car Decoration in Bangalore — From ₹2,500',
       description:
-        'Wedding car decoration in Bangalore from ₹2,500. Paint-safe fresh rose bonnets, handle ribbons and vidai car styling across Bengaluru. 4.9★ (82 Google reviews).',
+        'Wedding car decoration in Bangalore from ₹2,500. Decorated using paint-safe tape with fresh rose bonnets, handle ribbons and vidai car styling across Bengaluru. 4.9★ (82 Google reviews).',
       serviceType: 'Car decoration',
       ogImage: '/work/car/wedding-car-floral-decoration-bangalore.webp',
       eyebrow: 'Wedding car styling · Bangalore',
-      headline: 'Wedding Car Decoration in Bangalore — Paint-Safe Floral Styling',
+      headline: 'Wedding Car Decoration in Bangalore — Floral & Ribbon Styling',
       subheadline:
-        'Fresh rose bonnet bouquets, satin ribbons and door bows, fixed with paint-safe suction mounts and styled at your doorstep.',
+        'Fresh rose bonnet bouquets, satin ribbons and door bows, decorated using paint-safe tape and styled at your doorstep.',
       storyTitle: 'Secure the details before the drive begins',
       storyParagraphs: [
-        'A wedding car has to travel, not just pose for a photo. We consider hood shape, sensors, lights, number plates and the route before selecting secure, paint-safe placement for flowers and ribbons.',
+        'A wedding car has to travel, not just pose for a photo. We consider hood shape, sensors, lights, number plates and the route before placing flowers and ribbons using paint-safe tape.',
         'A simple ribbon-and-board set is a practical value option. Premium fresh florals or a coordinated multi-car look need more time and vehicle-specific planning, especially when a rental company has restrictions.',
       ],
       highlights: [
         {
-          title: 'Paint-safe techniques',
+          title: 'Decorated using paint-safe tape',
           description: 'No harsh adhesives — clips, ribbons, and floral foams placed thoughtfully.',
         },
         {
@@ -2029,7 +2029,11 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         img('wedding', 0, 'Fresh floral arrangements styled for wedding vehicle departures'),
         img('engagement', 1, 'Soft pastel and rose floral accents for vidai car styling'),
       ],
-      trustSignals: ['Paint-safe promise', 'Driver coordination', 'On-time departure focus'],
+      trustSignals: [
+        'Decorated using paint-safe tape',
+        'Driver coordination',
+        'On-time departure focus',
+      ],
       waPrefill:
         'Hi We Decor! I need wedding car styling in Bangalore. Car model: _____. Date: _____. Pickup: _____. Departure time: _____.',
       whyChooseUsEyebrow: 'Why wedding families book us',
@@ -2076,7 +2080,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         'Car type assessment',
         'Floral / ribbon scope as quoted',
         'On-location install at pickup point',
-        'Paint-safe fixing methods',
+        'Decorated using paint-safe tape',
         'Last-look check before departure',
         'Optional matching for second car',
       ],
@@ -2102,7 +2106,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
             'We tailor the scope for the lead vehicle alone or coordinated family and wedding cars.',
         },
         {
-          title: 'Paint-safe materials',
+          title: 'Paint-safe tape & ribbons',
           description:
             'Ribbons, clips and floral mechanics are chosen to respect the vehicle finish and rental restrictions.',
         },
@@ -2114,7 +2118,8 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         },
         {
           title: 'Floral hood accents',
-          description: 'Paint-safe fresh or hybrid florals placed around the vehicle’s features.',
+          description:
+            'Fresh or hybrid florals placed around the vehicle’s features using paint-safe tape.',
         },
         {
           title: 'Vidai exit styling',
@@ -2221,12 +2226,12 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         '/services/engagement-decoration',
       ],
       ctaBody:
-        'Send the car model, pickup address, departure time and any rental restrictions for a paint-safe plan.',
+        'Send the car model, pickup address, departure time and any rental restrictions for a custom plan.',
       faqs: [
         {
           question: 'Will the car decoration damage paint or sensors?',
           answer:
-            'We use paint-safe fixing methods and keep decorations clear of lights, sensors and number plates. Tell us if the vehicle is rented or has any restrictions before we begin.',
+            'Cars are decorated using paint-safe tape and satin ribbons, keeping decorations clear of lights, sensors and number plates. Tell us if the vehicle is rented or has any restrictions before we begin.',
         },
         {
           question: 'How close to departure should the car be decorated?',

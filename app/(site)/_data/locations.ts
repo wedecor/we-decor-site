@@ -87,7 +87,7 @@ const TEMPLATES: Record<ServiceKey, (c: Ctx) => string> = {
   'Car Decor': ({ name, city, landmarks, venueTypes }) => {
     const lm = joinList(pick(landmarks, 2));
     return (
-      `Paint-safe wedding and doli car decoration in ${name}, ${city} with silicone suction mounts and scratch-free satin ribbons. ` +
+      `Wedding and doli car decoration in ${name}, ${city}, decorated using paint-safe tape and satin ribbons. ` +
       `We style sedans and SUVs at your doorstep${lm ? ` near ${lm}` : ''} using highway-speed wind-resistant floral cascades and neat bonnet designs.`
     );
   },

@@ -83,7 +83,7 @@ export default function DecorationPage() {
           'Baby Shower (Seemantham / Godh Bharai) & Namakarana cradle decor (from ₹5,000)',
           'Birthday & organic pastel/chrome balloon garlands at home (from ₹3,000)',
           'Romantic room reveals, candlelight dinners & Marry Me proposals (from ₹5,000)',
-          'Paint-safe doorstep wedding car floral & ribbon styling (from ₹2,500)',
+          'Doorstep wedding car floral & ribbon styling, decorated using paint-safe tape (from ₹2,500)',
         ],
         highlightTitle: 'Engineered for photography & venue rules',
         highlightBody:

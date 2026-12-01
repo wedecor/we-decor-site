@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { NIKAH_PACKAGES, WALIMA_PACKAGES } from '@/lib/local-seo/north-blr';
+import { PARDA } from '@/lib/content/business-facts';
 
 const RELATED_CEREMONY_LINKS = [
   { label: 'Nikah Decoration', href: '/services/nikah-decoration' },
@@ -52,10 +53,10 @@ export default function NikahValimaExtras({ slug }: { slug: string }) {
           <p className="text-base md:text-lg text-lux-muted leading-relaxed">
             Whether you are hosting an intimate nikah in your living room or a walima reception at a
             banquet hall that allows outside decorators, we tailor the layout to your floor plan.
-            Options include floral or draped parda partitions for separate seating, a fresh-flower
-            phoolon ki chadar walkway, coordinated doli and bridal entry styling, a nikah room
-            add-on with canopy drapes and candles, and fresh gajre and haar for the bride&apos;s
-            side. Our crew handles morning setup and post-event teardown.
+            Options include {PARDA}, a fresh-flower phoolon ki chadar walkway, coordinated doli and
+            bridal entry styling, a nikah room add-on with canopy drapes and candles, and fresh
+            gajre and haar for the bride&apos;s side. Our crew handles morning setup and post-event
+            teardown.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             {RELATED_CEREMONY_LINKS.filter((item) => item.href !== `/services/${slug}`).map(

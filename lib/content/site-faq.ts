@@ -4,6 +4,7 @@ import {
   PRICING_SUMMARY,
   PRICING_CUSTOMIZED_LINE,
 } from '@/lib/content/pricing-tiers';
+import { SERVICE_AREA } from '@/lib/content/business-facts';
 
 /** Shared FAQ content — UI and FAQPage JSON-LD must import from here (no duplication). */
 export const SITE_FAQS = [
@@ -18,8 +19,7 @@ export const SITE_FAQS = [
   },
   {
     question: 'Which areas in Bangalore do you serve?',
-    answer:
-      'We serve Bengaluru across Koramangala, Whitefield, Indiranagar, Jayanagar, Hebbal, Malleshwaram, and surrounding localities within approximately 50 km.',
+    answer: `We serve ${SERVICE_AREA} — including Koramangala, Whitefield, Indiranagar, Jayanagar, Hebbal, Malleshwaram, and surrounding localities.`,
   },
   {
     question: 'Can you customize decorations for specific themes?',
