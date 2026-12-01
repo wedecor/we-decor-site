@@ -47,7 +47,7 @@ export default function FAQ() {
       <div className="mt-16">
         <p className="text-lux-secondary font-light mb-6">Still have questions?</p>
         <TrackedWhatsAppLink
-          href={CONTACT.waUrl()}
+          href={CONTACT.waUrlForHome()}
           source="faq_page"
           target="_blank"
           rel="noopener noreferrer"

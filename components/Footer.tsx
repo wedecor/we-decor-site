@@ -91,6 +91,7 @@ export default function Footer() {
             <p className="lux-eyebrow mb-5">Enquire</p>
             <ul className="space-y-3.5 text-sm font-light">
               <li>
+                {/* TODO: Confirm whether secondary number +91 9591232166 is on WhatsApp; keep as tel: only until confirmed. */}
                 <TrackedPhoneLink
                   href={`tel:${telLinks[0].raw}`}
                   source="footer"
@@ -101,7 +102,7 @@ export default function Footer() {
               </li>
               <li>
                 <TrackedWhatsAppLink
-                  href={CONTACT.waUrl()}
+                  href={CONTACT.waUrlForHome()}
                   source="footer"
                   className="lux-footer-link"
                   target="_blank"
