@@ -18,7 +18,7 @@ export const NAP = {
   name: 'We Decor Events',
   alternateName: ['We Decor', 'We Decor - Event Planner & Decorator in Bangalore'],
   description:
-    'Professional event decoration services in Bengaluru (Bangalore), Karnataka — weddings, birthdays, haldi, proposals, balloon decor, and themed celebrations.',
+    'Event decorators in Bengaluru for nikah, walima, mehndi, haldi, weddings, birthdays and home functions, plus fresh garlands and gajre. Studio in Basavanagudi; serving all of Bangalore with free site visits.',
   url: SITE_URL,
   email: SITE_EMAIL,
   telephone: CONTACT.PRIMARY_NUMBER,
