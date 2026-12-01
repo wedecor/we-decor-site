@@ -15,6 +15,8 @@ import Link from 'next/link';
 import { CONTACT } from '@/lib/contact';
 import TrackedWhatsAppLink from '@/components/analytics/TrackedWhatsAppLink';
 import TrackedPhoneLink from '@/components/analytics/TrackedPhoneLink';
+import NorthBlrSections from '@/components/locations/NorthBlrSections';
+import { AREA_LOCAL, isNorthBlrSlug } from '@/lib/local-seo/north-blr';
 
 /** Dedicated decoration-service pages worth cross-linking from every locality page. */
 const SERVICE_LINKS: Record<ServiceKey, { href: string; label: string; price: string }> = {
@@ -232,7 +234,13 @@ export default async function LocationPage({ params }: LocationPageProps) {
   // Combined FAQ list — shared baseline questions plus this area's genuinely
   // unique questions. Rendered exactly once and reused for both the visible
   // page and the FAQPage JSON-LD so structured data always matches content.
-  const combinedFaqs = [...faqsForArea(slug, areaName), ...uniqueFaqItems];
+  const northBlr = isNorthBlrSlug(slug);
+  const northBlrFaqs = northBlr ? (AREA_LOCAL[slug]?.faqs ?? []) : [];
+  const combinedFaqs = [
+    ...faqsForArea(slug, areaName),
+    ...uniqueFaqItems,
+    ...(northBlrFaqs.length >= 2 ? northBlrFaqs : []),
+  ];
 
   return (
     <>
@@ -297,6 +305,8 @@ export default async function LocationPage({ params }: LocationPageProps) {
             </p>
           </div>
         </div>
+
+        {northBlr ? <NorthBlrSections slug={slug} areaName={areaName} /> : null}
 
         {/* Unique locality copy — real landmarks/venue/vibe data, genuinely
             different per area (see scripts/generate-locality-content.ts) */}
@@ -578,7 +588,11 @@ export default async function LocationPage({ params }: LocationPageProps) {
                 Call {CONTACT.primary.display}
               </TrackedPhoneLink>
               <TrackedWhatsAppLink
-                href={CONTACT.waUrl(waPrefill ?? `Hi! I need decoration services in ${areaName}`)}
+                href={CONTACT.waUrl(
+                  northBlr
+                    ? `Hi We Decor, I'm in ${areaName} and want decoration for…`
+                    : (waPrefill ?? `Hi! I need decoration services in ${areaName}`)
+                )}
                 source={`location:${slug}_cta`}
                 target="_blank"
                 rel="noopener noreferrer"
