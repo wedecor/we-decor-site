@@ -1,21 +1,12 @@
 import { workForArea, workUrl } from '@/app/(site)/_data/work-images';
 import { GARLAND_START_INR } from '@/lib/content/pricing-tiers';
+import {
+  isNorthBlrSlug,
+  NORTH_BLR_SLUGS,
+  type NorthBlrSlug,
+} from '@/lib/local-seo/north-blr-slugs';
 
-export const NORTH_BLR_SLUGS = [
-  'rt-nagar',
-  'frazer-town',
-  'hebbal',
-  'sahakarnagar',
-  'sanjaynagar',
-  'sadashivanagar',
-  'mahalakshmi-layout',
-] as const;
-
-export type NorthBlrSlug = (typeof NORTH_BLR_SLUGS)[number];
-
-export function isNorthBlrSlug(slug: string): slug is NorthBlrSlug {
-  return (NORTH_BLR_SLUGS as readonly string[]).includes(slug);
-}
+export { isNorthBlrSlug, NORTH_BLR_SLUGS, type NorthBlrSlug };
 
 /**
  * Only halls/banquets explicitly confirmed to allow outside decorators.
