@@ -51,8 +51,8 @@ export default function HowWeWorkAndCancellation() {
           <div className="lux-container max-w-4xl">
             <h2 className="lux-heading-sm mb-4">Booking &amp; cancellation policy</h2>
             <p className="text-sm md:text-base text-lux-muted mb-3">
-              Advance to confirm your date: {policy.advancePercent}% · Cancellation notice:{' '}
-              {policy.noticeDays} days
+              Advance to confirm your date: {policy.advancePercent}%
+              {policy.noticeDays ? ` · Cancellation notice: ${policy.noticeDays} days` : ''}
             </p>
             <ul className="space-y-1.5 text-sm text-lux-muted list-disc pl-5 m-0">
               {policy.refundRules.map((rule) => (

@@ -1299,10 +1299,11 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
         'Our crew sets up within the hall slot and clears up after.',
       ],
       galleryOrder: [
+        'wedding/wedding-jp-nagar-2026-12-03-1.webp',
         'wedding/wedding-bengaluru-2026-05-24-1.webp',
         'wedding-church/wedding-church-shanti-nagar-2025-12-14-1.webp',
         'wedding/wedding-bengaluru-2026-07-26-1.webp',
-        '/work/wedding/wedding-stage-mandap-fresh-flower-decoration-bangalore.webp',
+        'wedding/wedding-jp-nagar-2026-12-03-2.webp',
         'wedding/wedding-rt-nagar-2026-01-24-2.webp',
         'wedding/wedding-bengaluru-2026-05-24-2.webp',
         'wedding-church/wedding-church-shanti-nagar-2025-12-14-2.webp',

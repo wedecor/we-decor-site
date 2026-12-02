@@ -25,6 +25,7 @@ const CATEGORY_TO_SERVICE: Record<string, string> = {
   housewarming: 'housewarming-decoration',
   'baat-pakki': 'baat-pakki-decoration',
   shukrana: 'shukrana-decoration',
+  'bridal-entry': 'bridal-entry-decoration',
 };
 
 function img(category: string, index: number, caption: string) {
@@ -3907,9 +3908,17 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         },
       ],
       gallery: [
+        img(
+          'bridal-entry',
+          0,
+          'Fresh flower phoolon ki chadar and doli canopy by We Decor in JP Nagar, Bengaluru'
+        ),
+        img(
+          'bridal-entry',
+          1,
+          'Fresh flower phoolon ki chadar and doli canopy by We Decor in RT Nagar, Bengaluru'
+        ),
         img('wedding', 1, 'Wedding stage and floral décor by We Decor in Bangalore'),
-        img('engagement', 3, 'Fresh flower arrangement by We Decor in Bangalore'),
-        img('wedding', 2, 'Floral wedding setup by We Decor in Bangalore'),
       ],
       trustSignals: ['Fresh flowers', 'Free site visit', '4.9★ · 82 Google reviews'],
       waPrefill:

@@ -1,5 +1,5 @@
 import { workForArea, workUrl } from '@/app/(site)/_data/work-images';
-import { GARLAND_START_INR } from '@/lib/content/pricing-tiers';
+import { CAR_START_INR, GARLAND_START_INR } from '@/lib/content/pricing-tiers';
 import {
   isNorthBlrSlug,
   NORTH_BLR_SLUGS,
@@ -81,19 +81,30 @@ export const GARLAND_PRICES: readonly GarlandPriceItem[] = [
     unit: 'per pair (starting)',
     sameDay: false,
   },
-  { item: 'Chonda', price: null, unit: 'per set', sameDay: false },
-  { item: 'Gajre', price: null, unit: 'per pair', sameDay: false },
-  { item: 'Kaleere', price: null, unit: 'per pair', sameDay: false },
-  { item: 'Floral Bangles', price: null, unit: 'per set', sameDay: false },
-  { item: 'Car Bouquet', price: null, unit: 'per piece', sameDay: false },
-  { item: 'Cash Bouquet', price: null, unit: 'per bouquet', sameDay: false },
-  { item: 'Chocolate Bouquet', price: null, unit: 'per bouquet', sameDay: false },
+  { item: 'Chonda', price: GARLAND_START_INR, unit: 'starting (min. order)', sameDay: false },
+  { item: 'Gajre', price: GARLAND_START_INR, unit: 'starting (min. order)', sameDay: false },
+  { item: 'Kaleere', price: GARLAND_START_INR, unit: 'starting (min. order)', sameDay: false },
+  {
+    item: 'Floral Bangles',
+    price: GARLAND_START_INR,
+    unit: 'starting (min. order)',
+    sameDay: false,
+  },
+  { item: 'Car Bouquet', price: CAR_START_INR, unit: 'starting', sameDay: false },
 ];
 
 export interface CancellationPolicy {
   advancePercent: number;
   refundRules: readonly string[];
-  noticeDays: number;
+  noticeDays?: number;
 }
 
-export const CANCELLATION_POLICY: CancellationPolicy | null = null;
+export const CANCELLATION_POLICY: CancellationPolicy | null = {
+  advancePercent: 10,
+  refundRules: [
+    '10% nominal advance to confirm your booking date (non-refundable).',
+    '40% payable one day before the event.',
+    'Remaining 50% balance payable after setup completion.',
+    'Rescheduling is available only for genuine reasons.',
+  ],
+};
