@@ -1300,6 +1300,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
       ],
       galleryOrder: [
         'wedding/wedding-jp-nagar-2026-12-03-1.webp',
+        'wedding/wedding-board-jp-nagar-2026-12-03-1.webp',
         'wedding/wedding-bengaluru-2026-05-24-1.webp',
         'wedding-church/wedding-church-shanti-nagar-2025-12-14-1.webp',
         'wedding/wedding-bengaluru-2026-07-26-1.webp',
