@@ -1,6 +1,7 @@
 export type BlogPost = {
   slug: string;
   title: string;
+  metaTitle?: string;
   description: string;
   datePublished: string;
   dateModified?: string;
@@ -17,6 +18,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'birthday-decoration-ideas-home-bangalore',
     title: 'Birthday Decoration at Home in Bangalore (From ₹3,000 · 2026)',
+    metaTitle: 'Home Birthday Decor Bangalore (From ₹3,000 · 2026)',
     description:
       'Honest tips for birthday décor at home in Bangalore — room size, balloons, cake table, society rules, and what to skip.',
     datePublished: '2026-01-15',
@@ -40,6 +42,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'haldi-ceremony-decoration-checklist',
     title: 'Haldi Decoration Checklist (From People Who Clean Up After)',
+    metaTitle: 'Haldi Decoration Checklist Bangalore (2026 Guide)',
     description:
       'A practical haldi décor checklist for Bangalore — seating, marigold backdrop, turmeric mess, rain backup, and teardown.',
     datePublished: '2026-02-10',
@@ -65,6 +68,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'wedding-decoration-budget-guide-bangalore',
     title: 'Wedding Decor Budget Bangalore (2026 Price Guide from ₹5,000)',
+    metaTitle: 'Wedding Decor Budget Bangalore (From ₹5,000 · 2026)',
     description:
       'Plain-English guide to wedding decoration costs in Bangalore — stage, flowers, labour, hidden fees, and where to spend.',
     datePublished: '2026-03-05',
@@ -90,6 +94,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'balloon-decoration-trends-2025-2026',
     title: 'Balloon Decoration in Bangalore Right Now (Not the Old Bunch-at-the-Gate)',
+    metaTitle: 'Balloon Decoration Trends in Bangalore (2026)',
     description:
       'What balloon décor looks like in Bangalore in 2025–2026 — organic garlands, chrome accents, heat, and when to skip helium.',
     datePublished: '2026-04-18',
@@ -114,6 +119,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'choose-event-venue-bangalore',
     title: 'Picking an Event Venue in Bangalore Without Regretting It',
+    metaTitle: 'How to Pick an Event Venue in Bangalore',
     description:
       'How to shortlist a wedding or party venue in Bangalore — traffic, décor rules, parking, rain backup, and what to ask before paying a deposit.',
     datePublished: '2026-05-22',
@@ -163,6 +169,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'baby-shower-seemantham-decoration-cost-bangalore',
     title: 'Seemantham & Baby Shower Decoration Cost in Bangalore (2026 Prices)',
+    metaTitle: 'Baby Shower & Seemantham Cost Bangalore (2026)',
     description:
       '2026 Seemantham, Godh Bharai & Oh Baby shower decoration cost breakdown in Bangalore — home floral backdrops, blessing chairs & hall stages from ₹5,000.',
     datePublished: '2026-07-08',
@@ -185,6 +192,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'engagement-ring-ceremony-decoration-cost-bangalore',
     title: 'Engagement Stage Decoration Price in Bangalore (2026 Cost Breakdown)',
+    metaTitle: 'Engagement Stage Cost in Bangalore (2026 Guide)',
     description:
       'Compare 2026 engagement & ring ceremony stage decoration prices in Bangalore — home arches (from ₹5,000), clubhouse backdrops & banquet floral stages.',
     datePublished: '2026-08-19',
@@ -208,6 +216,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'bridal-room-first-night-car-decoration-cost-bangalore',
     title: 'First Night Room & Wedding Car Decoration Cost in Bangalore (From ₹2,500)',
+    metaTitle: 'Room & Wedding Car Decor Cost Bangalore (₹2,500+)',
     description:
       'Transparent prices for wedding car floral decoration (from ₹2,500) and bridal first-night bedroom setup (from ₹5,000) across Bangalore.',
     datePublished: '2026-09-14',
@@ -231,6 +240,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'home-decoration-ideas-bangalore-haldi-engagement-birthday',
     title: 'Home Decoration in Bangalore: Haldi, Engagement & Birthday Guide',
+    metaTitle: 'Home Decoration Guide Bangalore: Haldi & Birthdays',
     description:
       'Planning home decoration in Bangalore for haldi, engagement, birthdays and baby showers — apartment space, society lift rules, home setup planning, costs from ₹3,000.',
     datePublished: '2026-03-01',
@@ -254,6 +264,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'nikah-walima-shukrana-decoration-cost-bangalore',
     title: 'Nikah, Walima & Shukrana Decoration Cost in Bangalore (2026 Guide)',
+    metaTitle: 'Nikah & Walima Decor Cost Bangalore (2026 Guide)',
     description:
       '2026 cost guide for Nikah, Walima & Shukrana decoration in Bangalore — Aqd signing tables, parda / separate seating, banquet stages & home setups from ₹5,000.',
     datePublished: '2026-11-13',
@@ -278,6 +289,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'naming-ceremony-roka-decoration-cost-bangalore',
     title: 'Naming Ceremony & Roka Decoration Cost in Bangalore (From ₹5,000)',
+    metaTitle: 'Naming Ceremony & Roka Cost Bangalore (₹5,000+)',
     description:
       'Honest 2026 pricing guide for Namakarana cradle decor, Godh Bharai, Roka, and Baat Pakki home setups in Bangalore with fresh flowers and backdrops from ₹5,000.',
     datePublished: '2026-11-13',
@@ -302,6 +314,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'half-saree-function-decoration-bangalore',
     title: 'Half Saree Function Decoration in Bangalore (From ₹5,000)',
+    metaTitle: 'Half Saree Decoration Bangalore (From ₹5,000)',
     description:
       'Practical guide to Half Saree & Langa Voni ceremony decor in Bangalore — marigold & jasmine backdrops, seating, lighting, and home setups from ₹5,000.',
     datePublished: '2026-11-28',
@@ -322,6 +335,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'bridal-entry-doli-varmala-garlands-bangalore',
     title: 'Bridal Entry, Doli & Varmala Garlands Guide (Bangalore 2026)',
+    metaTitle: 'Bridal Entry, Doli & Garlands Guide (Bangalore)',
     description:
       'Plan a floral phoolon ki chadar bridal entry, doli styling, and fresh varmala or welcome garlands in Bangalore — timings, flower choices, and booking tips.',
     datePublished: '2026-11-28',
@@ -342,6 +356,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'housewarming-griha-pravesh-reception-decor-bangalore',
     title: 'Griha Pravesh & Reception Stage Decor in Bangalore (From ₹5,000)',
+    metaTitle: 'Griha Pravesh & Reception Decor Bangalore (₹5,000+)',
     description:
       'Practical Bangalore guide to early-morning Griha Pravesh flower torans, puja backdrops, and evening wedding reception stage decoration from ₹5,000.',
     datePublished: '2026-11-28',

@@ -59,7 +59,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   return pageMetadata({
     path: `/blog/${slug}`,
-    title: post.title,
+    title: post.metaTitle ?? post.title,
     description: post.description,
     ogImage: post.featuredImage,
   });

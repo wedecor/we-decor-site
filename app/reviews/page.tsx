@@ -10,7 +10,7 @@ import { buildReviewsPageGraph, withBreadcrumb } from '@/lib/schema';
 
 export const metadata: Metadata = pageMetadata({
   path: '/reviews',
-  title: `Customer Reviews — ${GOOGLE_RATING}★ Rated Event Decorators in Bangalore`,
+  title: `Customer Reviews — ${GOOGLE_RATING}★ Event Decorators Bangalore`,
   description: `Read ${GOOGLE_REVIEW_COUNT}+ verified customer reviews (${GOOGLE_RATING}★ rating) for We Decor Bangalore across birthday, haldi, wedding stage & balloon decoration setups.`,
   ogImage: '/og-banner.jpg',
 });

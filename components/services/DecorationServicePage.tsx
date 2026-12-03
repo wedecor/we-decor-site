@@ -19,6 +19,7 @@ import RoomNikahSection from '@/components/services/RoomNikahSection';
 import GarlandPriceSection from '@/components/services/GarlandPriceSection';
 import HowWeWorkAndCancellation from '@/components/services/HowWeWorkAndCancellation';
 import HaldiPackagesSection from '@/components/services/HaldiPackagesSection';
+import ServiceReviewProof from '@/components/services/ServiceReviewProof';
 import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT, REPLY_PROMISE } from '@/lib/local-seo/constants';
 
 const GOOGLE_MAPS_REVIEWS_URL = 'https://www.google.com/maps?cid=13638941846970428801';
@@ -357,6 +358,8 @@ export default function DecorationServicePage({ config }: Props) {
             </div>
           </div>
         </section>
+
+        <ServiceReviewProof slug={config.slug} />
 
         {/* 8. Final CTA + 3-4 related services */}
         <section className="lux-section bg-lux-bg" id="contact">
@@ -1004,6 +1007,8 @@ export default function DecorationServicePage({ config }: Props) {
         showLocalities={!isLongForm}
         pageKey={`service-${config.slug}`}
       />
+
+      <ServiceReviewProof slug={config.slug} />
 
       {/* Contact / CTA */}
       <section className="lux-section bg-lux-bg" id="contact">

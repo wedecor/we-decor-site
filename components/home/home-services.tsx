@@ -50,27 +50,14 @@ const services = [
 ] as const;
 
 const additionalServiceLinks = [
-  { label: 'Corporate Event Decor', href: '/services/corporate-decoration' },
-  { label: 'Bridal & Surprise Room Decor', href: '/services/room-decoration' },
-  { label: 'Balloon Decoration (From ₹3,000)', href: '/services/balloon-decoration' },
-  { label: 'Fresh Flower Decoration', href: '/services/floral-decoration' },
-  { label: 'Wedding Reception Stage', href: '/services/reception-decoration' },
   { label: 'Nikah Ceremony Decor', href: '/services/nikah-decoration' },
   { label: 'Walima / Valima Stages', href: '/services/valima-decoration' },
-  { label: 'Baat Pakki, Roka & Mangni Decor', href: '/services/baat-pakki-decoration' },
-  { label: 'Naming Ceremony & Cradle', href: '/services/naming-ceremony-decoration' },
-  { label: 'Mehndi Ceremony Decor', href: '/services/mehndi-decoration' },
-  { label: 'Bridal Shower & Bride-to-Be', href: '/services/bridal-shower-decoration' },
-  { label: 'Housewarming & Griha Pravesh', href: '/services/housewarming-decoration' },
-  { label: 'Anniversary Setups', href: '/services/anniversary-decoration' },
-  { label: 'Romantic Proposals', href: '/services/proposal-decoration' },
-  { label: 'Home Celebrations', href: '/services/home-decoration' },
-  { label: 'Terrace & Rooftop Decor', href: '/services/terrace-decoration' },
-  { label: 'Cabana Tent & Balloon Setup', href: '/services/tent-balloon-setup' },
-  { label: 'Shukrana Home Setups', href: '/services/shukrana-decoration' },
-  { label: 'Half Saree Function Decor', href: '/services/half-saree-decoration' },
+  { label: 'Wedding Reception Stage', href: '/services/reception-decoration' },
+  { label: 'Baat Pakki & Roka Decor', href: '/services/baat-pakki-decoration' },
   { label: 'Bridal Entry & Doli Decor', href: '/services/bridal-entry-decoration' },
-  { label: 'Flower Garlands & Bouquets', href: '/services/flower-garlands-bouquets' },
+  { label: 'Flower Garlands & Gajre', href: '/services/flower-garlands-bouquets' },
+  { label: 'Bridal & Surprise Room Decor', href: '/services/room-decoration' },
+  { label: 'Home Celebrations', href: '/services/home-decoration' },
 ] as const;
 
 export default function HomeServices() {
@@ -79,11 +66,11 @@ export default function HomeServices() {
       <div className="lux-container">
         <FadeIn>
           <div className="text-center max-w-2xl mx-auto mb-16 md:mb-20">
-            <p className="lux-eyebrow mb-3">Our craft</p>
+            <p className="lux-eyebrow mb-3">Our services</p>
             <h2 className="lux-heading">Signature celebrations</h2>
             <p className="lux-body mt-5">
-              Image-led experiences across Bengaluru — each setup designed for atmosphere,
-              photography, and effortless hosting.
+              Custom floral and balloon setups for Bangalore homes, apartments, and banquet halls —
+              sized to your space and budget.
             </p>
           </div>
         </FadeIn>

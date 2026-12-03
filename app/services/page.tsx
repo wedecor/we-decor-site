@@ -93,6 +93,7 @@ const moreDecorations = [
   { href: '/services/half-saree-decoration', label: 'Half Saree Function Decorations' },
   { href: '/services/bridal-entry-decoration', label: 'Bridal Entry & Doli Decorations' },
   { href: '/services/flower-garlands-bouquets', label: 'Flower Garlands & Bouquets' },
+  { href: '/services/decoration', label: 'Stage & Backdrop Decoration' },
 ] as const;
 
 /** Services we coordinate through trusted Bangalore partners */

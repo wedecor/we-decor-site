@@ -38,3 +38,5 @@ function formatFoundingMonthYear(foundingDate: string): string {
 
 export const FOUNDED_DATE_TEXT = formatFoundingMonthYear(NAP.foundingDate);
 export const FOUNDED_LABEL = `In business since ${FOUNDED_DATE_TEXT}`;
+/** Owner-confirmed (3 Dec 2026). */
+export const EVENTS_DECORATED = '500+';

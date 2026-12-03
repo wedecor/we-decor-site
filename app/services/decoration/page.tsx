@@ -9,7 +9,7 @@ export const metadata: Metadata = pageMetadata({
   path: '/services/decoration',
   title: 'Stage & Event Decoration in Bangalore — From ₹1,500',
   description:
-    'Custom stage decoration, floral & balloon backdrops in Bangalore — birthdays from ₹3,000, haldi & wedding stages from ₹5,000. 4.9★ (82 Google reviews).',
+    'Custom stage decoration, floral & balloon backdrops in Bangalore — birthdays from ₹3,000, haldi & wedding stages from ₹5,000. 4.9★ (83 Google reviews).',
   ogImage: '/services/engagement.webp',
 });
 
@@ -88,7 +88,7 @@ export default function DecorationPage() {
         highlightTitle: 'Engineered for photography & venue rules',
         highlightBody:
           'Every backdrop is proportioned around your ceiling height, sofa or stage width, and ambient light. We pair matte fabrics and fresh KR Market blooms with warm 3200K portrait lighting so photographs never wash out under camera flash.',
-        highlightNote: '4.9★ · 82 Google reviews · Free site visit anywhere in Bangalore.',
+        highlightNote: '4.9★ · 83 Google reviews · Free site visit anywhere in Bangalore.',
         sections: [
           {
             heading: 'Mandap, Choultry & Banquet Stage Architecture',

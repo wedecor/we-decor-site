@@ -299,7 +299,7 @@ export default async function LocationPage({ params }: LocationPageProps) {
               </TrackedWhatsAppLink>
             </div>
             <p className="mt-6 text-xs md:text-sm text-lux-muted">
-              <span className="text-lux-gold font-medium">4.9★ (82 Google reviews)</span> · Car
+              <span className="text-lux-gold font-medium">4.9★ (83 Google reviews)</span> · Car
               decor from ₹2,500 · Birthday from ₹3,000 · Floral &amp; stage from ₹5,000 · Free site
               visit in {area.name}
             </p>

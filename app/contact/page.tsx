@@ -24,7 +24,7 @@ const ContactFormClient = nextDynamic(() => import('@/components/contact/Contact
 
 export const metadata: Metadata = pageMetadata({
   path: '/contact',
-  title: `Contact Event Decorators in Bangalore — Call ${CONTACT.primary.display}`,
+  title: 'Contact Event Decorators Bangalore — Free Quote',
   description: `Call or WhatsApp ${CONTACT.primary.display} for event decoration in Bangalore. Birthday & balloon setups from ₹3,000, haldi & wedding decor from ₹5,000. Free site visit.`,
 });
 
@@ -70,7 +70,7 @@ export default async function ContactPage() {
               {formatPostalAddressText()}
             </address>
             <p className="mt-3 text-xs md:text-sm text-lux-muted">
-              <span className="text-lux-gold font-medium">4.9★ (82 Google reviews)</span> · Open 24
+              <span className="text-lux-gold font-medium">4.9★ (83 Google reviews)</span> · Open 24
               hours · Free site visit across Bengaluru
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-4">

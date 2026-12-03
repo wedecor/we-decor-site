@@ -19,7 +19,7 @@ import {
 
 export const metadata: Metadata = pageMetadata({
   path: '/pricing',
-  title: 'Decoration Packages & Prices in Bangalore — From ₹2,500',
+  title: 'Decoration Prices in Bangalore — From ₹1,500',
   description:
     'Starting prices for wedding, engagement, haldi, baby shower, birthday & car decoration in Bangalore. Car from ₹2,500, birthday from ₹3,000, events from ₹5,000.',
 });
@@ -52,7 +52,7 @@ export default function PricingPage() {
         description="Transparent starting prices. Free site visit. Serving all of Bangalore."
       >
         <p className="mt-4 text-xs md:text-sm text-lux-muted">
-          <span className="text-lux-gold font-medium">4.9★ (82 Google reviews)</span> · Open 24
+          <span className="text-lux-gold font-medium">4.9★ (83 Google reviews)</span> · Open 24
           hours · Free site visit across all 50+ Bengaluru neighbourhoods
         </p>
         <div className="mt-8 flex flex-col sm:flex-row gap-4">

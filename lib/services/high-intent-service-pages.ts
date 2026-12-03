@@ -44,7 +44,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       slug: 'nikah-decoration',
       title: 'Nikah Decoration in Bangalore — From ₹5,000',
       description:
-        'Nikah ceremony decoration in Bangalore from ₹5,000. Floral stages, Aqd signing tables, parda partitions and home or hall setups. 4.9★ (82 Google reviews).',
+        'Nikah ceremony decoration in Bangalore from ₹5,000. Floral stages, Aqd signing tables, parda partitions and home or hall setups. 4.9★ (83 Google reviews).',
       serviceType: 'Nikah decoration',
       ogImage: HERO_IMAGES.arch,
       relatedHrefs: [
@@ -61,7 +61,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       storyParagraphs: [],
       highlights: [],
       gallery: [],
-      trustSignals: ['From ₹5,000', '4.9★ · 82 Google reviews'],
+      trustSignals: ['From ₹5,000', '4.9★ · 83 Google reviews'],
       waPrefill:
         "Hi We Decor! I'm planning a Nikah in Bangalore. Date: _____. Locality: _____. Venue type: _____.",
       compact: {
@@ -225,7 +225,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       },
       title: 'Balloon Decoration in Bangalore — From ₹3,000',
       description:
-        'Balloon decoration in Bangalore from ₹3,000 — organic arches, ring backdrops & home or clubhouse party setups. 4.9★ (82 Google reviews). Free quote.',
+        'Balloon decoration in Bangalore from ₹3,000 — organic arches, ring backdrops & home or clubhouse party setups. 4.9★ (83 Google reviews). Free quote.',
       serviceType: 'Balloon decoration',
       ogImage: SERVICE_IMAGES.tentBalloon,
       eyebrow: 'Balloon styling · Bangalore',
@@ -491,7 +491,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       slug: 'baby-shower-decoration',
       title: 'Baby Shower Decoration in Bangalore — From ₹5,000',
       description:
-        'Baby shower and Seemantham decoration in Bangalore from ₹5,000. Fresh floral stages, balloon backdrops and home setups. 4.9★ (82 Google reviews). Free quote.',
+        'Baby shower and Seemantham decoration in Bangalore from ₹5,000. Fresh floral stages, balloon backdrops and home setups. 4.9★ (83 Google reviews). Free quote.',
       serviceType: 'Baby shower decoration',
       ogImage: HERO_IMAGES.engagement,
       relatedHrefs: [
@@ -508,7 +508,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       storyParagraphs: [],
       highlights: [],
       gallery: [],
-      trustSignals: ['From ₹5,000', '4.9★ · 82 Google reviews'],
+      trustSignals: ['From ₹5,000', '4.9★ · 83 Google reviews'],
       waPrefill:
         "Hi We Decor! I'm planning a baby shower / Seemantham in Bangalore. Date: _____. Locality: _____.",
       compact: {
@@ -1239,7 +1239,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       slug: 'home-decoration',
       title: 'Home Decoration in Bangalore — From ₹3,000',
       description:
-        'Home event decoration in Bangalore from ₹3,000. Living-room backdrops, terrace lighting and family celebration setups. 4.9★ (82 Google reviews). Free quote.',
+        'Home event decoration in Bangalore from ₹3,000. Living-room backdrops, terrace lighting and family celebration setups. 4.9★ (83 Google reviews). Free quote.',
       serviceType: 'Home decoration',
       ogImage: HERO_IMAGES.proposal,
       relatedHrefs: [
@@ -1256,7 +1256,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       storyParagraphs: [],
       highlights: [],
       gallery: [],
-      trustSignals: ['From ₹3,000', '4.9★ · 82 Google reviews'],
+      trustSignals: ['From ₹3,000', '4.9★ · 83 Google reviews'],
       waPrefill:
         "Hi We Decor! I'm planning a celebration at home in Bangalore. Occasion: _____. Date: _____. Locality: _____.",
       compact: {
@@ -1401,7 +1401,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       },
       title: 'Flower Decoration in Bangalore — From ₹5,000',
       description:
-        'Fresh flower decoration in Bangalore from ₹5,000 — marigold, jasmine & rose backdrops for weddings, haldi, poojas & stages. 4.9★ (82 reviews).',
+        'Fresh flower decoration in Bangalore from ₹5,000 — marigold, jasmine & rose backdrops for weddings, haldi, poojas & stages. 4.9★ (83 reviews).',
       serviceType: 'Floral decoration',
       ogImage: SERVICE_IMAGES.haldi,
       eyebrow: 'Fresh flowers · Bangalore',
@@ -1700,7 +1700,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
           '/work/proposal/romantic-terrace-proposal-cabana-bangalore.webp',
         ],
       },
-      title: 'Terrace & Rooftop Decoration in Bangalore — From ₹5,000',
+      title: 'Terrace & Rooftop Decor Bangalore — From ₹5,000',
       description:
         'Terrace and rooftop decoration in Bangalore from ₹5,000 — fairy-lit canopies, haldi setups, birthday parties & romantic proposals. 4.9★ rated.',
       serviceType: 'Terrace decoration',
@@ -1994,7 +1994,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       },
       title: 'Wedding Car Decoration in Bangalore — From ₹2,500',
       description:
-        'Wedding car decoration in Bangalore from ₹2,500, decorated using paint-safe tape. Fresh rose bonnets, ribbons & vidai car styling. 4.9★ (82 Google reviews).',
+        'Wedding car decoration in Bangalore from ₹2,500, decorated using paint-safe tape. Fresh rose bonnets, ribbons & vidai car styling. 4.9★ (83 Google reviews).',
       serviceType: 'Car decoration',
       ogImage: '/work/car/wedding-car-floral-decoration-bangalore.webp',
       eyebrow: 'Wedding car styling · Bangalore',
@@ -2261,9 +2261,9 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
 
     'naming-ceremony-decoration': {
       slug: 'naming-ceremony-decoration',
-      title: 'Naming Ceremony Decoration Bangalore — Cradle Decor ₹5,000',
+      title: 'Naming Ceremony & Cradle Decor Bangalore — ₹5,000+',
       description:
-        'Naming ceremony (Namakarana) decoration in Bangalore from ₹5,000. Floral cradle decor, traditional backdrops & home setups. 4.9★ (82 Google reviews).',
+        'Naming ceremony (Namakarana) decoration in Bangalore from ₹5,000. Floral cradle decor, traditional backdrops & home setups. 4.9★ (83 Google reviews).',
       serviceType: 'Naming ceremony decoration',
       ogImage: HERO_IMAGES.haldi,
       relatedHrefs: [
@@ -2280,7 +2280,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       storyParagraphs: [],
       highlights: [],
       gallery: [],
-      trustSignals: ['From ₹5,000', '4.9★ · 82 Google reviews'],
+      trustSignals: ['From ₹5,000', '4.9★ · 83 Google reviews'],
       waPrefill:
         "Hi We Decor! I'm planning a Naming Ceremony (Namakarana) in Bangalore. Date: _____. Locality: _____.",
       compact: {
@@ -2424,9 +2424,9 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
           'reception/reception-nagarbhavi-2025-10-02-3.webp',
         ],
       },
-      title: 'Reception Stage Decoration in Bangalore — From ₹5,000',
+      title: 'Reception Stage Decor in Bangalore — From ₹5,000',
       description:
-        'Wedding reception stage decoration in Bangalore from ₹5,000. Couple stages, floral frames, chandeliers and entrance arches. 4.9★ (82 Google reviews).',
+        'Wedding reception stage decoration in Bangalore from ₹5,000. Couple stages, floral frames, chandeliers and entrance arches. 4.9★ (83 Google reviews).',
       serviceType: 'Wedding reception decoration',
       ogImage: SERVICE_IMAGES.engagement,
       eyebrow: 'Wedding reception · Bangalore',
@@ -2473,7 +2473,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       trustSignals: [
         'Free hall site visit',
         'Photogenic evening lighting',
-        '4.9★ · 82 Google reviews',
+        '4.9★ · 83 Google reviews',
       ],
       waPrefill:
         'Hi We Decor! I need Wedding Reception stage decoration in Bangalore. Date: _____. Venue/Hall: _____. Guest count: _____.',
@@ -2691,7 +2691,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       slug: 'valima-decoration',
       title: 'Walima / Valima Reception Decoration in Bangalore',
       description:
-        'Walima and Valima reception stage decoration in Bangalore from ₹5,000. Floral arches, couple diwans and warm lighting. 4.9★ (82 Google reviews).',
+        'Walima and Valima reception stage decoration in Bangalore from ₹5,000. Floral arches, couple diwans and warm lighting. 4.9★ (83 Google reviews).',
       serviceType: 'Valima decoration',
       ogImage: HERO_IMAGES.banquet,
       relatedHrefs: [
@@ -2708,7 +2708,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       storyParagraphs: [],
       highlights: [],
       gallery: [],
-      trustSignals: ['From ₹5,000', '4.9★ · 82 Google reviews'],
+      trustSignals: ['From ₹5,000', '4.9★ · 83 Google reviews'],
       waPrefill:
         "Hi We Decor! I'm planning a Walima reception in Bangalore. Date: _____. Hall: _____. Stage size: _____.",
       compact: {
@@ -2920,7 +2920,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       trustSignals: [
         'From ₹5,000 packages',
         'Apartment & terrace ready',
-        '4.9★ · 82 Google reviews',
+        '4.9★ · 83 Google reviews',
       ],
       waPrefill:
         'Hi We Decor! I need Mehndi decoration in Bangalore. Date: _____. Area: _____. Home, Terrace, or Hall: _____.',
@@ -3151,7 +3151,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         img('bridal-shower', 1, 'Bridal shower room and floral arch setup in Bengaluru'),
         img('room decor', 0, 'Surprise bridal bedroom decoration with balloons and lights'),
       ],
-      trustSignals: ['Hotel & home safe', '60–90 min surprise setup', '4.9★ · 82 Google reviews'],
+      trustSignals: ['Hotel & home safe', '60–90 min surprise setup', '4.9★ · 83 Google reviews'],
       waPrefill:
         'Hi We Decor! I need Bridal Shower / Bride-to-Be decoration in Bangalore. Date: _____. Area/Hotel: _____. Theme/Colours: _____.',
       whyChooseUsEyebrow: 'Why bridesmaids book We Decor',
@@ -3365,7 +3365,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         img('wedding', 0, 'Fresh jasmine and rose floral garlands for home ceremony entrances'),
         img('haldi', 1, 'Traditional brass urli and fresh flower styling for housewarming pujas'),
       ],
-      trustSignals: ['Dawn muhurat slots', 'Fresh-paint safe', '4.9★ · 82 Google reviews'],
+      trustSignals: ['Dawn muhurat slots', 'Fresh-paint safe', '4.9★ · 83 Google reviews'],
       waPrefill:
         'Hi We Decor! I need Housewarming / Griha Pravesh flower decoration in Bangalore. Date: _____. Area: _____. Flat or Villa: _____.',
       whyChooseUsEyebrow: 'Why new homeowners trust We Decor',
@@ -3515,9 +3515,9 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
 
     'baat-pakki-decoration': {
       slug: 'baat-pakki-decoration',
-      title: 'Baat Pakki, Roka & Mangni Decoration in Bangalore',
+      title: 'Baat Pakki & Roka Decor Bangalore — From ₹5,000',
       description:
-        'Baat Pakki, Roka and Mangni ceremony decoration in Bangalore from ₹5,000. Home floral backdrops, seating and warm lighting. 4.9★ (82 Google reviews).',
+        'Baat Pakki & Roka decor at home in Bangalore from ₹5,000 — floral backdrop, sofa framing & shagun table. 4.9★ (83 Google reviews). Free site visit.',
       serviceType: 'Baat Pakki decoration',
       ogImage: HERO_IMAGES.engagement,
       relatedHrefs: [
@@ -3534,7 +3534,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       storyParagraphs: [],
       highlights: [],
       gallery: [],
-      trustSignals: ['From ₹5,000', '4.9★ · 82 Google reviews'],
+      trustSignals: ['From ₹5,000', '4.9★ · 83 Google reviews'],
       waPrefill:
         "Hi We Decor! I'm planning a Baat Pakki / Roka at home in Bangalore. Date: _____. Locality: _____.",
       compact: {
@@ -3630,7 +3630,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       slug: 'shukrana-decoration',
       title: 'Shukrana Decoration in Bangalore — From ₹5,000',
       description:
-        'Shukrana decoration in Bangalore from ₹5,000. Home prayer backdrops with fresh roses, jasmine and soft fabric drapes. 4.9★ (82 Google reviews). Free quote.',
+        'Shukrana decoration in Bangalore from ₹5,000. Home prayer backdrops with fresh roses, jasmine and soft fabric drapes. 4.9★ (83 Google reviews). Free quote.',
       serviceType: 'Shukrana decoration',
       ogImage: HERO_IMAGES.engagement,
       relatedHrefs: [
@@ -3647,7 +3647,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
       storyParagraphs: [],
       highlights: [],
       gallery: [],
-      trustSignals: ['From ₹5,000', '4.9★ · 82 Google reviews'],
+      trustSignals: ['From ₹5,000', '4.9★ · 83 Google reviews'],
       waPrefill:
         "Hi We Decor! I'm planning a Shukrana prayer gathering at home in Bangalore. Date: _____. Locality: _____.",
       compact: {
@@ -3768,7 +3768,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
           'We set up before the function and clear up after.',
         ],
       },
-      title: 'Half Saree Function Decoration in Bangalore — From ₹5,000',
+      title: 'Half Saree Function Decor Bangalore — From ₹5,000',
       description:
         'Half saree (langa voni) function decoration in Bangalore — fresh floral backdrops, seating and entrance for homes and halls. 4.9★ rated. Free site visit.',
       serviceType: 'Half saree function decoration',
@@ -3806,7 +3806,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         img('engagement', 2, 'Floral stage and seating by We Decor in Bangalore'),
         img('haldi', 4, 'Traditional floral setup at a Bangalore home by We Decor'),
       ],
-      trustSignals: ['Fresh flowers', 'Free site visit', '4.9★ · 82 Google reviews'],
+      trustSignals: ['Fresh flowers', 'Free site visit', '4.9★ · 83 Google reviews'],
       waPrefill:
         'Hi We Decor! I need half saree function decoration in Bangalore. Date: _____. Area: _____.',
       idealOccasions: [
@@ -3920,7 +3920,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         ),
         img('wedding', 1, 'Wedding stage and floral décor by We Decor in Bangalore'),
       ],
-      trustSignals: ['Fresh flowers', 'Free site visit', '4.9★ · 82 Google reviews'],
+      trustSignals: ['Fresh flowers', 'Free site visit', '4.9★ · 83 Google reviews'],
       waPrefill:
         'Hi We Decor! I need bridal entry / doli decoration in Bangalore. Date: _____. Venue: _____.',
       idealOccasions: [
@@ -3981,7 +3981,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
           'We deliver fresh on the day.',
         ],
       },
-      title: 'Wedding Garlands & Bouquets in Bangalore — Varmala & Haar',
+      title: 'Wedding Garlands & Gajre Bangalore — From ₹1,500',
       description:
         'Fresh flower garlands and bouquets in Bangalore — wedding varmala, welcome haar, car flowers and bouquets for functions. Made to order. 4.9★ rated.',
       serviceType: 'Flower garlands and bouquets',
@@ -4019,7 +4019,7 @@ export const HIGH_INTENT_SERVICE_PAGES: Record<HighIntentServiceSlug, Decoration
         img('haldi', 6, 'Marigold and jasmine floral work by We Decor in Bangalore'),
         img('wedding', 3, 'Floral wedding décor by We Decor in Bangalore'),
       ],
-      trustSignals: ['Made to order', 'Fresh flowers', '4.9★ · 82 Google reviews'],
+      trustSignals: ['Made to order', 'Fresh flowers', '4.9★ · 83 Google reviews'],
       waPrefill:
         'Hi We Decor! I need flower garlands / bouquets in Bangalore. Quantity: _____. Date: _____.',
       idealOccasions: [

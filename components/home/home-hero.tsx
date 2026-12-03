@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { HERO_IMAGES } from '@/lib/images';
 import { CONTACT } from '@/lib/contact';
+import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/local-seo/constants';
 import TrackedWhatsAppLink from '@/components/analytics/TrackedWhatsAppLink';
 
 const HERO_ALT =
@@ -55,16 +56,16 @@ export default function HomeHero() {
       <div className="absolute inset-0 z-[1] lux-hero-scrim pointer-events-none" aria-hidden />
 
       <div className="lux-hero-content">
-        <p className="lux-eyebrow mb-5 md:mb-6">Bengaluru · Celebrations reimagined</p>
+        <p className="lux-eyebrow mb-5 md:mb-6">Bengaluru · Free site visit across Bangalore</p>
         <h1
           className="font-display font-light text-lux-ivory max-w-2xl leading-[1.18] tracking-tight"
           style={{ fontSize: 'clamp(2.125rem, 4.5vw, 3.65rem)' }}
         >
-          Premium Event Decorations in Bangalore — for Weddings, Birthdays, Haldi &amp; Engagements
+          Event &amp; Flower Decorators in Bangalore — Home Haldi, Nikah, Weddings &amp; Birthdays
         </h1>
         <p className="mt-7 md:mt-8 max-w-md text-[0.9375rem] md:text-base font-light leading-[1.85] text-lux-ivory">
-          We design and style every occasion across Bengaluru, from home celebrations to grand
-          venues — trusted by families for thoughtful, calm execution.
+          Published prices from ₹1,500, free site visits across Bangalore, clear 10% booking terms,
+          and {GOOGLE_RATING.toFixed(1)}★ across {GOOGLE_REVIEW_COUNT} Google reviews.
         </p>
         <div className="mt-7 md:mt-12 flex flex-col sm:flex-row sm:flex-wrap gap-4">
           <Link href="/contact" className="lux-btn-primary">

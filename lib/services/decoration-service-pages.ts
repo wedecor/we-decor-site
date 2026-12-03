@@ -189,7 +189,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
   'haldi-decoration': {
     slug: 'haldi-decoration',
     title: `Haldi Decoration in Bangalore — From ₹${FLORAL_START_INR.toLocaleString('en-IN')}`,
-    description: `Haldi decoration in Bangalore from ₹${FLORAL_START_INR.toLocaleString('en-IN')}. Marigold backdrops, brass urlis and home or terrace setups across Bengaluru. 4.9★ (82 Google reviews). Free quote.`,
+    description: `Haldi decoration in Bangalore from ₹${FLORAL_START_INR.toLocaleString('en-IN')}. Marigold backdrops, brass urlis and home or terrace setups across Bengaluru. 4.9★ (83 Google reviews). Free quote.`,
     serviceType: 'Haldi decoration',
     ogImage: SERVICE_IMAGES.haldi,
     coreServiceId: 'haldi-decoration',
@@ -207,7 +207,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
     storyParagraphs: [],
     highlights: [],
     gallery: [],
-    trustSignals: ['From ₹5,000', '4.9★ · 82 Google reviews'],
+    trustSignals: ['From ₹5,000', '4.9★ · 83 Google reviews'],
     waPrefill:
       "Hi We Decor! I'm looking for Haldi decoration in Bangalore. Date: _____. Locality: _____. Venue type: _____.",
     compact: {
@@ -309,7 +309,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
     slug: 'engagement-decoration',
     title: 'Engagement Decoration in Bangalore — From ₹5,000',
     description:
-      'Engagement and ring ceremony decoration in Bangalore from ₹5,000. Fresh floral stages, couple seating and hall setups. 4.9★ (82 Google reviews). Free quote.',
+      'Engagement and ring ceremony decoration in Bangalore from ₹5,000. Fresh floral stages, couple seating and hall setups. 4.9★ (83 Google reviews). Free quote.',
     serviceType: 'Engagement decoration',
     ogImage: SERVICE_IMAGES.engagement,
     relatedHrefs: [
@@ -326,7 +326,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
     storyParagraphs: [],
     highlights: [],
     gallery: [],
-    trustSignals: ['From ₹5,000', '4.9★ · 82 Google reviews'],
+    trustSignals: ['From ₹5,000', '4.9★ · 83 Google reviews'],
     waPrefill:
       "Hi We Decor! I'm planning an engagement in Bangalore. Date: _____. Locality: _____. Venue type: _____.",
     compact: {
@@ -494,9 +494,9 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
         'corporate/corporate-koramangala-2025-10-13-3.webp',
       ],
     },
-    title: 'Corporate Event Decoration in Bangalore — From ₹5,000',
+    title: 'Corporate Event Decor Bangalore — From ₹5,000',
     description:
-      'Corporate and office event decoration in Bangalore from ₹5,000. Stage backdrops, entrance arches and festive office décor. 4.9★ (82 Google reviews). Free quote.',
+      'Corporate and office event decoration in Bangalore from ₹5,000. Stage backdrops, entrance arches and festive office décor. 4.9★ (83 Google reviews). Free quote.',
     serviceType: 'Corporate event decoration',
     ogImage: SERVICE_IMAGES.corporate,
     eyebrow: 'Corporate events · Bangalore',
@@ -749,7 +749,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
         'We set up before your guests arrive and clear up after.',
       ],
     },
-    title: 'Cabana Tent & Balloon Decoration in Bangalore — From ₹5,000',
+    title: 'Cabana Tent & Balloon Decor Bangalore — From ₹5,000',
     description:
       'Cabana tent and balloon decoration in Bangalore from ₹5,000 — fairy-lit canopies, outdoor arches & romantic surprise setups at home or terraces. 4.9★ rated.',
     serviceType: 'Balloon decoration',
@@ -1310,9 +1310,9 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
         'wedding/wedding-bengaluru-2026-07-26-2.webp',
       ],
     },
-    title: 'Wedding Decoration in Bangalore — From ₹5,000',
+    title: 'Wedding & Mandap Decor Bangalore — From ₹5,000',
     description:
-      'Wedding decoration in Bangalore from ₹5,000. Couple stages, floral mandaps, entrance arches and aisle flowers for halls and lawns. 4.9★ (82 Google reviews).',
+      'Wedding stage, fresh floral mandaps & entrance arches in Bangalore from ₹5,000. Free site visit, 10% advance. 4.9★ (83 Google reviews).',
     serviceType: 'Wedding decoration',
     ogImage: '/work/wedding/wedding-reception-floral-backdrop-bangalore.webp',
     coreServiceId: 'wedding-decoration',
@@ -1794,9 +1794,9 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
         'birthday/birthday-hebbal-2025-06-28-1.webp',
       ],
     },
-    title: 'Birthday Decoration in Bangalore — From ₹3,000',
+    title: 'Birthday Decoration Bangalore — From ₹3,000',
     description:
-      'Birthday decoration at home and venues in Bangalore from ₹3,000 — balloon arches, living room backdrops, kids themes & adult surprises. 4.9★ rated.',
+      'Birthday decoration at home & clubhouses in Bangalore from ₹3,000 — balloon arches, cake tables & custom themes. Free visit. 4.9★ (83 Google reviews).',
     serviceType: 'Birthday decoration',
     ogImage: BIRTHDAY_HERO_IMAGE,
     coreServiceId: 'birthday-decoration',
@@ -2028,7 +2028,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
   },
   'haldi-backdrop-decor': {
     slug: 'haldi-backdrop-decor',
-    title: 'Haldi Backdrop and Photo Zone Decoration Bangalore — From ₹5,000',
+    title: 'Haldi Backdrop Decor Bangalore — From ₹5,000',
     description:
       'Haldi backdrop decoration in Bangalore from ₹5,000 — marigold photo zones, morning installation planning, and post-ceremony removal.',
     serviceType: 'Haldi decoration',

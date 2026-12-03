@@ -21,7 +21,7 @@ import SiteBreadcrumbs, { siteBreadcrumbsToSchemaItems } from '@/components/seo/
  */
 export const metadata: Metadata = pageMetadata({
   path: '/locations',
-  title: 'Event Decorators Near You in Bangalore — 50+ Areas from ₹3,000',
+  title: 'Event Decorators Near You in Bangalore (50+ Areas)',
   description: `Birthday, wedding, haldi & engagement décor across 50+ Bengaluru areas — Whitefield, Koramangala, Indiranagar, Jayanagar & HSR. ${GOOGLE_RATING}★ (${GOOGLE_REVIEW_COUNT} reviews). Free site visit.`,
   ogImage: '/og-banner.jpg',
 });

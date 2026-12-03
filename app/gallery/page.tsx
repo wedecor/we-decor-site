@@ -14,9 +14,9 @@ import { REPLY_PROMISE } from '@/lib/local-seo/constants';
 
 export const metadata: Metadata = pageMetadata({
   path: '/gallery',
-  title: 'Event Decoration Gallery Bangalore — 450+ Real Photos from ₹3,000',
+  title: 'Event Decoration Gallery Bangalore — Real Photos',
   description:
-    'Browse 450+ real event decoration photos in Bangalore — haldi, wedding stages, birthdays & engagements from ₹3,000. 4.9★ (82 Google reviews). Free site visit.',
+    'Browse 450+ real event decoration photos in Bangalore — haldi, wedding stages, birthdays & engagements from ₹3,000. 4.9★ (83 Google reviews). Free site visit.',
 });
 
 export const dynamic = 'force-static';

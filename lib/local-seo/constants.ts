@@ -192,7 +192,7 @@ export const REPLY_PROMISE = OPENING_HOURS.replyPromise;
 
 /**
  * Google Business Profile aggregate rating for JSON-LD.
- * Verified 2026-08-20 via Places Details API (rating / user_ratings_total).
+ * Verified 2026-12-03 via live Google Places API (rating / user_ratings_total).
  * Update both values together whenever GBP changes — do not invent or round.
  */
 export const GOOGLE_RATING = 4.9;
@@ -202,4 +202,4 @@ export const GOOGLE_RATING = 4.9;
  * the AggregateRating schema disagree with the page they sit on. It drifted
  * to 76 while the profile was at 81.
  */
-export const GOOGLE_REVIEW_COUNT = 82;
+export const GOOGLE_REVIEW_COUNT = 83;

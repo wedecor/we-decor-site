@@ -14,7 +14,7 @@ const BLOG_HUB_DESCRIPTION =
 
 export const metadata: Metadata = pageMetadata({
   path: '/blog',
-  title: 'Event Decoration Guides & Pricing Checklists Bangalore',
+  title: 'Event Decoration Guides & Checklists Bangalore',
   description: BLOG_HUB_DESCRIPTION,
 });
 

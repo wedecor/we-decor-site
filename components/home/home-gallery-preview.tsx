@@ -36,7 +36,7 @@ export default function HomeGalleryPreview() {
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
           <div>
             <p className="lux-eyebrow mb-3">Portfolio</p>
-            <h2 className="lux-heading-sm">Recent atmospheres</h2>
+            <h2 className="lux-heading-sm">Recent setups in Bengaluru</h2>
           </div>
           <Link href="/gallery" className="lux-btn-secondary text-sm shrink-0">
             Full gallery

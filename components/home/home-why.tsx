@@ -1,7 +1,7 @@
 const pillars = [
   {
-    title: 'Curated, not catalogue',
-    text: 'Every setup begins with your venue, light, and story — never a one-size-fits-all template.',
+    title: 'Built to match your confirmed plan',
+    text: 'We share photos, dimensions, and an itemized quote upfront — no last-minute swaps or surprise add-ons.',
   },
   {
     title: 'Bangalore-native team',
@@ -26,7 +26,8 @@ export default function HomeWhy() {
             <p className="lux-eyebrow mb-4">Why We Decor</p>
             <h2 className="lux-heading">Trusted by families who care about the details</h2>
             <p className="lux-body mt-5 max-w-md">
-              An atelier approach to atmosphere — composed, calm, and unmistakably premium.
+              Clear pricing, early morning installs, and one dedicated coordinator from site visit
+              to teardown.
             </p>
           </div>
           <div className="lg:col-span-7 grid sm:grid-cols-2 gap-5 md:gap-6">
