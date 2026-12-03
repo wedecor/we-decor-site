@@ -212,14 +212,14 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
       "Hi We Decor! I'm looking for Haldi decoration in Bangalore. Date: _____. Locality: _____. Venue type: _____.",
     compact: {
       galleryOrder: [
+        'haldi/haldi-bengaluru-2026-12-04-1.webp',
         '/work/haldi/haldi-ceremony-traditional-marigold-stage-bangalore.webp',
-        '/work/haldi/haldi-urli-floral-backdrop-bangalore.webp',
+        'haldi/haldi-bengaluru-2026-12-04-2.webp',
         'haldi/haldi-kanakapura-road-2025-06-27-1.webp',
-        'haldi/haldi-bengaluru-2025-08-25-1.webp',
+        'haldi/haldi-bengaluru-2026-12-04-3.webp',
         'haldi/haldi-ulsoor-2025-08-16-1.webp',
-        'haldi/haldi-ulsoor-2025-11-11-1.webp',
+        'haldi/haldi-bengaluru-2026-12-04-4.webp',
         'haldi/haldi-jayanagar-2025-11-30-1.webp',
-        'haldi/haldi-bengaluru-2025-08-28-1.webp',
       ],
       whatWeSetUp: [
         {
