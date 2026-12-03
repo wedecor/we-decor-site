@@ -1,6 +1,6 @@
 import { absoluteUrl } from '@/lib/metadata';
 import { CORE_DECORATION_SERVICES, NAP, SCHEMA_IDS } from '@/lib/local-seo/constants';
-import { SERVICE_STARTING_PRICE_INR } from '@/lib/content/pricing-tiers';
+import { GARLAND_START_INR, SERVICE_STARTING_PRICE_INR } from '@/lib/content/pricing-tiers';
 import { bangaloreAreaServed, buildPostalAddress } from './_helpers';
 import { buildServiceOffer } from './offer';
 import { buildImageObject } from './image';
@@ -57,6 +57,11 @@ const THREE_K_SERVICE_KEYS = new Set([
   '/services/home-decoration',
 ]);
 
+const ONE_HALF_K_SERVICE_KEYS = new Set([
+  'flower-garlands-bouquets',
+  '/services/flower-garlands-bouquets',
+]);
+
 const TWO_HALF_K_SERVICE_KEYS = new Set(['car-decoration', '/services/car-decoration']);
 
 function resolveStartingPriceInr(
@@ -65,6 +70,12 @@ function resolveStartingPriceInr(
   explicitLowPrice?: number
 ): number {
   if (typeof explicitLowPrice === 'number') return explicitLowPrice;
+  if (
+    (serviceId && ONE_HALF_K_SERVICE_KEYS.has(serviceId)) ||
+    (path && ONE_HALF_K_SERVICE_KEYS.has(path))
+  ) {
+    return GARLAND_START_INR;
+  }
   if (
     (serviceId && TWO_HALF_K_SERVICE_KEYS.has(serviceId)) ||
     (path && TWO_HALF_K_SERVICE_KEYS.has(path))

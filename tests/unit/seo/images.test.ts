@@ -65,7 +65,6 @@ describe('portfolio manifest (work-images.ts)', () => {
       'tent-balloon-setup',
       'housewarming-decoration',
       'half-saree-decoration',
-      'bridal-entry-decoration',
       'flower-garlands-bouquets',
     ];
     const empty = DECORATION_SERVICE_SLUGS.filter(

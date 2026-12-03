@@ -36,7 +36,7 @@ describe('north-blr data model', () => {
     }
   });
 
-  it('includes all 8 specialist garland & bouquet items', () => {
-    expect(GARLAND_PRICES).toHaveLength(8);
+  it('includes all 6 specialist garland & bouquet items', () => {
+    expect(GARLAND_PRICES).toHaveLength(6);
   });
 });

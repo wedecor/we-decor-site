@@ -1,5 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { BALLOON_START_INR, FLORAL_START_INR } from '@/lib/content/pricing-tiers';
+import {
+  BALLOON_START_INR,
+  CAR_START_INR,
+  FLORAL_START_INR,
+  GARLAND_START_INR,
+} from '@/lib/content/pricing-tiers';
 import {
   DECORATION_SERVICE_SLUGS,
   getDecorationServicePage,
@@ -56,9 +61,7 @@ describe('service page pricing consistency', () => {
   });
 
   it('only the published floors are ever advertised', () => {
-    // ₹2,500 is the car-decoration doorstep floor; everything else is the
-    // balloon or floral floor from pricing-tiers.ts.
-    const allowed = new Set([2500, BALLOON_START_INR, FLORAL_START_INR]);
+    const allowed = new Set([GARLAND_START_INR, CAR_START_INR, BALLOON_START_INR, FLORAL_START_INR]);
     const bad: string[] = [];
     for (const slug of DECORATION_SERVICE_SLUGS) {
       const c = getDecorationServicePage(slug)!;

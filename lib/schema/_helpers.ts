@@ -1,4 +1,3 @@
-import { AREAS } from '@/app/(site)/_data/locations';
 import { GEO, NAP, SCHEMA_IDS } from '@/lib/local-seo/constants';
 import type { GraphDocument, JsonLdNode } from './types';
 
@@ -6,7 +5,7 @@ function areaEntityId(fragment: string): string {
   return `${NAP.url}/#${fragment}`;
 }
 
-/** Full City / AdministrativeArea / Place nodes — emit once per graph that owns them. */
+/** Authoritative City / AdministrativeArea nodes — emit once per graph that owns them. */
 export function buildAreaServedEntities(): JsonLdNode[] {
   return [
     {
@@ -22,31 +21,19 @@ export function buildAreaServedEntities(): JsonLdNode[] {
       name: GEO.region,
       containedInPlace: { '@type': 'Country', name: GEO.countryName },
     },
-    ...AREAS.map((a) => ({
-      '@type': 'Place',
-      '@id': areaEntityId(`place-${a.slug}`),
-      name: `${a.name}, ${GEO.city}`,
-    })),
   ];
 }
 
 /** areaServed as @id refs only — definitions live on buildAreaServedEntities(). */
 export function bangaloreAreaServed(extraLocality?: string): JsonLdNode[] {
-  const entities = buildAreaServedEntities();
-  const refs: JsonLdNode[] = entities.map((n) => ({ '@id': n['@id'] as string }));
-  if (!extraLocality) return refs;
-
-  const match = AREAS.find((a) => a.name === extraLocality);
-  if (match) return refs;
-
-  const extraId = areaEntityId(
-    `place-${extraLocality
-      .toLowerCase()
-      .replace(/[^a-z0-9]+/g, '-')
-      .replace(/^-|-$/g, '')}`
-  );
-  if (refs.some((r) => r['@id'] === extraId)) return refs;
-  return [{ '@id': extraId }, ...refs];
+  const refs: JsonLdNode[] = buildAreaServedEntities().map((n) => ({
+    '@id': n['@id'] as string,
+  }));
+  const trimmed = extraLocality?.trim();
+  if (!trimmed || trimmed === GEO.city || trimmed === GEO.cityAlternate) {
+    return refs;
+  }
+  return [{ '@type': 'Place', name: `${trimmed}, ${GEO.city}` }, ...refs];
 }
 
 export function buildPostalAddress(locality?: string): JsonLdNode {
