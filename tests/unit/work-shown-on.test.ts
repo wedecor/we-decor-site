@@ -92,8 +92,8 @@ describe('workShownOn locality grids', () => {
         expect(heading).toBe('Our work across Bengaluru');
       }
     }
-    // 33: Sahakarnagar proposal photos reclassified from Unsorted to Proposal.
-    expect(named).toBe(33);
+    // 34: Indiranagar outdoor Haldi photo added alongside existing 33 covered localities.
+    expect(named).toBe(34);
   });
 
   it('diversifyWorkImages preserves all photos while separating consecutive angles of the same shoot', () => {
