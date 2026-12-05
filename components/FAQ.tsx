@@ -40,7 +40,7 @@ export default function FAQ() {
           <Disclosure key={index}>
             {({ open }) => (
               <div className="lux-accordion overflow-hidden transition-colors duration-500 hover:border-lux-gold/25">
-                <Disclosure.Button className="flex w-full justify-between items-center gap-4 px-7 py-6 text-left hover:bg-white/[0.02] transition-colors">
+                <Disclosure.Button className="flex w-full justify-between items-center gap-4 px-7 py-6 text-left hover:bg-lux-elevated transition-colors">
                   <span className="font-display text-lg md:text-xl font-light text-lux-ivory pr-4">
                     {faq.question}
                   </span>

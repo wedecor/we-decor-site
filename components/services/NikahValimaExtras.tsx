@@ -25,7 +25,7 @@ export default function NikahValimaExtras({ slug }: { slug: string }) {
   return (
     <>
       {packages.length >= 2 ? (
-        <section className="lux-section bg-lux-bg border-t border-white/[0.06]">
+        <section className="lux-section bg-lux-bg border-t border-lux-line">
           <div className="lux-container">
             <h2 className="lux-heading-sm mb-8">{ceremonyLabel} decoration packages</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -47,7 +47,7 @@ export default function NikahValimaExtras({ slug }: { slug: string }) {
         </section>
       ) : null}
 
-      <section className="lux-section bg-lux-bg border-t border-white/[0.06]">
+      <section className="lux-section bg-lux-bg border-t border-lux-line">
         <div className="lux-container max-w-4xl">
           <h2 className="lux-heading-sm mb-5">At home or at a banquet</h2>
           <p className="text-base md:text-lg text-lux-muted leading-relaxed">
@@ -64,7 +64,7 @@ export default function NikahValimaExtras({ slug }: { slug: string }) {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="inline-flex min-h-[44px] items-center rounded-full border border-white/10 bg-white/[0.03] px-4 py-2 text-sm text-lux-gold hover:border-lux-gold/50 transition-colors"
+                  className="inline-flex min-h-[44px] items-center rounded-[4px] border border-lux-line bg-white px-4 py-2 text-sm text-lux-gold hover:border-lux-gold transition-colors"
                 >
                   {item.label}
                 </Link>

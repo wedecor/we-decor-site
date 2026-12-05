@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Cormorant_Garamond, Jost } from 'next/font/google';
+import { Jost, Marcellus } from 'next/font/google';
 import './globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -11,13 +11,8 @@ import { METADATA_BASE, getIndexingRobots } from '@/lib/metadata';
 import { SITE_DESCRIPTION, SITE_NAME } from '@/lib/site';
 
 /*
- * Jost, not Inter. The brand kit specifies Marcellus / Jost / Cormorant
- * Garamond; Inter was never part of it, and its ubiquity is exactly what makes
- * an interface read as templated. Jost is geometric where Inter is neutral,
- * which sits better against Cormorant's high-contrast serif.
- *
- * Weights are pinned — loading the full variable range costs bytes for faces
- * this site never sets.
+ * Jost for text, Marcellus for display. Inter was never in the brand kit.
+ * Weights are pinned — loading faces this site never sets costs bytes.
  */
 const jost = Jost({
   subsets: ['latin'],
@@ -26,11 +21,11 @@ const jost = Jost({
   variable: '--font-jost',
 });
 
-const cormorant = Cormorant_Garamond({
+const marcellus = Marcellus({
   subsets: ['latin'],
-  weight: ['400', '500'],
+  weight: ['400'],
   display: 'swap',
-  variable: '--font-cormorant',
+  variable: '--font-marcellus',
 });
 
 export const metadata: Metadata = {
@@ -64,16 +59,12 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html
-      lang="en"
-      suppressHydrationWarning
-      className={`${jost.variable} ${cormorant.variable} dark`}
-    >
+    <html lang="en" suppressHydrationWarning className={`${jost.variable} ${marcellus.variable}`}>
       <body className={`${jost.className} min-h-screen bg-lux-bg text-lux-ivory`}>
         <CriticalStyles />
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-md focus:bg-lux-gold focus:text-lux-bg focus:text-sm focus:font-medium focus:outline-none focus:ring-2 focus:ring-lux-ivory"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[110] focus:px-4 focus:py-2 focus:rounded-[4px] focus:bg-lux-ivory focus:text-lux-bg focus:text-sm focus:font-medium focus:outline-none focus:ring-2 focus:ring-lux-gold"
         >
           Skip to content
         </a>

@@ -74,7 +74,7 @@ export default function ThankYouPage() {
               ))}
             </ol>
 
-            <div className="mt-14 pt-10 border-t border-white/[0.08]">
+            <div className="mt-14 pt-10 border-t border-lux-line">
               <p className="text-lux-secondary font-light leading-relaxed mb-6">
                 If it is urgent, or you would rather talk it through now, message us directly — we
                 answer WhatsApp faster than anything else.

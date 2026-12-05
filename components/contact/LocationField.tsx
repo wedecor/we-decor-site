@@ -202,11 +202,13 @@ export default function LocationField({ areas, initialValue = '', error }: Locat
 
   const showList = open && options.length > 0;
   const showSearching = loading && localAreas.length === 0;
+  const errorId = 'location-error';
+  const hintId = 'location-hint';
 
   return (
     <div ref={wrapRef} className="relative">
       <label htmlFor={inputId} className="lux-label">
-        Location <span className="text-lux-gold/70">*</span>
+        Location <span className="text-lux-gold">*</span>
       </label>
       <input type="hidden" name="location" value={text} />
       {place ? <input type="hidden" name="place" value={JSON.stringify(place)} /> : null}
@@ -217,6 +219,8 @@ export default function LocationField({ areas, initialValue = '', error }: Locat
         aria-controls={listId}
         aria-autocomplete="list"
         aria-invalid={!!error}
+        aria-describedby={error ? errorId : hintId}
+        aria-activedescendant={showList ? `${listId}-opt-${active}` : undefined}
         // Label carries an asterisk; the control did not say so to assistive
         // tech. Free text is accepted here, so this is aria-required only.
         aria-required="true"
@@ -242,60 +246,61 @@ export default function LocationField({ areas, initialValue = '', error }: Locat
         onKeyDown={onKeyDown}
       />
       {showList ? (
-        <ul
-          id={listId}
-          role="listbox"
-          className="absolute z-20 mt-1 w-full max-h-60 overflow-auto border border-white/[0.08] bg-lux-bg rounded-[4px]"
-        >
-          {options.map((option, i) => (
-            <li
-              key={optionKey(option)}
-              role="option"
-              aria-selected={i === active}
-              className={`px-3 py-2.5 cursor-pointer ${i === active ? 'bg-white/[0.06]' : ''}`}
-              onMouseDown={(e) => {
-                e.preventDefault();
-                void pick(option);
-              }}
-              onMouseEnter={() => setActive(i)}
-            >
-              {option.kind === 'place' ? (
-                <>
-                  <p className="text-base md:text-[0.9375rem] font-light text-lux-ivory">
-                    {option.suggestion.mainText}
-                  </p>
-                  {option.suggestion.secondaryText ? (
-                    <p className="text-xs text-lux-text-muted mt-0.5">
-                      {option.suggestion.secondaryText}
+        <div className="absolute z-20 mt-1 w-full overflow-hidden border border-lux-line bg-lux-bg rounded-[4px]">
+          <ul id={listId} role="listbox" className="max-h-60 overflow-auto">
+            {options.map((option, i) => (
+              <li
+                key={optionKey(option)}
+                id={`${listId}-opt-${i}`}
+                role="option"
+                aria-selected={i === active}
+                className={`px-3 py-2.5 cursor-pointer ${i === active ? 'bg-lux-elevated' : ''}`}
+                onMouseDown={(e) => {
+                  e.preventDefault();
+                  void pick(option);
+                }}
+                onMouseEnter={() => setActive(i)}
+              >
+                {option.kind === 'place' ? (
+                  <>
+                    <p className="text-base md:text-[0.9375rem] font-light text-lux-ivory">
+                      {option.suggestion.mainText}
                     </p>
-                  ) : null}
-                </>
-              ) : option.kind === 'area' ? (
-                <p className="text-base md:text-[0.9375rem] font-light text-lux-ivory">
-                  {option.name}
-                </p>
-              ) : (
-                <p className="text-base md:text-[0.9375rem] font-light italic text-lux-secondary">
-                  Use “{option.text}” as typed
-                </p>
-              )}
-            </li>
-          ))}
+                    {option.suggestion.secondaryText ? (
+                      <p className="text-xs text-lux-text-muted mt-0.5">
+                        {option.suggestion.secondaryText}
+                      </p>
+                    ) : null}
+                  </>
+                ) : option.kind === 'area' ? (
+                  <p className="text-base md:text-[0.9375rem] font-light text-lux-ivory">
+                    {option.name}
+                  </p>
+                ) : (
+                  <p className="text-base md:text-[0.9375rem] font-light italic text-lux-secondary">
+                    Use “{option.text}” as typed
+                  </p>
+                )}
+              </li>
+            ))}
+          </ul>
           {options.some((o) => o.kind === 'place') ? (
-            <li className="px-3 py-2 text-right text-[11px] tracking-wide uppercase text-lux-text-muted">
+            <div className="border-t border-lux-divider px-3 py-1.5 text-right text-[11px] tracking-wide uppercase text-lux-text-muted">
               Powered by Google
-            </li>
+            </div>
           ) : null}
-        </ul>
+        </div>
       ) : null}
       {error ? (
-        <p className="text-lux-gold-deep text-xs mt-1" role="alert">
+        <p id={errorId} className="text-lux-error text-xs mt-1 font-medium" role="alert">
           {error}
         </p>
       ) : showSearching ? (
-        <p className="text-lux-text-muted text-xs mt-1">Searching…</p>
+        <p id={hintId} className="text-lux-text-muted text-xs mt-1">
+          Searching…
+        </p>
       ) : (
-        <p className="text-lux-text-muted text-xs mt-1">
+        <p id={hintId} className="text-lux-text-muted text-xs mt-1">
           Search an area or venue, or type any location
         </p>
       )}

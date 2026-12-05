@@ -34,7 +34,7 @@ export default function CoreExploreLinks({
 
   return (
     <section
-      className={`lux-section-tight lux-section-alt border-t border-white/[0.06] ${className}`.trim()}
+      className={`lux-section-tight lux-section-alt border-t border-lux-line ${className}`.trim()}
       aria-label={heading}
     >
       <div className="lux-container">

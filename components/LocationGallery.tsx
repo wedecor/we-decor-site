@@ -30,6 +30,7 @@ export default function LocationGallery({
   priorityCount = 0,
 }: LocationGalleryProps) {
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
+  const modalRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
   const lastTriggerRef = useRef<HTMLElement | null>(null);
 
@@ -76,6 +77,22 @@ export default function LocationGallery({
       } else if (e.key === 'ArrowRight') {
         e.preventDefault();
         showNext();
+      } else if (e.key === 'Tab' && modalRef.current) {
+        const nodes = Array.from(
+          modalRef.current.querySelectorAll<HTMLElement>(
+            'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])'
+          )
+        );
+        if (nodes.length === 0) return;
+        const firstEl = nodes[0];
+        const lastEl = nodes[nodes.length - 1];
+        if (e.shiftKey && document.activeElement === firstEl) {
+          e.preventDefault();
+          lastEl.focus();
+        } else if (!e.shiftKey && document.activeElement === lastEl) {
+          e.preventDefault();
+          firstEl.focus();
+        }
       }
     };
     document.addEventListener('keydown', onKey);
@@ -90,7 +107,7 @@ export default function LocationGallery({
           return (
             <figure key={`${item.src}-${index}`} className="group min-w-0 flex flex-col">
               <div
-                className="relative aspect-[4/5] w-full cursor-pointer overflow-hidden rounded-[4px] border border-white/[0.08] bg-lux-elevated transition-colors duration-300 group-hover:border-lux-gold/40"
+                className="relative aspect-[4/5] w-full cursor-pointer overflow-hidden rounded-[4px] border border-lux-line bg-lux-elevated transition-colors duration-300 group-hover:border-lux-gold/40"
                 onClick={(e) => openModal(index, e.currentTarget)}
                 tabIndex={0}
                 role="button"
@@ -114,10 +131,10 @@ export default function LocationGallery({
                   draggable={false}
                 />
                 <div
-                  className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-lux-bg/80 via-lux-bg/25 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                  className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#23262B]/75 via-[#23262B]/25 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"
                   aria-hidden
                 />
-                <span className="pointer-events-none absolute bottom-2.5 right-2.5 rounded-[4px] border border-lux-gold/30 bg-lux-bg/85 px-2.5 py-1 text-[11px] font-medium tracking-wide text-lux-gold opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+                <span className="pointer-events-none absolute bottom-2.5 right-2.5 rounded-[4px] border border-[#E4B652]/70 bg-[#23262B]/90 px-2.5 py-1 text-[11px] font-medium tracking-wide text-[#FBF7EF] opacity-0 transition-opacity duration-300 group-hover:opacity-100">
                   View setup
                 </span>
               </div>
@@ -142,17 +159,18 @@ export default function LocationGallery({
       {selectedImage && selectedIndex !== null ? (
         <div
           className="fixed inset-0 z-50 flex items-center justify-center p-3 md:p-6"
-          style={{ background: 'rgba(15, 10, 18, 0.92)' }}
+          style={{ background: 'rgba(35, 38, 43, 0.92)' }}
           onClick={closeModal}
           role="dialog"
           aria-modal="true"
           aria-label="Image preview"
         >
           <div
+            ref={modalRef}
             className="relative flex w-full max-w-4xl max-h-[92vh] flex-col overflow-hidden lux-panel p-3 md:p-5"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="mb-3 flex items-center justify-between gap-4 border-b border-white/[0.08] pb-2.5">
+            <div className="mb-3 flex items-center justify-between gap-4 border-b border-lux-line pb-2.5">
               <span className="text-xs tracking-lux uppercase text-lux-gold">
                 Setup {selectedIndex + 1} of {items.length}
               </span>
@@ -162,7 +180,7 @@ export default function LocationGallery({
                     <button
                       type="button"
                       onClick={showPrev}
-                      className="lux-icon-btn inline-flex h-9 w-9 items-center justify-center rounded-[4px] border border-white/[0.12] bg-lux-surface text-lg text-lux-ivory hover:border-lux-gold hover:text-lux-gold"
+                      className="lux-icon-btn inline-flex h-11 w-11 items-center justify-center rounded-[4px] border border-lux-line bg-lux-surface text-lg text-lux-ivory hover:border-lux-gold hover:text-lux-gold"
                       aria-label="Previous photo"
                     >
                       ‹
@@ -170,7 +188,7 @@ export default function LocationGallery({
                     <button
                       type="button"
                       onClick={showNext}
-                      className="lux-icon-btn inline-flex h-9 w-9 items-center justify-center rounded-[4px] border border-white/[0.12] bg-lux-surface text-lg text-lux-ivory hover:border-lux-gold hover:text-lux-gold"
+                      className="lux-icon-btn inline-flex h-11 w-11 items-center justify-center rounded-[4px] border border-lux-line bg-lux-surface text-lg text-lux-ivory hover:border-lux-gold hover:text-lux-gold"
                       aria-label="Next photo"
                     >
                       ›
@@ -181,7 +199,7 @@ export default function LocationGallery({
                   ref={closeRef}
                   type="button"
                   onClick={closeModal}
-                  className="lux-icon-btn inline-flex h-9 w-9 items-center justify-center rounded-[4px] border border-white/[0.12] bg-lux-surface text-xl text-lux-ivory hover:border-lux-gold hover:text-lux-gold"
+                  className="lux-icon-btn inline-flex h-11 w-11 items-center justify-center rounded-[4px] border border-lux-line bg-lux-surface text-xl text-lux-ivory hover:border-lux-gold hover:text-lux-gold"
                   aria-label="Close"
                 >
                   ×
@@ -201,7 +219,7 @@ export default function LocationGallery({
               />
             </div>
 
-            <div className="mt-4 flex flex-col gap-3 border-t border-white/[0.08] pt-3.5 sm:flex-row sm:items-center sm:justify-between">
+            <div className="mt-4 flex flex-col gap-3 border-t border-lux-line pt-3.5 sm:flex-row sm:items-center sm:justify-between">
               <div className="min-w-0">
                 <p className="font-display text-lg md:text-xl text-lux-ivory truncate">
                   {selectedImage.caption}

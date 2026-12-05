@@ -29,7 +29,7 @@ export const SITE_FAQS = [
   {
     question: "What's the booking process?",
     answer:
-      'Reach us on WhatsApp or through our enquiry form, receive a tailored proposal, and confirm with an advance to reserve your date.',
+      'Reach us on WhatsApp or through our enquiry form, receive a tailored proposal, and confirm your event date directly with our team.',
   },
   {
     question: 'Do you sell fixed decoration bundles?',
@@ -71,11 +71,6 @@ export const SITE_FAQS = [
     question: 'What happens if an outdoor event is affected by rain?',
     answer:
       'For terraces and lawns we discuss shade, wind, rain cover and a covered fallback area during the site visit, and agree the plan before confirmation. Installations in open spaces are weighted and secured.',
-  },
-  {
-    question: 'Is an advance payment required?',
-    answer:
-      'Yes. Your date is reserved once the advance stated on the written quote is paid. The quote sets out the scope, the amount and the balance due.',
   },
 ] as const;
 

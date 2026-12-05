@@ -6,8 +6,8 @@ import { REPLY_PROMISE } from '@/lib/local-seo/constants';
 
 export default function HomeCta() {
   return (
-    <section className="lux-section lux-section-elevated border-y border-white/[0.06]">
-      <div className="lux-container text-center max-w-3xl mx-auto">
+    <section className="lux-section lux-section-elevated border-y border-lux-line">
+      <div className="lux-container text-center max-w-3xl mx-auto lux-double-frame px-6 py-10 md:px-12 md:py-14">
         <p className="lux-eyebrow mb-3">Begin your celebration</p>
         <h2 className="lux-heading-sm mb-4">Tell us the date. We&apos;ll design the atmosphere.</h2>
         <p className="lux-body mb-8">
@@ -32,7 +32,7 @@ export default function HomeCta() {
           {PRICING_CTA_SHORT} —{' '}
           <Link
             href="/pricing"
-            className="text-lux-gold hover:underline underline-offset-4 font-medium"
+            className="inline-flex min-h-[44px] items-center text-lux-gold hover:underline underline-offset-4 font-medium"
           >
             view full pricing
           </Link>

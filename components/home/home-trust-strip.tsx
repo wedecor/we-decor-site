@@ -21,26 +21,27 @@ const trustItems = [
 
 export default function HomeTrustStrip() {
   return (
-    <section aria-label="Why families trust We Decor" className="border-b border-white/[0.08]">
+    <section aria-label="Why families trust We Decor" className="border-b border-lux-line">
       <div className="lux-container py-8 md:py-10">
-        <ul className="flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-x-3 gap-y-2 list-none p-0 m-0 text-center">
+        <ul className="flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-x-5 xl:gap-x-2.5 gap-y-2 list-none p-0 m-0 text-center">
           {trustItems.map((item, i) => (
-            <li key={item.label} className="flex items-center gap-3">
+            <li key={item.label} className="flex items-center gap-2.5">
               {i > 0 ? (
-                <span className="hidden sm:inline text-lux-gold/30" aria-hidden>
+                <span className="hidden xl:inline text-lux-gold" aria-hidden>
                   ·
                 </span>
               ) : null}
               <Link
                 href={item.href}
-                className="text-sm text-lux-secondary whitespace-nowrap transition-colors duration-500 hover:text-lux-ivory"
+                className="inline-flex min-h-[44px] items-center gap-1.5 text-[13px] text-lux-secondary whitespace-nowrap transition-colors duration-500 hover:text-lux-ivory"
               >
-                <span className="text-lux-gold-soft font-medium">{item.value}</span> {item.label}
+                <span className="text-lux-gold-soft font-medium">{item.value}</span>
+                <span>{item.label}</span>
               </Link>
             </li>
           ))}
-          <li className="flex items-center gap-3">
-            <span className="hidden sm:inline text-lux-gold/30" aria-hidden>
+          <li className="flex items-center gap-2.5">
+            <span className="hidden xl:inline text-lux-gold" aria-hidden>
               ·
             </span>
             <TrackedWhatsAppLink
@@ -48,9 +49,10 @@ export default function HomeTrustStrip() {
               source="home_trust_strip"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sm text-lux-secondary whitespace-nowrap transition-colors duration-500 hover:text-lux-ivory"
+              className="inline-flex min-h-[44px] items-center gap-1.5 text-[13px] text-lux-secondary whitespace-nowrap transition-colors duration-500 hover:text-lux-ivory"
             >
-              <span className="text-lux-gold-soft font-medium">WhatsApp</span> · {REPLY_PROMISE}
+              <span className="text-lux-gold-soft font-medium">WhatsApp</span>
+              <span>· {REPLY_PROMISE}</span>
             </TrackedWhatsAppLink>
           </li>
         </ul>

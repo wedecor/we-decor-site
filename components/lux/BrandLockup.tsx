@@ -3,17 +3,14 @@ import Link from 'next/link';
 import { BRAND } from '@/lib/design/tokens';
 
 /**
- * Primary brand lockup — the real We Decor logo in gold.
+ * Primary brand lockup — charcoal ink on a transparent ground.
  *
- * Replaces the previous split of a bare "WD" monogram on mobile and a
- * typographic lockup on desktop: mobile visitors never saw the company name.
- * One asset everywhere keeps the site consistent with the logo used on
- * Instagram, Google Business Profile and the app icons.
+ * The gold/cream lockups are drawn for a dark field. On ivory the cream
+ * wordmark disappears, so nav and footer use the ink derivatives: charcoal
+ * mark and wordmark, with the footer descriptor kept in deep gold.
  *
  * Artwork comes from the official brand kit (charcoal/cream/slate/gold system,
- * Marcellus wordmark). The gold mark sits beside a CREAM wordmark — setting the
- * wordmark in gold too, as the previous art did, collapsed both into one blob
- * at nav sizes.
+ * Marcellus wordmark).
  *
  * `nav`    — mark + "WE DECOR" only. The kit's horizontal lockup carries an
  *            "EVENTS · DECOR · CELEBRATIONS" descriptor whose caps are ~23px in
@@ -25,8 +22,8 @@ import { BRAND } from '@/lib/design/tokens';
  * Explicit width/height at every breakpoint means no layout shift.
  */
 const ASSETS = {
-  nav: { src: '/brand/logo-gold-navbar.png', ratio: 1026 / 204 },
-  footer: { src: '/brand/logo-gold-horizontal.png', ratio: 1191 / 270 },
+  nav: { src: '/brand/logo-ink-navbar.png', ratio: 1026 / 204 },
+  footer: { src: '/brand/logo-ink-horizontal.png', ratio: 1191 / 270 },
 } as const;
 
 const HEIGHTS = {
@@ -49,35 +46,22 @@ export default function BrandLockup({
   priority = false,
 }: Props) {
   const { src, ratio } = ASSETS[variant];
-  const { mobile, desktop } = HEIGHTS[variant];
+  const { desktop } = HEIGHTS[variant];
   const label = `${BRAND.name} — ${BRAND.tagline}`;
-  // Linked lockups are named by the parent <Link>; both marks stay decorative.
-  // Standalone lockups keep a real alt — CSS-hidden twins drop out of the tree.
   const alt = asLink ? '' : label;
 
   const inner = (
-    <>
-      <Image
-        src={src}
-        alt={alt}
-        aria-hidden={asLink || undefined}
-        width={Math.round(mobile * ratio)}
-        height={mobile}
-        priority={priority}
-        className="md:hidden w-auto"
-        style={{ height: mobile }}
-      />
-      <Image
-        src={src}
-        alt={alt}
-        aria-hidden={asLink || undefined}
-        width={Math.round(desktop * ratio)}
-        height={desktop}
-        priority={priority}
-        className="hidden md:block w-auto"
-        style={{ height: desktop }}
-      />
-    </>
+    <Image
+      src={src}
+      alt={alt}
+      aria-hidden={asLink || undefined}
+      width={Math.round(desktop * ratio)}
+      height={desktop}
+      priority={priority}
+      loading={priority ? undefined : variant === 'nav' ? 'eager' : undefined}
+      unoptimized
+      className={variant === 'nav' ? 'h-[34px] md:h-[46px] w-auto' : 'h-[52px] md:h-[62px] w-auto'}
+    />
   );
 
   if (!asLink) return <div className="flex items-center shrink-0">{inner}</div>;

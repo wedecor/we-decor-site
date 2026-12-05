@@ -42,7 +42,8 @@ export default function Navbar() {
         return;
       }
       if (e.key !== 'Tab' || !panel) return;
-      const nodes = Array.from(panel.querySelectorAll<HTMLElement>(FOCUSABLE));
+      const panelNodes = Array.from(panel.querySelectorAll<HTMLElement>(FOCUSABLE));
+      const nodes = buttonRef.current ? [buttonRef.current, ...panelNodes] : panelNodes;
       if (nodes.length === 0) return;
       const firstEl = nodes[0];
       const lastEl = nodes[nodes.length - 1];
@@ -61,7 +62,10 @@ export default function Navbar() {
 
   return (
     <header className="lux-nav-shell fixed top-0 left-0 right-0 z-[100]">
-      <nav className="relative max-w-6xl mx-auto flex items-center justify-between gap-5 py-3.5 md:py-4 px-6 md:px-10 min-h-[var(--nav-height,5.75rem)]">
+      <nav
+        aria-label="Primary"
+        className="relative max-w-6xl mx-auto flex items-center justify-between gap-5 py-3.5 md:py-4 px-6 md:px-10 min-h-[var(--nav-height,5.75rem)]"
+      >
         <BrandLockup />
 
         <div className="hidden lg:flex items-center gap-8 xl:gap-9">
@@ -71,7 +75,7 @@ export default function Navbar() {
               <Link
                 key={item.href}
                 href={item.href}
-                className={active ? 'lux-nav-link-active' : 'lux-nav-link'}
+                className={active ? 'lux-nav-link lux-nav-link-active' : 'lux-nav-link'}
                 aria-current={active ? 'page' : undefined}
               >
                 {item.label}
@@ -122,7 +126,7 @@ export default function Navbar() {
         <div
           id={panelId}
           ref={panelRef}
-          className="lg:hidden border-t border-white/[0.08] px-6 py-4 flex flex-col bg-lux-surface max-h-[calc(100dvh-var(--nav-height))] overflow-y-auto overscroll-contain"
+          className="lg:hidden border-t border-lux-line px-6 py-4 flex flex-col bg-lux-surface max-h-[calc(100dvh-var(--nav-height))] overflow-y-auto overscroll-contain"
         >
           {NAV.map((item) => {
             const active = pathname === item.href || pathname?.startsWith(`${item.href}/`);

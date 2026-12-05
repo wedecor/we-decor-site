@@ -64,7 +64,7 @@ export default function BlogIndexPage() {
         description="Bangalore-focused decoration guides, checklists, and trends — written for hosts planning birthdays, weddings, and milestone events."
       />
       <section
-        className="lux-section pt-0 pb-16 md:pb-20 lux-section-alt border-t border-white/[0.06]"
+        className="lux-section pt-0 pb-16 md:pb-20 lux-section-alt border-t border-lux-line"
         aria-labelledby="blog-grid-heading"
       >
         <div className="lux-container">

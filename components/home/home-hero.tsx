@@ -64,23 +64,23 @@ export default function HomeHero() {
           Event &amp; Flower Decorators in Bangalore — Home Haldi, Nikah, Weddings &amp; Birthdays
         </h1>
         <p className="mt-7 md:mt-8 max-w-md text-[0.9375rem] md:text-base font-light leading-[1.85] text-lux-ivory">
-          Published prices from ₹1,500, free site visits across Bangalore, clear 10% booking terms,
-          and {GOOGLE_RATING.toFixed(1)}★ across {GOOGLE_REVIEW_COUNT} Google reviews.
+          Published prices from ₹1,500, free site visits across Bangalore, on-time setup &amp;
+          teardown, and {GOOGLE_RATING.toFixed(1)}★ across {GOOGLE_REVIEW_COUNT} Google reviews.
         </p>
         <div className="mt-7 md:mt-12 flex flex-col sm:flex-row sm:flex-wrap gap-4">
-          <Link href="/contact" className="lux-btn-primary">
-            Get quote
-          </Link>
           <TrackedWhatsAppLink
             href={CONTACT.waUrlForHome()}
             source="home_hero"
             target="_blank"
             rel="noopener noreferrer"
-            className="lux-btn-secondary"
+            className="lux-btn-whatsapp"
           >
-            WhatsApp
+            WhatsApp for quote
           </TrackedWhatsAppLink>
-          <Link href="/gallery" className="lux-btn-secondary">
+          <Link href="/contact" className="lux-btn-secondary">
+            Get quote
+          </Link>
+          <Link href="/gallery" className="hidden sm:inline-flex lux-btn-secondary">
             View our work
           </Link>
         </div>

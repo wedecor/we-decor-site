@@ -85,7 +85,7 @@ export default function PartnerServicePage({
                     {config.highlightTitle}
                   </h3>
                   <p className="lux-body text-sm md:text-base mb-6">{config.highlightBody}</p>
-                  <p className="text-sm text-lux-text-muted leading-relaxed border-t border-white/[0.06] pt-6">
+                  <p className="text-sm text-lux-text-muted leading-relaxed border-t border-lux-line pt-6">
                     {config.highlightNote}
                   </p>
                 </div>
@@ -117,7 +117,7 @@ export default function PartnerServicePage({
                   {config.faqs.map((faq) => (
                     <div
                       key={faq.question}
-                      className="border-b border-white/[0.08] pb-6 last:border-b-0"
+                      className="border-b border-lux-line pb-6 last:border-b-0"
                     >
                       <dt className="font-display text-lg text-lux-ivory mb-2">{faq.question}</dt>
                       <dd className="text-sm md:text-base text-lux-muted leading-relaxed">

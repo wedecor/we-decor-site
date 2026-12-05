@@ -47,7 +47,7 @@ export default function TurnstileField({ siteKey, onToken, onExpire, onError }: 
       callback: onToken,
       'expired-callback': onExpire,
       'error-callback': onError ?? onExpire,
-      theme: 'auto',
+      theme: 'light',
     });
   }, [siteKey, onToken, onExpire, onError]);
 

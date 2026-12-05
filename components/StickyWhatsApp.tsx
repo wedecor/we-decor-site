@@ -10,8 +10,8 @@ import TrackedWhatsAppLink from '@/components/analytics/TrackedWhatsAppLink';
  * Phones get a full-width docked bar with Call + WhatsApp so visitors can reach
  * us in one tap without sitting on photographs and body copy. Desktop keeps a
  * corner mark — 4px, flat, no glow. Pages that render their own sticky bar
- * (contact, decoration service templates, blog guides) set `data-has-sticky-wa`
- * and hide this on mobile.
+ * (decoration service templates and blog guides) set `data-has-sticky-wa` and
+ * hide this on mobile.
  */
 export default function StickyWhatsApp() {
   const href = CONTACT.waUrlForHome();
@@ -19,7 +19,7 @@ export default function StickyWhatsApp() {
   return (
     <aside
       aria-label="Quick contact"
-      className="sticky-wa-global fixed inset-x-0 bottom-0 z-50 border-t border-white/[0.06] bg-lux-bg px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:inset-x-auto md:bottom-6 md:right-6 md:border-0 md:bg-transparent md:p-0"
+      className="sticky-wa-global fixed inset-x-0 bottom-0 z-50 border-t border-[#E4B652] bg-lux-bg px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:inset-x-auto md:bottom-6 md:right-6 md:border-0 md:bg-transparent md:p-0"
     >
       <div className="grid grid-cols-2 gap-3 md:hidden">
         <TrackedPhoneLink
@@ -48,7 +48,7 @@ export default function StickyWhatsApp() {
           source="sticky_global"
           target="_blank"
           rel="noopener noreferrer"
-          className="lux-btn-primary flex w-full items-center justify-center px-4 py-3 text-center text-sm"
+          className="lux-btn-whatsapp flex w-full items-center justify-center px-4 py-3 text-center text-sm"
         >
           WhatsApp
         </TrackedWhatsAppLink>
@@ -59,7 +59,7 @@ export default function StickyWhatsApp() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"
-        className="hidden h-14 w-14 items-center justify-center rounded-[4px] bg-[#25D366] text-white md:flex focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lux-gold-soft focus-visible:ring-offset-2 focus-visible:ring-offset-lux-bg"
+        className="hidden h-14 w-14 items-center justify-center rounded-[4px] bg-[#1A5C38] text-[#FBF7EF] transition-colors hover:bg-[#14482B] md:flex focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lux-gold focus-visible:ring-offset-2 focus-visible:ring-offset-lux-bg"
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"

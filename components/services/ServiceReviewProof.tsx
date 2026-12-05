@@ -15,8 +15,8 @@ export default function ServiceReviewProof({ slug }: { slug: string }) {
   const googleReviewsUrl = getGoogleReviewsUrl();
 
   return (
-    <section className="lux-section bg-lux-bg border-t border-white/[0.06]">
-      <div className="lux-container max-w-4xl">
+    <section className="lux-section bg-lux-bg border-t border-lux-line">
+      <div className="lux-container">
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-7">
           <div>
             <p className="lux-eyebrow mb-2">Verified client feedback</p>
@@ -40,7 +40,7 @@ export default function ServiceReviewProof({ slug }: { slug: string }) {
               <blockquote className="text-sm md:text-base text-lux-secondary leading-relaxed flex-1">
                 {review.text}
               </blockquote>
-              <figcaption className="mt-5 pt-4 border-t border-white/[0.06] flex items-center justify-between text-xs text-lux-muted">
+              <figcaption className="mt-5 pt-4 border-t border-lux-line flex items-center justify-between text-xs text-lux-muted">
                 <span className="text-sm text-lux-ivory font-medium">{review.author}</span>
                 <span>{review.dateLabel}</span>
               </figcaption>

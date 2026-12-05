@@ -1,37 +1,43 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { HOME_PREVIEW_IMAGES } from '@/lib/images';
+import { CLOUDINARY_BASE } from '@/app/(site)/_data/work-images';
 
 const previews = [
   {
-    src: HOME_PREVIEW_IMAGES.haldi,
+    src: `${CLOUDINARY_BASE}haldi/haldi-bengaluru-2026-12-04-1.webp`,
     label: 'Haldi ceremony',
     caption: 'Marigold mornings',
-    alt: 'Marigold and gold haldi stage setup in a Bangalore home',
+    alt: 'Outdoor lawn Haldi marigold canopy with yellow drapes and golden lotus urlis by We Decor in Bengaluru',
   },
   {
-    src: HOME_PREVIEW_IMAGES.birthday,
-    label: 'Birthday',
-    caption: 'Themed home parties',
-    alt: 'Colourful birthday balloon backdrop at a Bangalore apartment party',
+    src: `${CLOUDINARY_BASE}wedding/wedding-jp-nagar-2026-12-03-1.webp`,
+    label: 'Wedding mandap',
+    caption: 'Floral wedding mandap',
+    alt: 'Fresh flower wedding mandap with white drapes, red and pink roses, and Ganesha motif by We Decor in Bengaluru',
   },
   {
-    src: HOME_PREVIEW_IMAGES.reception,
+    src: `${CLOUDINARY_BASE}reception/reception-jp-nagar-2026-12-03-1.webp`,
     label: 'Reception',
     caption: 'Stage & reception',
-    alt: 'Wedding reception floral stage and seating décor in Bengaluru',
+    alt: 'Wedding reception stage with pastel pink and white rose arch, crystal chandelier, and gold couple sofa in Bengaluru',
   },
   {
-    src: HOME_PREVIEW_IMAGES.outdoor,
-    label: 'Proposal',
-    caption: 'Romantic setups',
-    alt: 'Romantic outdoor proposal décor with lights and flowers in Bangalore',
+    src: `${CLOUDINARY_BASE}bridal-entry/bridal-entry-rt-nagar-2026-12-03-1.webp`,
+    label: 'Bridal entry',
+    caption: 'Phoolon ki chadar & doli',
+    alt: 'Fresh flower phoolon ki chadar and doli canopy with peach roses and jasmine strings by We Decor in Bengaluru',
+  },
+  {
+    src: `${CLOUDINARY_BASE}car/car-jp-nagar-2026-12-03-1.webp`,
+    label: 'Wedding car',
+    caption: 'Fresh flower wedding car',
+    alt: 'White wedding car bonnet floral decoration with peach roses, white chrysanthemums, and gold net ribbon in Bengaluru',
   },
 ] as const;
 
 export default function HomeGalleryPreview() {
   return (
-    <section className="lux-section bg-lux-elevated border-y border-white/[0.06]">
+    <section className="lux-section bg-lux-elevated border-y border-lux-line">
       <div className="lux-container">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
           <div>
@@ -47,7 +53,9 @@ export default function HomeGalleryPreview() {
             <figure
               key={img.src}
               className={`group relative overflow-hidden rounded-[4px] border border-lux-gold/10 ${
-                i === 0 ? 'col-span-2 row-span-2 aspect-square' : 'aspect-[4/5]'
+                i === 0
+                  ? 'col-span-2 row-span-2 aspect-square md:aspect-auto md:h-full'
+                  : 'aspect-[4/5]'
               }`}
             >
               <Image
@@ -58,8 +66,8 @@ export default function HomeGalleryPreview() {
                 sizes={i === 0 ? '(max-width: 768px) 100vw, 50vw' : '(max-width: 768px) 50vw, 25vw'}
                 loading="lazy"
               />
-              <figcaption className="absolute bottom-0 inset-x-0 p-3 bg-gradient-to-t from-lux-bg to-transparent">
-                <span className="text-xs text-lux-secondary">{img.caption}</span>
+              <figcaption className="absolute bottom-0 inset-x-0 p-3 bg-gradient-to-t from-[#23262B]/92 via-[#23262B]/55 to-transparent">
+                <span className="text-xs text-[#FBF7EF]">{img.caption}</span>
               </figcaption>
             </figure>
           ))}

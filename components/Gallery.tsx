@@ -22,7 +22,8 @@ export default function Gallery() {
 
   const filtered: WorkImage[] = useMemo(() => {
     const raw = occasion ? WORK.filter((w) => w.occasion === occasion) : WORK;
-    return diversifyWorkImages(raw);
+    const newestFirst = [...raw].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
+    return diversifyWorkImages(newestFirst);
   }, [occasion]);
 
   const shown = filtered.slice(0, visible);
@@ -36,7 +37,7 @@ export default function Gallery() {
 
   return (
     <div className="space-y-10">
-      <div className="flex flex-col gap-4 border-b border-white/[0.08] pb-5">
+      <div className="flex flex-col gap-4 border-b border-lux-line pb-5">
         <nav
           aria-label="Filter gallery by occasion"
           className="flex flex-nowrap gap-2.5 overflow-x-auto overscroll-x-contain -mx-6 px-6 pb-1 text-sm text-lux-secondary md:mx-0 md:flex-wrap md:overflow-visible md:px-0 md:pb-0"
@@ -48,7 +49,7 @@ export default function Gallery() {
             className={
               occasion === null
                 ? 'shrink-0 min-h-11 rounded-[4px] border border-lux-gold bg-lux-gold/15 px-4 py-2 text-lux-ivory font-medium transition-colors'
-                : 'shrink-0 min-h-11 rounded-[4px] border border-white/[0.1] bg-lux-elevated/60 px-4 py-2 text-lux-secondary hover:border-lux-gold/40 hover:text-lux-ivory transition-colors'
+                : 'shrink-0 min-h-11 rounded-[4px] border border-lux-line bg-lux-elevated/60 px-4 py-2 text-lux-secondary hover:border-lux-gold/40 hover:text-lux-ivory transition-colors'
             }
           >
             All <span className="ml-1 text-xs text-lux-gold">({WORK.length})</span>
@@ -65,10 +66,10 @@ export default function Gallery() {
                 className={
                   active
                     ? 'shrink-0 min-h-11 rounded-[4px] border border-lux-gold bg-lux-gold/15 px-4 py-2 text-lux-ivory font-medium transition-colors'
-                    : 'shrink-0 min-h-11 rounded-[4px] border border-white/[0.1] bg-lux-elevated/60 px-4 py-2 text-lux-secondary hover:border-lux-gold/40 hover:text-lux-ivory transition-colors'
+                    : 'shrink-0 min-h-11 rounded-[4px] border border-lux-line bg-lux-elevated/60 px-4 py-2 text-lux-secondary hover:border-lux-gold/40 hover:text-lux-ivory transition-colors'
                 }
               >
-                {label} <span className="ml-1 text-xs text-lux-gold/80">({count})</span>
+                {label} <span className="ml-1 text-xs text-lux-gold">({count})</span>
               </button>
             );
           })}

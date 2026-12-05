@@ -19,7 +19,7 @@ const pillars = [
 
 export default function HomeWhy() {
   return (
-    <section className="lux-section lux-section-alt border-y border-white/[0.08]">
+    <section className="lux-section lux-section-alt border-y border-lux-line">
       <div className="lux-container">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-start">
           <div className="lg:col-span-5 lux-reveal">

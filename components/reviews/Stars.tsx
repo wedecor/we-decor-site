@@ -21,7 +21,7 @@ export default function Stars({
         <svg
           key={i}
           viewBox="0 0 20 20"
-          className={`${dimension} ${i < rounded ? 'text-lux-gold' : 'text-white/20'}`}
+          className={`${dimension} ${i < rounded ? 'text-lux-gold' : 'text-[#23262B]/25'}`}
           fill="currentColor"
           aria-hidden="true"
         >

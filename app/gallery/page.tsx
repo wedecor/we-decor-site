@@ -59,14 +59,14 @@ export default function GalleryPage() {
         title="Celebration gallery"
         description="Editorial glimpses of weddings, haldi, birthdays, and corporate atmospheres — composed across Bengaluru."
       />
-      <section className="lux-section pt-0 pb-16 md:pb-20 lux-section-alt border-t border-white/[0.06]">
+      <section className="lux-section pt-0 pb-16 md:pb-20 lux-section-alt border-t border-lux-line">
         <div className="lux-container">
           <Gallery />
         </div>
       </section>
 
       {/* CTA section — Gallery has high engagement (41.7s avg) but needs a conversion path */}
-      <section className="lux-section bg-lux-bg border-t border-white/[0.06]">
+      <section className="lux-section bg-lux-bg border-t border-lux-line">
         <div className="lux-container max-w-3xl text-center">
           <p className="lux-eyebrow mb-3">Get started</p>
           <h2 className="lux-heading-sm mb-4">Love what you see?</h2>
@@ -81,7 +81,7 @@ export default function GalleryPage() {
               source="gallery_cta"
               target="_blank"
               rel="noopener noreferrer"
-              className="lux-btn-primary"
+              className="lux-btn-whatsapp"
             >
               WhatsApp for a quote
             </TrackedWhatsAppLink>

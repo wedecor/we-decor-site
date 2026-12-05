@@ -8,9 +8,10 @@ const services = [
   {
     title: 'Haldi Decoration',
     tag: `Haldi decoration at home & halls — from ₹${FLORAL_START_INR.toLocaleString('en-IN')}`,
-    image: SERVICE_IMAGES.haldi,
+    image:
+      'https://res.cloudinary.com/dux3m2saz/image/upload/f_auto,q_auto/we-decor/web-set/haldi/haldi-bengaluru-2026-12-04-1.webp',
     href: '/services/haldi-decoration',
-    alt: 'Marigold and gold haldi ceremony backdrop in Bengaluru',
+    alt: 'Outdoor lawn Haldi marigold canopy with yellow drapes and golden lotus urlis by We Decor in Bengaluru',
   },
   {
     title: 'Engagement Stage',
@@ -22,9 +23,10 @@ const services = [
   {
     title: 'Wedding Decorators',
     tag: 'From ₹5,000 · Mandap & reception',
-    image: '/home-preview/reception.webp',
+    image:
+      'https://res.cloudinary.com/dux3m2saz/image/upload/f_auto,q_auto/we-decor/web-set/wedding/wedding-jp-nagar-2026-12-03-1.webp',
     href: '/services/wedding-setup',
-    alt: 'Wedding reception stage décor with floral backdrop in Bengaluru',
+    alt: 'Fresh flower wedding mandap with white drapes and rose pillar clusters by We Decor in Bengaluru',
   },
   {
     title: 'Birthday Decoration',
@@ -98,14 +100,8 @@ export default function HomeServices() {
                       unoptimized={service.image.startsWith('/work/')}
                     />
                     <div className="absolute inset-0 lux-overlay-cinematic opacity-95 group-hover:opacity-100 transition-opacity duration-500" />
-                    <div className="absolute bottom-0 inset-x-0 p-6">
-                      {/*
-                        gold/90 over a photograph measures 3.59:1 where the
-                        image blows out behind it — the overlay only darkens by
-                        0.72, it does not flatten the photo. gold-soft keeps the
-                        gold voice and holds 5.78:1 against the brightest frame
-                        in the set. Never put lux-gold on a photo at this size.
-                      */}
+                    <div className="lux-on-photo absolute bottom-0 inset-x-0 p-6">
+                      {/* Small caption over photo uses bright gold pinned via .lux-on-photo */}
                       <p className="text-xs tracking-lux uppercase text-lux-gold-soft mb-1">
                         {service.tag}
                       </p>
@@ -117,7 +113,7 @@ export default function HomeServices() {
             </li>
           ))}
         </ul>
-        <div className="mt-12 pt-10 border-t border-white/[0.08] text-center">
+        <div className="mt-12 pt-10 border-t border-lux-line text-center">
           <p className="text-xs uppercase tracking-lux text-lux-muted mb-5">
             More decoration services across Bengaluru
           </p>
@@ -126,7 +122,7 @@ export default function HomeServices() {
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  className="text-sm text-lux-secondary hover:text-lux-gold-soft transition-colors duration-300"
+                  className="inline-flex min-h-[44px] items-center text-sm text-lux-secondary hover:text-lux-gold-soft transition-colors duration-300"
                 >
                   {item.label}
                 </Link>

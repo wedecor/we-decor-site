@@ -19,7 +19,7 @@ export default function HomeContact() {
             <TrackedPhoneLink
               href={`tel:${tel[0].raw}`}
               source="home_contact_primary"
-              className="font-display text-2xl text-lux-gold hover:underline"
+              className="inline-flex min-h-[44px] items-center w-fit font-display text-2xl text-lux-gold hover:underline"
             >
               {tel[0].label}
             </TrackedPhoneLink>
@@ -40,7 +40,7 @@ export default function HomeContact() {
             <TrackedPhoneLink
               href={`tel:${tel[1].raw}`}
               source="home_contact_secondary"
-              className="font-display text-2xl text-lux-ivory hover:text-lux-gold"
+              className="inline-flex min-h-[44px] items-center w-fit font-display text-2xl text-lux-ivory hover:text-lux-gold"
             >
               {tel[1].label}
             </TrackedPhoneLink>

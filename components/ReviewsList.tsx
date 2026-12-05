@@ -54,11 +54,11 @@ export default async function ReviewsList() {
         and aria-hidden by its own admission. Same correction as the homepage
         testimonials: hairline rules, nothing competing with the words.
       */}
-      <ul className="list-none p-0 m-0 border-t border-white/[0.08] md:grid md:grid-cols-2 lg:grid-cols-3">
+      <ul className="list-none p-0 m-0 border-t border-lux-line md:grid md:grid-cols-2 lg:grid-cols-3">
         {data.reviews.map((review) => (
           <li
             key={`${review.author}-${review.datePublished}`}
-            className="border-b border-white/[0.08] md:border-r md:last:border-r-0 lg:[&:nth-child(3n)]:border-r-0"
+            className="border-b border-lux-line md:border-r md:last:border-r-0 lg:[&:nth-child(3n)]:border-r-0"
           >
             <figure className="flex h-full flex-col py-9 md:px-7 lg:px-8">
               <Stars rating={review.rating} className="mb-5" />

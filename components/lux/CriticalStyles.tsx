@@ -1,19 +1,19 @@
-/** Inline critical CSS — layout survives dev Tailwind hiccups */
+/** Inline critical CSS — first paint is ivory, before Tailwind hydrates. */
 export default function CriticalStyles() {
   return (
     <style
       dangerouslySetInnerHTML={{
         __html: `
           :root {
-            --lux-bg: #0f0a12;
-            --lux-elevated: #262030;
-            --lux-ivory: #f5f0e6;
+            --lux-bg: #fbf7ef;
+            --lux-elevated: #f4efe4;
+            --lux-ivory: #23262b;
+            --lux-ink: #23262b;
             /* Must match --lux-secondary in globals.css and textSecondary in
-               lib/design/tokens.ts. It was #c9c2b8 here and #d4cdc3 there, so
-               every page rendered body text one shade darker on first paint and
-               shifted after hydration. Three files, one value. */
-            --lux-secondary: #d4cdc3;
-            --lux-gold: #c8a96b;
+               lib/design/tokens.ts. Three files, one value, or body text
+               shifts a shade after hydration. */
+            --lux-secondary: #666a6e;
+            --lux-gold: #81632c;
             --nav-height: 4.25rem;
           }
           @media (min-width: 768px) {
@@ -42,21 +42,29 @@ export default function CriticalStyles() {
             min-height: 100vh; min-height: 100svh;
           }
           @media (min-width: 768px) {
-            .lux-hero-root { aspect-ratio: 16 / 9; min-height: 0; }
+            .lux-hero-root { aspect-ratio: 16 / 9; min-height: max(56.25vw, 39rem); }
           }
           .lux-hero-media { position: absolute; inset: 0; z-index: 0; overflow: hidden; }
           .lux-hero-media img { object-fit: cover !important; width: 100% !important; height: 100% !important; }
           .lux-hero-content {
             position: relative; z-index: 2; width: 100%; max-width: 72rem;
-            margin: 0 auto; padding: 1.5rem 1.5rem 6.75rem;
+            margin: 0 auto; padding: calc(var(--nav-height) + 1.5rem) 1.5rem 6.75rem;
+            color: #fbf7ef;
           }
           @media (min-width: 768px) {
-            .lux-hero-content { padding: 3rem 1.5rem 5rem; }
+            .lux-hero-content { padding: calc(var(--nav-height) + 2rem) 1.5rem 5rem; }
           }
           .lux-nav-shell {
             position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-            background: rgba(15, 10, 18, 0.78); backdrop-filter: blur(14px);
-            border-bottom: 1px solid rgba(255,255,255,0.04);
+            background: rgba(251, 247, 239, 0.98);
+            border-bottom: 1px solid rgba(228, 182, 82, 0.45);
+          }
+          @media (min-width: 768px) {
+            .lux-nav-shell {
+              background: rgba(251, 247, 239, 0.92);
+              backdrop-filter: blur(14px);
+              -webkit-backdrop-filter: blur(14px);
+            }
           }
         `,
       }}

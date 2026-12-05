@@ -4,8 +4,8 @@
   "description": "Bangalore's trusted decor experts for weddings, birthdays, haldi, and more. Professional event decoration with customized quotes.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0f0a12",
-  "theme_color": "#0f0a12",
+  "background_color": "#fbf7ef",
+  "theme_color": "#fbf7ef",
   "orientation": "portrait-primary",
   "icons": [
     {

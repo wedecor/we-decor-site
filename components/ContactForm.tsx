@@ -155,6 +155,25 @@ export default function ContactForm({ eventTypes, areas }: ContactFormProps) {
         setErrors(fieldErrors);
         setSubmitState('error');
         setStatusMessage('');
+        requestAnimationFrame(() => {
+          const ordered: readonly FieldKey[] = [
+            'name',
+            'phone',
+            'eventType',
+            'eventDate',
+            'location',
+            'message',
+          ];
+          const firstKey = ordered.find((k) => fieldErrors[k]);
+          if (!firstKey) return;
+          const id =
+            firstKey === 'eventType'
+              ? 'eventType-search'
+              : firstKey === 'location'
+                ? 'location-search'
+                : firstKey;
+          formRef.current?.querySelector<HTMLElement>(`#${id}`)?.focus();
+        });
         if (!code || !NO_FALLBACK_CODES.has(code)) {
           const serverUrl = data?.error?.whatsappUrl as string | undefined;
           setFallbackWaUrl(
@@ -219,7 +238,7 @@ export default function ContactForm({ eventTypes, areas }: ContactFormProps) {
 
       <div>
         <label htmlFor="name" className="lux-label">
-          Your name <span className="text-lux-gold/70">*</span>
+          Your name <span className="text-lux-gold">*</span>
         </label>
         <input
           id="name"
@@ -232,7 +251,7 @@ export default function ContactForm({ eventTypes, areas }: ContactFormProps) {
           className="lux-input"
         />
         {errors.name ? (
-          <p id="name-error" className="text-lux-gold-deep text-xs mt-1" role="alert">
+          <p id="name-error" className="text-lux-error text-xs mt-1 font-medium" role="alert">
             {errors.name}
           </p>
         ) : null}
@@ -240,7 +259,7 @@ export default function ContactForm({ eventTypes, areas }: ContactFormProps) {
 
       <div>
         <label htmlFor="phone" className="lux-label">
-          Phone <span className="text-lux-gold/70">*</span>
+          Phone <span className="text-lux-gold">*</span>
         </label>
         <input
           id="phone"
@@ -255,7 +274,7 @@ export default function ContactForm({ eventTypes, areas }: ContactFormProps) {
           className="lux-input"
         />
         {errors.phone ? (
-          <p id="phone-error" className="text-lux-gold-deep text-xs mt-1" role="alert">
+          <p id="phone-error" className="text-lux-error text-xs mt-1 font-medium" role="alert">
             {errors.phone}
           </p>
         ) : null}
@@ -269,7 +288,7 @@ export default function ContactForm({ eventTypes, areas }: ContactFormProps) {
 
       <div>
         <label htmlFor="message" className="lux-label">
-          Remark
+          Event notes (optional)
         </label>
         <textarea
           id="message"
@@ -277,11 +296,11 @@ export default function ContactForm({ eventTypes, areas }: ContactFormProps) {
           rows={4}
           aria-invalid={!!errors.message}
           aria-describedby={errors.message ? 'message-error' : undefined}
-          placeholder="Anything we should know"
+          placeholder="Theme, venue, or budget range (optional)"
           className="lux-input resize-none min-h-[96px]"
         />
         {errors.message ? (
-          <p id="message-error" className="text-lux-gold-deep text-xs mt-1" role="alert">
+          <p id="message-error" className="text-lux-error text-xs mt-1 font-medium" role="alert">
             {errors.message}
           </p>
         ) : null}
@@ -296,7 +315,7 @@ export default function ContactForm({ eventTypes, areas }: ContactFormProps) {
             onError={resetTurnstile}
           />
           {errors.turnstile ? (
-            <p className="text-lux-gold-deep text-xs mt-1" role="alert">
+            <p className="text-lux-error text-xs mt-1 font-medium" role="alert">
               {errors.turnstile}
             </p>
           ) : null}
@@ -304,7 +323,7 @@ export default function ContactForm({ eventTypes, areas }: ContactFormProps) {
       ) : null}
 
       {errors._form ? (
-        <p className="text-lux-gold-deep text-sm" role="alert">
+        <p className="text-lux-error text-sm font-medium" role="alert">
           {errors._form}
         </p>
       ) : null}
@@ -330,17 +349,17 @@ export default function ContactForm({ eventTypes, areas }: ContactFormProps) {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="w-full lux-btn-primary disabled:opacity-60 disabled:cursor-not-allowed"
+        className="w-full lux-btn-primary disabled:opacity-75 disabled:cursor-not-allowed"
       >
         {isSubmitting ? 'Sending…' : 'Submit enquiry'}
       </button>
 
-      <div className="pt-4 border-t border-white/[0.05]">
-        <p className="text-xs text-lux-text-muted mb-2 tracking-wide">Direct line</p>
+      <div className="pt-4 border-t border-lux-line">
+        <p className="text-xs text-lux-text-muted mb-1 tracking-wide">Direct line</p>
         <TrackedWhatsAppLink
           href={CONTACT.waUrl()}
           source="contact_form_direct_line"
-          className="inline-flex items-center text-lux-gold font-light hover:text-lux-gold-soft transition-colors duration-500"
+          className="inline-flex min-h-[44px] items-center text-lux-gold font-light hover:underline transition-colors duration-300"
           target="_blank"
           rel="noopener noreferrer"
         >

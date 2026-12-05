@@ -26,7 +26,7 @@ export default function PageHero({
   centered = false,
 }: PageHeroProps) {
   return (
-    <header className={`lux-page-hero ${centered ? 'text-center' : ''}`}>
+    <section className={`lux-page-hero ${centered ? 'text-center' : ''}`}>
       {/*
         Two boxes, not one. `.lux-container` carries `mx-auto` in its own
         @apply, so putting `max-w-3xl` on the same element just shrank the
@@ -47,6 +47,6 @@ export default function PageHero({
           {children}
         </div>
       </div>
-    </header>
+    </section>
   );
 }

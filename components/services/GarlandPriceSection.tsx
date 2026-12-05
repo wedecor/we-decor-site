@@ -10,7 +10,7 @@ export default function GarlandPriceSection({ slug }: { slug: string }) {
   const hasSameDay = GARLAND_PRICES.some((entry) => entry.sameDay);
 
   return (
-    <section className="lux-section bg-lux-bg border-t border-white/[0.06]">
+    <section className="lux-section bg-lux-bg border-t border-lux-line">
       <div className="lux-container max-w-4xl">
         <h2 className="lux-heading-sm mb-3">Garlands, gajre &amp; bouquet range</h2>
         <p className="mb-3 text-sm md:text-base text-lux-ivory">
@@ -24,7 +24,7 @@ export default function GarlandPriceSection({ slug }: { slug: string }) {
         <div className="lux-panel overflow-x-auto mt-6">
           <table className="w-full text-left border-collapse text-sm md:text-base">
             <thead>
-              <tr className="border-b border-white/10 text-lux-muted">
+              <tr className="border-b border-lux-line text-lux-muted">
                 <th className="py-3.5 px-5 font-medium">Item</th>
                 <th className="py-3.5 px-5 font-medium">Price</th>
                 <th className="py-3.5 px-5 font-medium text-right">Order</th>
@@ -32,7 +32,7 @@ export default function GarlandPriceSection({ slug }: { slug: string }) {
             </thead>
             <tbody>
               {GARLAND_PRICES.map((entry) => (
-                <tr key={entry.item} className="border-b border-white/[0.06] last:border-b-0">
+                <tr key={entry.item} className="border-b border-lux-line last:border-b-0">
                   <td className="py-4 px-5 text-lux-ivory">{entry.item}</td>
                   <td className="py-4 px-5">
                     {entry.price !== null ? (

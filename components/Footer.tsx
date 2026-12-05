@@ -21,7 +21,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-16">
           <div className="md:col-span-4 space-y-7">
             <BrandLockup variant="footer" asLink />
-            <p className="font-display text-xl md:text-2xl font-light text-lux-ivory/95 italic leading-relaxed max-w-sm">
+            <p className="font-display text-xl md:text-2xl font-normal text-lux-ivory leading-relaxed max-w-sm">
               Designed for unforgettable celebrations.
             </p>
             <p className="lux-body-sm max-w-xs text-lux-secondary">
@@ -33,7 +33,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              <span className="flex h-9 w-9 items-center justify-center rounded-[4px] bg-lux-muted/60 text-lux-gold">
+              <span className="flex h-9 w-9 items-center justify-center rounded-[4px] bg-lux-ivory text-lux-bg">
                 <svg width={15} height={15} fill="currentColor" viewBox="0 0 24 24" aria-hidden>
                   <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5A4.25 4.25 0 0 0 20.5 16.25v-8.5A4.25 4.25 0 0 0 16.25 3.5zm4.25 3.25a5.25 5.25 0 1 1 0 10.5a5.25 5.25 0 0 1 0-10.5zm0 1.5a3.75 3.75 0 1 0 0 7.5a3.75 3.75 0 0 0 0-7.5zm5.25.75a1 1 0 1 1 0 2a1 1 0 0 1 0-2z" />
                 </svg>
@@ -134,17 +134,17 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="lux-divider mt-16 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-lux-secondary/80 font-light tracking-wide">
+        <div className="lux-divider mt-16 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-lux-secondary font-light tracking-wide">
           <p className="flex items-center gap-3">
             <span>© {new Date().getFullYear()} We Decor Events</span>
-            <span aria-hidden className="text-lux-secondary/40">
+            <span aria-hidden className="text-lux-secondary">
               ·
             </span>
             <Link href="/privacy" className="lux-footer-link">
               Privacy
             </Link>
           </p>
-          <p className="uppercase tracking-tagline text-lux-secondary/80">{BRAND.taglineDisplay}</p>
+          <p className="uppercase tracking-tagline text-lux-secondary">{BRAND.taglineDisplay}</p>
         </div>
       </div>
     </footer>

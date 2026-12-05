@@ -57,7 +57,7 @@ export default async function HomeTestimonials() {
           Now the quotes sit on the page separated by hairline rules. Nothing
           competes with the words, which are the only thing of value here.
         */}
-        <ul className="list-none p-0 m-0 divide-y divide-white/[0.08] border-y border-white/[0.08] md:grid md:grid-cols-3 md:divide-y-0 md:divide-x md:border-y-0 md:border-t">
+        <ul className="list-none p-0 m-0 divide-y divide-lux-line border-y border-lux-line md:grid md:grid-cols-3 md:divide-y-0 md:divide-x md:border-y-0 md:border-t">
           {featured.map((review, index) => (
             <li key={review.author}>
               <FadeIn delay={index * 0.05}>

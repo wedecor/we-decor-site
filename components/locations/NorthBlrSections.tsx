@@ -52,7 +52,7 @@ export default function NorthBlrSections({
               <Link
                 key={item.href}
                 href={item.href}
-                className="inline-flex min-h-[44px] items-center rounded-full border border-white/10 bg-white/[0.03] px-4 py-2 text-sm text-lux-ivory hover:border-lux-gold/50 hover:text-lux-gold transition-colors"
+                className="inline-flex min-h-[44px] items-center rounded-[4px] border border-lux-line bg-white px-4 py-2 text-sm text-lux-ivory hover:border-lux-gold hover:text-lux-gold transition-colors"
               >
                 {item.label}
               </Link>
@@ -83,7 +83,7 @@ export default function NorthBlrSections({
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {photos.map((photo) => (
                 <figure key={photo.src} className="m-0">
-                  <div className="relative aspect-[4/3] overflow-hidden rounded-xl border border-white/10 bg-lux-elevated">
+                  <div className="relative aspect-[4/3] overflow-hidden rounded-[4px] border border-lux-line bg-lux-elevated">
                     <Image
                       src={photo.src}
                       alt={photo.alt}
@@ -107,25 +107,25 @@ export default function NorthBlrSections({
         <div className="lux-surface p-6 md:p-8">
           <h2 className="lux-heading-sm mb-4">Transparent starting prices</h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
-            <div className="rounded-xl border border-white/10 bg-white/[0.02] p-4">
+            <div className="rounded-[4px] border border-lux-line bg-lux-elevated/80 p-4">
               <p className="text-lux-muted">Garland orders</p>
               <p className="mt-1 text-lg font-medium text-lux-gold">
                 From {formatInr(GARLAND_START_INR)}
               </p>
             </div>
-            <div className="rounded-xl border border-white/10 bg-white/[0.02] p-4">
+            <div className="rounded-[4px] border border-lux-line bg-lux-elevated/80 p-4">
               <p className="text-lux-muted">Car decoration</p>
               <p className="mt-1 text-lg font-medium text-lux-gold">
                 From {formatInr(CAR_START_INR)}
               </p>
             </div>
-            <div className="rounded-xl border border-white/10 bg-white/[0.02] p-4">
+            <div className="rounded-[4px] border border-lux-line bg-lux-elevated/80 p-4">
               <p className="text-lux-muted">Birthday &amp; balloon</p>
               <p className="mt-1 text-lg font-medium text-lux-gold">
                 From {formatInr(BALLOON_START_INR)}
               </p>
             </div>
-            <div className="rounded-xl border border-white/10 bg-white/[0.02] p-4">
+            <div className="rounded-[4px] border border-lux-line bg-lux-elevated/80 p-4">
               <p className="text-lux-muted">Nikah, haldi &amp; stage</p>
               <p className="mt-1 text-lg font-medium text-lux-gold">
                 From {formatInr(FLORAL_START_INR)}
@@ -144,7 +144,7 @@ export default function NorthBlrSections({
               {reviews.map((review, idx) => (
                 <blockquote
                   key={idx}
-                  className="m-0 rounded-xl border border-white/10 bg-white/[0.02] p-5"
+                  className="m-0 rounded-[4px] border border-lux-line bg-lux-elevated/80 p-5"
                 >
                   <p className="text-sm md:text-base text-lux-ivory leading-relaxed">
                     “{review.text}”
@@ -178,7 +178,7 @@ export default function NorthBlrSections({
             <h2 className="lux-heading-sm mb-6">{areaName} decoration FAQs</h2>
             <dl className="space-y-4 m-0">
               {localFaqs.map((faq, idx) => (
-                <div key={idx} className="border-b border-white/10 pb-4 last:border-b-0 last:pb-0">
+                <div key={idx} className="border-b border-lux-line pb-4 last:border-b-0 last:pb-0">
                   <dt className="font-medium text-lux-ivory">{faq.q}</dt>
                   <dd className="mt-1.5 ml-0 text-sm text-lux-muted">{faq.a}</dd>
                 </div>

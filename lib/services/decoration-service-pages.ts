@@ -1313,7 +1313,7 @@ const LEGACY_DECORATION_SERVICE_PAGES: Record<
     },
     title: 'Wedding & Mandap Decor Bangalore — From ₹5,000',
     description:
-      'Wedding stage, fresh floral mandaps & entrance arches in Bangalore from ₹5,000. Free site visit, 10% advance. 4.9★ (83 Google reviews).',
+      'Wedding stage, fresh floral mandaps & entrance arches in Bangalore from ₹5,000. Free site visit, on-time setup. 4.9★ (83 Google reviews).',
     serviceType: 'Wedding decoration',
     ogImage: '/work/wedding/wedding-reception-floral-backdrop-bangalore.webp',
     coreServiceId: 'wedding-decoration',

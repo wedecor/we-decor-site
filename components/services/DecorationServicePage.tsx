@@ -31,7 +31,7 @@ const GOOGLE_MAPS_REVIEWS_URL = 'https://www.google.com/maps?cid=136389418469704
 const INLINE_LIST =
   'flex flex-wrap gap-x-5 gap-y-2 list-none p-0 m-0 text-sm text-lux-secondary ' +
   "[&>li:not(:last-child)]:after:content-['·'] [&>li:not(:last-child)]:after:ml-5 " +
-  '[&>li:not(:last-child)]:after:text-lux-gold/40';
+  '[&>li:not(:last-child)]:after:text-lux-gold';
 
 type Props = {
   config: DecorationServicePageConfig;
@@ -177,6 +177,7 @@ export default function DecorationServicePage({ config }: Props) {
             alt={`${config.headline} — event decoration by We Decor in Bangalore`}
             fill
             priority
+            fetchPriority="high"
             className="object-cover object-center lux-image-cinematic"
             sizes="100vw"
             quality={75}
@@ -185,7 +186,7 @@ export default function DecorationServicePage({ config }: Props) {
           <div className="absolute inset-0 lux-hero-cinematic-side opacity-85" aria-hidden />
           <div className="absolute inset-0 lux-hero-vignette" aria-hidden />
 
-          <div className="relative z-10 w-full lux-container pb-14 md:pb-20">
+          <div className="lux-on-photo relative z-10 w-full lux-container pb-14 md:pb-20">
             <SiteBreadcrumbs
               className="mb-6 text-lux-muted/90"
               items={decorationServiceCrumbs(config)}
@@ -259,7 +260,7 @@ export default function DecorationServicePage({ config }: Props) {
         ) : null}
 
         {/* 3. What we set up */}
-        <section className="lux-section-tight lux-section-alt border-y border-white/[0.06]">
+        <section className="lux-section-tight lux-section-alt border-y border-lux-line">
           <div className="lux-container">
             <p className="lux-eyebrow mb-3">Included in a setup</p>
             <h2 className="lux-heading-sm mb-10">What we set up</h2>
@@ -296,7 +297,7 @@ export default function DecorationServicePage({ config }: Props) {
         </section>
 
         {/* 5. Recent setup */}
-        <section className="lux-section-tight lux-section-alt border-y border-white/[0.06]">
+        <section className="lux-section-tight lux-section-alt border-y border-lux-line">
           <div className="lux-container lux-measure">
             {compact.recentSetup ? (
               <>
@@ -339,7 +340,7 @@ export default function DecorationServicePage({ config }: Props) {
         </section>
 
         {/* 7. FAQ */}
-        <section className="lux-section-tight lux-section-alt border-y border-white/[0.06]">
+        <section className="lux-section-tight lux-section-alt border-y border-lux-line">
           <div className="lux-container lux-measure">
             <p className="lux-eyebrow mb-3">FAQ</p>
             <h2 className="lux-heading-sm mb-10">Common questions</h2>
@@ -363,8 +364,8 @@ export default function DecorationServicePage({ config }: Props) {
 
         {/* 8. Final CTA + 3-4 related services */}
         <section className="lux-section bg-lux-bg" id="contact">
-          <div className="lux-container lux-measure">
-            <div className="lux-panel p-10 md:p-14 text-center">
+          <div className="lux-container">
+            <div className="lux-panel max-w-3xl mx-auto p-10 md:p-14 text-center">
               <p className="lux-eyebrow mb-4">Book your date</p>
               <h2 className="lux-heading-sm mb-5">Send your date and venue photo</h2>
               <p className="text-lux-muted leading-relaxed max-w-lg mx-auto">
@@ -385,7 +386,7 @@ export default function DecorationServicePage({ config }: Props) {
                   Call {CONTACT.displayNumbers[0]}
                 </TrackedPhoneLink>
               </div>
-              <div className="mt-10 pt-8 border-t border-white/[0.08]">
+              <div className="mt-10 pt-8 border-t border-lux-line">
                 <p className="text-xs uppercase tracking-[0.18em] text-lux-muted mb-4">
                   Related services
                 </p>
@@ -406,10 +407,9 @@ export default function DecorationServicePage({ config }: Props) {
         <NikahValimaExtras slug={config.slug} />
         <RoomNikahSection slug={config.slug} />
         <GarlandPriceSection slug={config.slug} />
-        <HowWeWorkAndCancellation />
         <HaldiPackagesSection slug={config.slug} />
 
-        <div className="fixed bottom-0 inset-x-0 z-40 p-4 pb-[max(1rem,env(safe-area-inset-bottom))] md:hidden bg-lux-bg/96 border-t border-white/[0.06]">
+        <div className="fixed bottom-0 inset-x-0 z-40 p-4 pb-[max(1rem,env(safe-area-inset-bottom))] md:hidden bg-lux-bg border-t border-[#E4B652]">
           <div className="grid grid-cols-2 gap-3">
             <TrackedPhoneLink
               href={`tel:${CONTACT.primary.phone}`}
@@ -437,7 +437,7 @@ export default function DecorationServicePage({ config }: Props) {
               source={`${source}_sticky_bar`}
               target="_blank"
               rel="noopener noreferrer"
-              className="lux-btn-primary flex w-full items-center justify-center px-3 py-3.5 text-center text-sm"
+              className="lux-btn-whatsapp flex w-full items-center justify-center px-3 py-3.5 text-center text-sm"
             >
               WhatsApp quote
             </TrackedWhatsAppLink>
@@ -467,6 +467,7 @@ export default function DecorationServicePage({ config }: Props) {
           alt={`${config.headline} — event decoration by We Decor in Bangalore`}
           fill
           priority
+          fetchPriority="high"
           className="object-cover object-center lux-image-cinematic"
           sizes="100vw"
           quality={75}
@@ -475,7 +476,7 @@ export default function DecorationServicePage({ config }: Props) {
         <div className="absolute inset-0 lux-hero-cinematic-side opacity-85" aria-hidden />
         <div className="absolute inset-0 lux-hero-vignette" aria-hidden />
 
-        <div className="relative z-10 w-full lux-container pb-16 md:pb-24">
+        <div className="lux-on-photo relative z-10 w-full lux-container pb-16 md:pb-24">
           <SiteBreadcrumbs
             className="mb-6 text-lux-muted/90"
             items={decorationServiceCrumbs(config)}
@@ -569,7 +570,7 @@ export default function DecorationServicePage({ config }: Props) {
           <div className="grid md:grid-cols-3 gap-8 md:gap-10">
             {whyChoose.map((item, i) => (
               <div key={item.title} className="text-center md:text-left">
-                <span className="font-display text-4xl text-lux-gold/25">
+                <span className="font-display text-4xl text-lux-gold">
                   {String(i + 1).padStart(2, '0')}
                 </span>
                 <h3 className="mt-4 font-display text-xl text-lux-ivory">{item.title}</h3>
@@ -582,7 +583,7 @@ export default function DecorationServicePage({ config }: Props) {
 
       {/* Decoration styles */}
       {config.styles?.length ? (
-        <section className="lux-section lux-section-alt border-y border-white/[0.06]">
+        <section className="lux-section lux-section-alt border-y border-lux-line">
           <div className="lux-container">
             <p className="lux-eyebrow mb-3">Styles</p>
             <h2 className="lux-heading-sm mb-14 md:mb-16">Decoration styles</h2>
@@ -592,7 +593,7 @@ export default function DecorationServicePage({ config }: Props) {
                   key={item.title}
                   className="lux-surface p-8 md:p-10 hover:border-lux-gold/20 transition-colors duration-300"
                 >
-                  <span className="text-lux-gold/60 text-xs tracking-lux uppercase">
+                  <span className="text-lux-gold text-xs tracking-lux uppercase">
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <h3 className="mt-4 font-display text-xl md:text-2xl text-lux-ivory">
@@ -605,7 +606,7 @@ export default function DecorationServicePage({ config }: Props) {
           </div>
         </section>
       ) : (
-        <section className="lux-section lux-section-alt border-y border-white/[0.06]">
+        <section className="lux-section lux-section-alt border-y border-lux-line">
           <div className="lux-container">
             <p className="lux-eyebrow mb-3">The experience</p>
             <h2 className="lux-heading-sm mb-14 md:mb-16">What we bring to your event</h2>
@@ -615,7 +616,7 @@ export default function DecorationServicePage({ config }: Props) {
                   key={item.title}
                   className="lux-surface p-8 md:p-10 hover:border-lux-gold/20 transition-colors duration-300"
                 >
-                  <span className="text-lux-gold/60 text-xs tracking-lux uppercase">
+                  <span className="text-lux-gold text-xs tracking-lux uppercase">
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <h3 className="mt-4 font-display text-xl md:text-2xl text-lux-ivory">
@@ -641,7 +642,7 @@ export default function DecorationServicePage({ config }: Props) {
                   key={item.title}
                   className="lux-surface p-8 md:p-10 hover:border-lux-gold/20 transition-colors duration-300"
                 >
-                  <span className="text-lux-gold/60 text-xs tracking-lux uppercase">
+                  <span className="text-lux-gold text-xs tracking-lux uppercase">
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <h3 className="mt-4 font-display text-xl md:text-2xl text-lux-ivory">
@@ -674,7 +675,7 @@ export default function DecorationServicePage({ config }: Props) {
 
       {/* How we customize */}
       {config.howWeCustomize?.length ? (
-        <section className="lux-section lux-section-alt border-y border-white/[0.06]">
+        <section className="lux-section lux-section-alt border-y border-lux-line">
           <div className="lux-container">
             <p className="lux-eyebrow mb-3">Bespoke planning</p>
             <h2 className="lux-heading-sm mb-6">How we customize your decoration</h2>
@@ -684,8 +685,8 @@ export default function DecorationServicePage({ config }: Props) {
             </p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
               {config.howWeCustomize.map((item, index) => (
-                <div key={item.title} className="border-t border-white/[0.08] pt-7">
-                  <span className="text-lux-gold/60 text-xs tracking-lux uppercase">
+                <div key={item.title} className="border-t border-lux-line pt-7">
+                  <span className="text-lux-gold text-xs tracking-lux uppercase">
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <h3 className="mt-4 font-display text-xl text-lux-ivory">{item.title}</h3>
@@ -705,7 +706,7 @@ export default function DecorationServicePage({ config }: Props) {
             <h2 className="lux-heading-sm mb-14">Popular decoration options</h2>
             <div className="grid sm:grid-cols-2 gap-6 md:gap-8">
               {config.popularDecorationOptions.map((item) => (
-                <div key={item.title} className="border-b border-white/[0.08] pb-6">
+                <div key={item.title} className="border-b border-lux-line pb-6">
                   <h3 className="font-display text-xl text-lux-ivory">{item.title}</h3>
                   <p className="mt-3 text-sm text-lux-muted leading-relaxed">{item.description}</p>
                 </div>
@@ -717,7 +718,7 @@ export default function DecorationServicePage({ config }: Props) {
 
       {/* Suitable venues */}
       {config.suitableVenues?.length ? (
-        <section className="lux-section lux-section-alt border-y border-white/[0.06]">
+        <section className="lux-section lux-section-alt border-y border-lux-line">
           <div className="lux-container grid lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-5">
               <p className="lux-eyebrow mb-3">Venues</p>
@@ -746,7 +747,7 @@ export default function DecorationServicePage({ config }: Props) {
                   key={item}
                   className="flex gap-3 text-sm md:text-base text-lux-muted leading-relaxed"
                 >
-                  <span className="text-lux-gold/70 shrink-0" aria-hidden>
+                  <span className="text-lux-gold shrink-0" aria-hidden>
                     —
                   </span>
                   {item}
@@ -759,7 +760,7 @@ export default function DecorationServicePage({ config }: Props) {
 
       {/* Optional add-ons */}
       {config.optionalAddOns?.length ? (
-        <section className="lux-section lux-section-alt border-y border-white/[0.06]">
+        <section className="lux-section lux-section-alt border-y border-lux-line">
           <div className="lux-container lux-measure">
             <p className="lux-eyebrow mb-3">Extras</p>
             <h2 className="lux-heading-sm mb-10">Optional add-ons</h2>
@@ -769,7 +770,7 @@ export default function DecorationServicePage({ config }: Props) {
                   key={item}
                   className="flex gap-3 text-sm md:text-base text-lux-muted leading-relaxed"
                 >
-                  <span className="text-lux-gold/70 shrink-0" aria-hidden>
+                  <span className="text-lux-gold shrink-0" aria-hidden>
                     —
                   </span>
                   {item}
@@ -798,7 +799,7 @@ export default function DecorationServicePage({ config }: Props) {
             {config.budgetConsiderations?.points?.length ? (
               <div className="grid md:grid-cols-3 gap-6 md:gap-8">
                 {config.budgetConsiderations.points.map((point) => (
-                  <div key={point.title} className="border-t border-white/[0.08] pt-7">
+                  <div key={point.title} className="border-t border-lux-line pt-7">
                     <h3 className="font-display text-xl text-lux-ivory">{point.title}</h3>
                     <p className="mt-4 text-sm text-lux-muted leading-relaxed">
                       {point.description}
@@ -823,14 +824,14 @@ export default function DecorationServicePage({ config }: Props) {
 
       {/* Booking process */}
       {config.bookingProcess?.length ? (
-        <section className="lux-section lux-section-alt border-t border-white/[0.06]">
+        <section className="lux-section lux-section-alt border-t border-lux-line">
           <div className="lux-container lux-measure">
             <p className="lux-eyebrow mb-3">Next steps</p>
             <h2 className="lux-heading-sm mb-10">Booking process</h2>
             <ol className="space-y-6 list-none p-0 m-0">
               {config.bookingProcess.map((item, index) => (
                 <li key={item.step} className="flex gap-5">
-                  <span className="font-display text-2xl text-lux-gold/40 shrink-0 w-10">
+                  <span className="font-display text-2xl text-lux-gold shrink-0 w-10">
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <div>
@@ -853,7 +854,7 @@ export default function DecorationServicePage({ config }: Props) {
             <ol className="space-y-6 list-none p-0 m-0">
               {config.setupTimeline.map((item, index) => (
                 <li key={item.step} className="flex gap-5">
-                  <span className="font-display text-2xl text-lux-gold/40 shrink-0 w-10">
+                  <span className="font-display text-2xl text-lux-gold shrink-0 w-10">
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <div>
@@ -869,13 +870,13 @@ export default function DecorationServicePage({ config }: Props) {
 
       {/* Popular themes */}
       {config.themes?.length ? (
-        <section className="lux-section lux-section-alt border-t border-white/[0.06]">
+        <section className="lux-section lux-section-alt border-t border-lux-line">
           <div className="lux-container">
             <p className="lux-eyebrow mb-3">Inspiration</p>
             <h2 className="lux-heading-sm mb-14">Popular themes</h2>
             <div className="grid sm:grid-cols-2 gap-6 md:gap-8">
               {config.themes.map((theme) => (
-                <div key={theme.name} className="border-b border-white/[0.08] pb-6">
+                <div key={theme.name} className="border-b border-lux-line pb-6">
                   <h3 className="font-display text-xl text-lux-ivory">{theme.name}</h3>
                   <p className="mt-3 text-sm text-lux-muted leading-relaxed">{theme.description}</p>
                 </div>
@@ -886,7 +887,7 @@ export default function DecorationServicePage({ config }: Props) {
       ) : null}
 
       {workPhotos.length > 0 ? (
-        <section className="lux-section lux-section-alt border-t border-white/[0.06]">
+        <section className="lux-section lux-section-alt border-t border-lux-line">
           <div className="lux-container">
             <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12 md:mb-14">
               <div>
@@ -939,13 +940,13 @@ export default function DecorationServicePage({ config }: Props) {
       ) : null}
 
       {/* Reviews */}
-      <section className="lux-section lux-section-alt border-y border-white/[0.06]">
+      <section className="lux-section lux-section-alt border-y border-lux-line">
         <div className="lux-container max-w-3xl text-center">
           <p className="lux-eyebrow mb-3">Reviews</p>
           <h2 className="lux-heading-sm mb-8">What hosts say</h2>
           {config.testimonial ? (
             <>
-              <p className="font-display text-5xl text-lux-gold/25 mb-6" aria-hidden>
+              <p className="font-display text-5xl text-lux-gold mb-6" aria-hidden>
                 &ldquo;
               </p>
               <blockquote className="font-display text-2xl md:text-[1.75rem] leading-[1.35] text-lux-ivory">
@@ -1005,7 +1006,7 @@ export default function DecorationServicePage({ config }: Props) {
         const matchingGuide = BLOG_POSTS.find((p) => p.relatedServiceHref === servicePath);
         if (!matchingGuide) return null;
         return (
-          <section className="lux-section-tight bg-lux-bg border-t border-white/[0.06]">
+          <section className="lux-section-tight bg-lux-bg border-t border-lux-line">
             <div className="lux-container lux-measure text-center">
               <p className="lux-eyebrow mb-2">Planning guide</p>
               <h2 className="lux-heading-sm mb-3">{matchingGuide.title}</h2>
@@ -1084,7 +1085,7 @@ export default function DecorationServicePage({ config }: Props) {
       <HowWeWorkAndCancellation />
       <HaldiPackagesSection slug={config.slug} />
 
-      <div className="fixed bottom-0 inset-x-0 z-40 p-4 pb-[max(1rem,env(safe-area-inset-bottom))] md:hidden bg-lux-bg/96 border-t border-white/[0.06]">
+      <div className="fixed bottom-0 inset-x-0 z-40 p-4 pb-[max(1rem,env(safe-area-inset-bottom))] md:hidden bg-lux-bg border-t border-[#E4B652]">
         <div className="grid grid-cols-2 gap-3">
           <TrackedPhoneLink
             href={`tel:${CONTACT.primary.phone}`}
@@ -1112,7 +1113,7 @@ export default function DecorationServicePage({ config }: Props) {
             source={`${source}_sticky_bar`}
             target="_blank"
             rel="noopener noreferrer"
-            className="lux-btn-primary flex w-full items-center justify-center px-3 py-3.5 text-center text-sm"
+            className="lux-btn-whatsapp flex w-full items-center justify-center px-3 py-3.5 text-center text-sm"
           >
             WhatsApp quote
           </TrackedWhatsAppLink>

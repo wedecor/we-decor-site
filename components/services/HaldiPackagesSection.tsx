@@ -8,7 +8,7 @@ export default function HaldiPackagesSection({ slug }: { slug: string }) {
   }
 
   return (
-    <section className="lux-section bg-lux-bg border-t border-white/[0.06]">
+    <section className="lux-section bg-lux-bg border-t border-lux-line">
       <div className="lux-container">
         <h2 className="lux-heading-sm mb-8">Haldi setups &amp; prices</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

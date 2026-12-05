@@ -4,18 +4,21 @@
 
 @layer base {
   :root {
-    --lux-bg: #0f0a12;
-    --lux-surface: #1a141f;
-    --lux-elevated: #262030;
-    --lux-muted-surface: #2e2638;
-    --lux-gold: #c8a96b;
-    --lux-gold-deep: #b8924a;
-    --lux-gold-soft: #e8d9b8;
-    --lux-ivory: #f5f0e6;
-    --lux-secondary: #d4cdc3;
-    --lux-text-muted: #a8a099;
-    --lux-border: rgba(200, 169, 107, 0.18);
-    --lux-divider: rgba(255, 255, 255, 0.08);
+    --lux-bg: #fbf7ef;
+    --lux-surface: #ffffff;
+    --lux-elevated: #f4efe4;
+    --lux-muted-surface: #ffffff;
+    --lux-gold: #81632c;
+    --lux-gold-deep: #6e5424;
+    --lux-gold-soft: #81632c;
+    --lux-gold-bright: #e4b652;
+    --lux-ivory: #23262b;
+    --lux-ink: #23262b;
+    --lux-secondary: #666a6e;
+    --lux-text-muted: #666a6e;
+    --lux-border: rgba(228, 182, 82, 0.45);
+    --lux-divider: rgba(35, 38, 43, 0.1);
+    --lux-error: #8f2d24;
     /* Mobile keeps the bar compact — 92px was 11% of an iPhone viewport. */
     --nav-height: 4.25rem;
   }
@@ -29,13 +32,13 @@
   html {
     scroll-behavior: smooth;
     scrollbar-width: thin;
-    scrollbar-color: rgba(200, 169, 107, 0.4) var(--lux-bg);
-    color-scheme: dark;
+    scrollbar-color: rgba(129, 99, 44, 0.55) var(--lux-bg);
+    color-scheme: light;
   }
 
   ::selection {
-    background: var(--lux-gold);
-    color: var(--lux-bg);
+    background: #81632c;
+    color: #fbf7ef;
   }
 
   body {
@@ -49,23 +52,13 @@
      */
   }
 
-  body::before {
-    content: '';
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    z-index: 0;
-    opacity: 0.02;
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  }
-
   main {
     position: relative;
     z-index: 1;
   }
 
   *:focus-visible {
-    outline: 1px solid var(--lux-gold);
+    outline: 2px solid var(--lux-gold);
     outline-offset: 2px;
   }
 
@@ -95,7 +88,7 @@
   }
 
   .lux-eyebrow {
-    @apply text-[11px] md:text-xs font-medium tracking-lux uppercase text-lux-gold;
+    @apply font-sans not-italic text-[11px] md:text-xs font-medium tracking-lux uppercase text-lux-gold;
   }
 
   .lux-heading {
@@ -211,26 +204,24 @@
    * glassmorphism tell — a fake light source on a flat surface.
    * Flat ground, one hairline, 4px.
    */
-  .lux-editorial-card {
-    background: var(--lux-elevated);
-    border: 1px solid rgba(200, 169, 107, 0.22);
+  .lux-editorial-card,
+  .lux-double-frame {
+    background: #ffffff;
+    border: 1px solid #e4b652;
     border-radius: 4px;
-    transition:
-      border-color 0.5s ease,
-      box-shadow 0.5s ease,
-      transform 0.5s ease;
+    box-shadow: inset 0 0 0 1px rgba(228, 182, 82, 0.45);
   }
 
   .lux-editorial-card:hover {
-    border-color: rgba(200, 169, 107, 0.36);
+    border-color: #e4b652;
   }
 
   .lux-panel-hover {
-    @apply transition-all duration-[600ms] ease-out;
+    @apply transition-[border-color,background-color] duration-[600ms] ease-out;
   }
 
   .lux-experience-block {
-    @apply py-14 md:py-16 border-b border-white/[0.08] last:border-b-0;
+    @apply py-14 md:py-16 border-b border-lux-line last:border-b-0;
   }
 
   .lux-experience-header {
@@ -249,24 +240,17 @@
     @apply text-[11px] tracking-lux uppercase text-lux-secondary;
   }
 
-  /*
-   * Primary action. Was a teal gradient pill with a glow shadow — the
-   * pre-gold brand colour, still sitting on every CTA on the site long after
-   * the rebrand. Gold is the brand; the button that converts should be it.
-   *
-   * Solid fill, no gradient, no glow, 4px radius. Ivory-on-teal measured
-   * 2.96:1 and failed WCAG AA outright; ink on gold is 8.71:1.
-   */
+  /* Primary CTA button — solid charcoal on ivory (#FBF7EF = 14.2:1). */
   .lux-btn-primary {
-    @apply inline-flex items-center justify-center rounded-[4px] px-8 py-3.5 text-sm font-medium tracking-wide transition-all duration-300 ease-out;
-    color: #0f0a12;
-    background: #c8a96b;
-    border: 1px solid #c8a96b;
+    @apply inline-flex items-center justify-center rounded-[4px] px-8 py-3.5 text-sm font-medium tracking-wide transition-[color,background-color,border-color,transform] duration-300 ease-out;
+    color: #fbf7ef;
+    background: #23262b;
+    border: 1px solid #23262b;
   }
 
   .lux-btn-primary:hover {
-    background: #d8bc82;
-    border-color: #d8bc82;
+    background: #343840;
+    border-color: #343840;
   }
 
   .lux-btn-primary:active {
@@ -276,18 +260,20 @@
   .lux-btn-primary:focus-visible {
     outline: none;
     box-shadow:
-      0 0 0 2px var(--lux-bg),
-      0 0 0 4px #e8d9b8;
+      0 0 0 2px #fbf7ef,
+      0 0 0 4px #81632c;
   }
 
   .lux-btn-secondary {
-    @apply inline-flex items-center justify-center rounded-[4px] border border-lux-gold/40 bg-transparent px-8 py-3.5 text-sm font-medium tracking-wide text-lux-gold-soft transition-all duration-300 ease-out;
+    @apply inline-flex items-center justify-center rounded-[4px] bg-transparent px-8 py-3.5 text-sm font-medium tracking-wide transition-[color,background-color,border-color,transform] duration-300 ease-out;
+    color: #23262b;
+    border: 1px solid rgba(35, 38, 43, 0.52);
   }
 
   .lux-btn-secondary:hover {
-    background: rgba(200, 169, 107, 0.08);
-    border-color: rgba(200, 169, 107, 0.55);
-    color: var(--lux-ivory);
+    background: #f4efe4;
+    border-color: #81632c;
+    color: #23262b;
   }
 
   .lux-btn-secondary:active {
@@ -297,20 +283,21 @@
   .lux-btn-secondary:focus-visible {
     outline: none;
     box-shadow:
-      0 0 0 2px var(--lux-bg),
-      0 0 0 4px #e8d9b8;
+      0 0 0 2px #fbf7ef,
+      0 0 0 4px #81632c;
   }
 
   .lux-btn-whatsapp {
-    @apply inline-flex items-center justify-center rounded-[4px] px-8 py-3.5 text-sm font-medium tracking-wide transition-all duration-300 ease-out;
-    color: #071a0e;
-    background: #25d366;
-    border: 1px solid #25d366;
+    @apply inline-flex items-center justify-center rounded-[4px] px-8 py-3.5 text-sm font-medium tracking-wide transition-[color,background-color,border-color,transform] duration-300 ease-out;
+    color: #fbf7ef;
+    background: #1a5c38;
+    border: 1px solid #1a5c38;
   }
 
   .lux-btn-whatsapp:hover {
-    background: #2ee070;
-    border-color: #2ee070;
+    background: #14482b;
+    border-color: #14482b;
+    color: #fbf7ef;
   }
 
   .lux-btn-whatsapp:active {
@@ -320,21 +307,21 @@
   .lux-btn-whatsapp:focus-visible {
     outline: none;
     box-shadow:
-      0 0 0 2px var(--lux-bg),
-      0 0 0 4px #e8d9b8;
+      0 0 0 2px #fbf7ef,
+      0 0 0 4px #1a5c38;
   }
 
   /* 24px radius on a soft drop shadow was the floating-card look. Hairline
      rule, near-square corners: the photograph is the subject, not its frame. */
   .lux-card-image {
-    @apply relative overflow-hidden transition-all duration-300 ease-out;
+    @apply relative overflow-hidden transition-[color,border-color] duration-300 ease-out;
     background: var(--lux-elevated);
     border: 1px solid var(--lux-border);
     border-radius: 4px;
   }
 
   .lux-card-image:hover {
-    border-color: rgba(200, 169, 107, 0.24);
+    border-color: rgba(228, 182, 82, 0.7);
   }
 
   /*
@@ -350,9 +337,9 @@
     @apply absolute inset-0 pointer-events-none;
     background: linear-gradient(
       180deg,
-      rgba(15, 10, 18, 0.12) 0%,
-      rgba(15, 10, 18, 0.34) 65%,
-      rgba(15, 10, 18, 0.72) 100%
+      rgba(35, 38, 43, 0.12) 0%,
+      rgba(35, 38, 43, 0.4) 65%,
+      rgba(35, 38, 43, 0.82) 100%
     );
   }
 
@@ -366,26 +353,26 @@
    */
   .lux-hero-scrim {
     background: linear-gradient(
-      180deg,
-      rgba(15, 10, 18, 0.52) 0%,
-      rgba(15, 10, 18, 0.4) 38%,
-      rgba(15, 10, 18, 0.88) 100%
+      to top,
+      rgba(35, 38, 43, 0.9) 0%,
+      rgba(35, 38, 43, 0.78) 55%,
+      rgba(35, 38, 43, 0.48) 100%
     );
   }
   @media (min-width: 768px) {
     .lux-hero-scrim {
       background:
         linear-gradient(
-          180deg,
-          rgba(15, 10, 18, 0.42) 0%,
-          rgba(15, 10, 18, 0.38) 48%,
-          rgba(15, 10, 18, 0.82) 100%
+          to top,
+          rgba(35, 38, 43, 0.86) 0%,
+          rgba(35, 38, 43, 0.44) 48%,
+          rgba(35, 38, 43, 0.28) 100%
         ),
         linear-gradient(
           90deg,
-          rgba(15, 10, 18, 0.7) 0%,
-          rgba(15, 10, 18, 0.32) 42%,
-          rgba(15, 10, 18, 0.08) 100%
+          rgba(35, 38, 43, 0.82) 0%,
+          rgba(35, 38, 43, 0.44) 45%,
+          rgba(35, 38, 43, 0.08) 100%
         );
     }
   }
@@ -393,24 +380,24 @@
   .lux-overlay-cinematic {
     @apply absolute inset-0 pointer-events-none;
     background: linear-gradient(
-      180deg,
-      transparent 0%,
-      rgba(15, 10, 18, 0.3) 55%,
-      rgba(15, 10, 18, 0.72) 100%
+      to top,
+      rgba(35, 38, 43, 0.82) 0%,
+      rgba(35, 38, 43, 0.35) 55%,
+      transparent 100%
     );
   }
 
   .lux-hero-vignette {
     @apply absolute inset-0 pointer-events-none;
-    background: radial-gradient(ellipse at 50% 40%, transparent 55%, rgba(15, 10, 18, 0.32) 100%);
+    background: radial-gradient(ellipse at 50% 40%, transparent 55%, rgba(35, 38, 43, 0.32) 100%);
   }
 
   .lux-hero-cinematic-side {
     @apply absolute inset-0 pointer-events-none;
     background: linear-gradient(
       90deg,
-      rgba(15, 10, 18, 0.58) 0%,
-      rgba(15, 10, 18, 0.18) 45%,
+      rgba(35, 38, 43, 0.62) 0%,
+      rgba(35, 38, 43, 0.22) 45%,
       transparent 100%
     );
   }
@@ -420,7 +407,7 @@
   }
 
   .lux-nav-link-active {
-    @apply text-lux-gold;
+    @apply relative text-lux-gold;
   }
 
   .lux-nav-link-active::after {
@@ -429,7 +416,7 @@
   }
 
   .lux-divider {
-    @apply border-t border-white/[0.08];
+    border-top: 1px solid #e4b652;
   }
 
   .lux-accordion {
@@ -448,19 +435,19 @@
    * when a focused input is smaller, leaving the visitor zoomed and scrolled
    * sideways. Drops to 15px from md upward where no zoom behaviour applies.
    */
-  /*
-   * Bordered, not underlined. An underline-only field on a #0F0A12 ground is
-   * nearly invisible: the tap target was a 1px hairline and nothing else, which
-   * is a poor ask on a phone where almost every enquiry comes from. The box is
-   * a flat fill plus a 1px hairline — no gradient, no shadow, 4px radius.
-   */
+  /* Flat white input with >= 3:1 WCAG 1.4.11 non-text border contrast. */
   .lux-input {
-    @apply w-full rounded-[4px] border border-white/[0.14] py-[0.6875rem] px-[0.8125rem] text-base md:text-[0.9375rem] text-lux-ivory placeholder:text-lux-text-muted font-light transition-colors duration-300;
-    background: theme('colors.lux.input-bg');
+    @apply w-full rounded-[4px] border py-[0.6875rem] px-[0.8125rem] text-base md:text-[0.9375rem] text-lux-ivory placeholder:text-lux-text-muted font-light transition-colors duration-300;
+    background: #ffffff;
+    border-color: rgba(35, 38, 43, 0.48);
+  }
+
+  .lux-input[aria-invalid='true'] {
+    border-color: var(--lux-error);
   }
 
   .lux-input:focus {
-    border-color: rgba(200, 169, 107, 0.55);
+    border-color: #81632c;
     outline: none;
   }
 
@@ -471,15 +458,15 @@
    * form on the site. Same two-ring treatment the buttons already use.
    */
   .lux-input:focus-visible {
-    border-color: rgba(200, 169, 107, 0.75);
+    border-color: #81632c;
     outline: none;
     box-shadow:
-      0 0 0 2px var(--lux-bg),
-      0 0 0 4px #e8d9b8;
+      0 0 0 2px #fbf7ef,
+      0 0 0 4px #81632c;
   }
 
   .lux-label {
-    @apply block text-[11px] tracking-[0.1em] uppercase text-lux-ivory/[0.72] mb-1.5 font-medium;
+    @apply font-sans not-italic block text-[11px] tracking-[0.1em] uppercase text-lux-ivory mb-1.5 font-medium;
   }
 
   .lux-monogram {
@@ -491,7 +478,7 @@
     top: 50%;
     left: 50%;
     transform: translate(-42%, -58%);
-    font-family: var(--font-cormorant), Georgia, serif;
+    font-family: var(--font-marcellus), Georgia, serif;
     font-size: clamp(11rem, 26vw, 20rem);
     font-weight: 300;
     letter-spacing: 0.08em;
@@ -503,27 +490,24 @@
   }
 
   .lux-nav-shell {
-    background: rgba(15, 10, 18, 0.88);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    background: rgba(251, 247, 239, 0.98);
+    border-bottom: 1px solid rgba(228, 182, 82, 0.45);
+  }
+
+  @media (min-width: 768px) {
+    .lux-nav-shell {
+      background: rgba(251, 247, 239, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
   }
 
   /* Dropped a gold radial glow that sat over the top edge. The hairline rule
      already marks where the footer begins. */
   .lux-footer {
-    background: var(--lux-surface);
-    border-top: 1px solid rgba(200, 169, 107, 0.14);
+    background: var(--lux-bg);
+    border-top: 1px solid #e4b652;
     position: relative;
-  }
-
-  .lux-footer::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    opacity: 0.025;
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   }
 
   /*
@@ -534,7 +518,7 @@
    * hit area grows around them.
    */
   .lux-footer-link {
-    @apply inline-flex min-h-[44px] items-center text-lux-secondary hover:text-lux-gold-soft transition-colors duration-500;
+    @apply inline-flex min-h-[44px] min-w-[44px] items-center text-lux-secondary hover:text-lux-gold-soft transition-colors duration-500;
   }
 
   .lux-reveal {
@@ -590,4 +574,80 @@
   .lux-reveal {
     animation: none;
   }
+}
+
+/*
+ * Copy that sits on a photograph. text-lux-ivory is charcoal on the ivory
+ * page, so these wrappers pin warm white (and bright gold for eyebrows,
+ * which only clears contrast on the charcoal scrim).
+ */
+.lux-hero-content,
+.lux-on-photo {
+  color: #fbf7ef;
+}
+
+.lux-hero-content :where(:not(.lux-btn-primary):not(.lux-btn-secondary):not(.lux-btn-whatsapp)),
+.lux-on-photo :where(:not(.lux-btn-primary):not(.lux-btn-secondary):not(.lux-btn-whatsapp)) {
+  color: #fbf7ef;
+}
+
+.lux-hero-content .lux-eyebrow,
+.lux-on-photo .lux-eyebrow,
+.lux-on-photo .tracking-lux {
+  color: #e4b652;
+}
+
+.lux-hero-content a:not(.lux-btn-primary):not(.lux-btn-secondary):not(.lux-btn-whatsapp):hover,
+.lux-on-photo a:not(.lux-btn-primary):not(.lux-btn-secondary):not(.lux-btn-whatsapp):hover {
+  color: #e4b652;
+}
+
+.lux-hero-content .lux-btn-primary,
+.lux-on-photo .lux-btn-primary {
+  background: #fbf7ef;
+  color: #23262b;
+  border-color: #fbf7ef;
+}
+
+.lux-hero-content .lux-btn-primary:hover,
+.lux-on-photo .lux-btn-primary:hover {
+  background: #e4b652;
+  border-color: #e4b652;
+  color: #23262b;
+}
+
+.lux-hero-content .lux-btn-primary:focus-visible,
+.lux-on-photo .lux-btn-primary:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 2px #23262b,
+    0 0 0 4px #e4b652;
+}
+
+.lux-hero-content .lux-btn-secondary,
+.lux-on-photo .lux-btn-secondary {
+  background: rgba(35, 38, 43, 0.55);
+  color: #fbf7ef;
+  border: 1px solid rgba(228, 182, 82, 0.9);
+}
+
+.lux-hero-content .lux-btn-secondary:hover,
+.lux-on-photo .lux-btn-secondary:hover {
+  background: rgba(35, 38, 43, 0.78);
+  color: #fbf7ef;
+  border-color: #e4b652;
+}
+
+.lux-hero-content .lux-btn-whatsapp,
+.lux-on-photo .lux-btn-whatsapp {
+  background: #1a5c38;
+  color: #fbf7ef;
+  border: 1px solid #e4b652;
+}
+
+.lux-hero-content .lux-btn-whatsapp:hover,
+.lux-on-photo .lux-btn-whatsapp:hover {
+  background: #14482b;
+  border-color: #e4b652;
+  color: #fbf7ef;
 }

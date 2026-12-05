@@ -114,7 +114,7 @@ export default async function BlogPostPage({ params }: PageProps) {
       </div>
 
       <article>
-        <header className="lux-section-tight pt-0 pb-10 md:pb-14 border-b border-white/[0.08]">
+        <header className="lux-section-tight pt-0 pb-10 md:pb-14 border-b border-lux-line">
           <div className="lux-container lux-measure lux-measure-4xl">
             <p className="lux-eyebrow mb-5">Planning guide</p>
             <h1 className="lux-heading">{post.title}</h1>
@@ -146,7 +146,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         </header>
 
         <section
-          className="lux-section-tight pt-12 md:pt-16 pb-12 md:pb-16 lux-section-alt border-b border-white/[0.08]"
+          className="lux-section-tight pt-12 md:pt-16 pb-12 md:pb-16 lux-section-alt border-b border-lux-line"
           aria-label="Article body"
         >
           <div className="lux-container lux-measure lux-measure-4xl">
@@ -168,7 +168,7 @@ export default async function BlogPostPage({ params }: PageProps) {
             </div>
 
             {blogGalleryItems.length > 0 ? (
-              <div className="mt-14 pt-10 border-t border-white/[0.08]">
+              <div className="mt-14 pt-10 border-t border-lux-line">
                 <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-6">
                   <div>
                     <p className="lux-eyebrow mb-2">Real event setups</p>
@@ -222,7 +222,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                 {post.tags.map((tag) => (
                   <li
                     key={tag}
-                    className="text-xs uppercase tracking-wide text-lux-muted border border-white/[0.12] px-3 py-1.5 rounded-sm"
+                    className="text-xs uppercase tracking-wide text-lux-muted border border-lux-line px-3 py-1.5 rounded-sm"
                   >
                     {tag}
                   </li>
@@ -233,7 +233,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         </section>
       </article>
 
-      <section className="lux-section bg-lux-bg border-b border-white/[0.06]">
+      <section className="lux-section bg-lux-bg border-b border-lux-line">
         <div className="lux-container max-w-3xl text-center">
           <p className="lux-eyebrow mb-3">Plan your event</p>
           <h2 className="lux-heading-sm mb-4">Ready to bring these ideas to life?</h2>
@@ -262,7 +262,7 @@ export default async function BlogPostPage({ params }: PageProps) {
 
       {relatedPosts.length > 0 ? (
         <section
-          className="lux-section-tight pt-12 md:pt-16 pb-12 md:pb-16 border-b border-white/[0.06]"
+          className="lux-section-tight pt-12 md:pt-16 pb-12 md:pb-16 border-b border-lux-line"
           aria-labelledby="related-posts-heading"
         >
           <div className="lux-container">
@@ -303,7 +303,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         heading="Explore more"
       />
 
-      <div className="fixed bottom-0 inset-x-0 z-40 md:hidden border-t border-white/[0.08] bg-lux-bg/95 backdrop-blur-md px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
+      <div className="fixed bottom-0 inset-x-0 z-40 md:hidden border-t border-[#E4B652] bg-lux-bg px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
         <div className="grid grid-cols-2 gap-3">
           <TrackedPhoneLink
             href={`tel:${CONTACT.primary.phone}`}
@@ -333,7 +333,7 @@ export default async function BlogPostPage({ params }: PageProps) {
             source={`blog_sticky:${slug}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="lux-btn-primary flex w-full items-center justify-center px-3 py-3 text-center text-sm"
+            className="lux-btn-whatsapp flex w-full items-center justify-center px-3 py-3 text-center text-sm"
           >
             WhatsApp quote
           </TrackedWhatsAppLink>

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { pageMetadata } from '@/lib/metadata';
 import { CONTACT } from '@/lib/contact';
+import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT, REPLY_PROMISE } from '@/lib/local-seo/constants';
 import PageHero from '@/components/lux/PageHero';
 import TrackedWhatsAppLink from '@/components/analytics/TrackedWhatsAppLink';
 import TrackedPhoneLink from '@/components/analytics/TrackedPhoneLink';
@@ -52,8 +53,10 @@ export default function PricingPage() {
         description="Transparent starting prices. Free site visit. Serving all of Bangalore."
       >
         <p className="mt-4 text-xs md:text-sm text-lux-muted">
-          <span className="text-lux-gold font-medium">4.9★ (83 Google reviews)</span> · Open 24
-          hours · Free site visit across all 50+ Bengaluru neighbourhoods
+          <span className="text-lux-gold font-medium">
+            {GOOGLE_RATING.toFixed(1)}★ ({GOOGLE_REVIEW_COUNT} Google reviews)
+          </span>{' '}
+          · Free site visit across Bengaluru · {REPLY_PROMISE}
         </p>
         <div className="mt-8 flex flex-col sm:flex-row gap-4">
           <TrackedWhatsAppLink
@@ -63,15 +66,29 @@ export default function PricingPage() {
             source="pricing_hero"
             target="_blank"
             rel="noopener noreferrer"
-            className="lux-btn-primary text-center"
+            className="lux-btn-whatsapp text-center"
             aria-label="Get a decoration quote on WhatsApp"
           >
-            Get a quote
+            WhatsApp for quote
           </TrackedWhatsAppLink>
           <Link href="/services" className="lux-btn-secondary text-center">
             Explore all services
           </Link>
         </div>
+        <nav aria-label="Pricing categories" className="mt-8 flex flex-wrap gap-2.5">
+          {PRICING_CATEGORIES.map((category) => {
+            const headingId = `pricing-${category.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
+            return (
+              <a
+                key={category}
+                href={`#${headingId}`}
+                className="inline-flex min-h-[44px] items-center rounded-[4px] border border-[rgba(35,38,43,0.28)] bg-lux-elevated px-4 py-2 text-xs font-medium tracking-wide text-lux-ivory transition-colors hover:border-lux-gold"
+              >
+                {category}
+              </a>
+            );
+          })}
+        </nav>
       </PageHero>
 
       <section className="lux-section pt-0 pb-16 md:pb-20 lux-section-alt" aria-label="Packages">
@@ -107,10 +124,10 @@ export default function PricingPage() {
                           </p>
                         </div>
 
-                        <div className="pt-4 border-t border-white/[0.06] flex flex-col gap-3">
+                        <div className="pt-4 border-t border-lux-line flex flex-col gap-2">
                           <Link
                             href={pkg.servicePageHref}
-                            className="text-sm text-lux-ivory hover:text-lux-gold transition-colors"
+                            className="inline-flex min-h-[44px] items-center text-sm text-lux-ivory hover:text-lux-gold transition-colors"
                             aria-label={`View designs for ${pkg.name}`}
                           >
                             View designs →
@@ -120,7 +137,7 @@ export default function PricingPage() {
                             source={`pricing_card:${pkg.slug}`}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="lux-btn-secondary text-center text-xs py-2.5 px-4"
+                            className="lux-btn-secondary min-h-[44px] text-center text-xs py-2.5 px-4"
                             aria-label={`Get a WhatsApp quote for ${pkg.name}`}
                           >
                             WhatsApp for quote
@@ -137,7 +154,7 @@ export default function PricingPage() {
       </section>
 
       <section
-        className="lux-section bg-lux-bg border-t border-white/[0.06]"
+        className="lux-section bg-lux-bg border-t border-lux-line"
         aria-labelledby="pricing-factors"
       >
         <div className="lux-container lux-measure">
@@ -148,7 +165,7 @@ export default function PricingPage() {
           <ul className="space-y-4 text-sm md:text-base text-lux-secondary leading-relaxed">
             {PRICING_FACTORS.map((factor) => (
               <li key={factor.slice(0, 32)} className="flex gap-3">
-                <span className="text-lux-gold/70 shrink-0" aria-hidden>
+                <span className="text-lux-gold shrink-0" aria-hidden>
                   —
                 </span>
                 <span>{factor}</span>
@@ -159,7 +176,7 @@ export default function PricingPage() {
       </section>
 
       <section
-        className="lux-section lux-section-alt border-t border-white/[0.06]"
+        className="lux-section lux-section-alt border-t border-lux-line"
         aria-labelledby="pricing-faq"
       >
         <div className="lux-container lux-measure">
@@ -167,18 +184,23 @@ export default function PricingPage() {
           <h2 id="pricing-faq" className="lux-heading-sm mb-10">
             Common pricing questions
           </h2>
-          <dl className="space-y-8">
+          <div className="space-y-3">
             {PRICING_FAQS.map((faq) => (
-              <div key={faq.question} className="border-b border-white/[0.06] pb-6">
-                <dt className="font-display text-lg md:text-xl text-lux-ivory">{faq.question}</dt>
-                <dd className="mt-3 text-sm md:text-base text-lux-muted leading-relaxed">
+              <details key={faq.question} className="lux-surface group">
+                <summary className="cursor-pointer list-none px-6 py-5 font-display text-lg md:text-xl text-lux-ivory flex justify-between items-center gap-4">
+                  {faq.question}
+                  <span className="text-lux-gold text-lg shrink-0 group-open:rotate-45 transition-transform duration-200">
+                    +
+                  </span>
+                </summary>
+                <p className="px-6 pb-5 text-sm md:text-base text-lux-muted leading-relaxed -mt-1">
                   {faq.answer}
-                </dd>
-              </div>
+                </p>
+              </details>
             ))}
-          </dl>
+          </div>
 
-          <div className="mt-12 pt-8 border-t border-white/[0.06]">
+          <div className="mt-12 pt-8 border-t border-lux-line">
             <p className="lux-body max-w-lg">
               Share your event date, Bengaluru locality, and space photos for a custom quote with no
               hidden charges.
@@ -191,7 +213,7 @@ export default function PricingPage() {
                 source="pricing_page_bottom"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="lux-btn-primary text-center"
+                className="lux-btn-whatsapp text-center"
                 aria-label="Request a quote on WhatsApp"
               >
                 WhatsApp for quote

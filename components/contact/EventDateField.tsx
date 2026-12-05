@@ -164,7 +164,7 @@ export default function EventDateField({ error }: EventDateFieldProps) {
   return (
     <div ref={wrapRef} className="relative">
       <label htmlFor={triggerId} className="lux-label">
-        Event date <span className="text-lux-gold/70">*</span>
+        Event date <span className="text-lux-gold">*</span>
       </label>
       <input type="hidden" name="eventDate" value={value} />
       <div className="relative">
@@ -198,7 +198,7 @@ export default function EventDateField({ error }: EventDateFieldProps) {
           className="absolute z-20 mt-1 w-full border border-lux-gold/20 bg-lux-surface rounded-[4px] p-3"
           onKeyDown={onGridKey}
         >
-          <div className="flex items-center justify-between gap-2 pb-3 mb-3 border-b border-white/[0.08]">
+          <div className="flex items-center justify-between gap-2 pb-3 mb-3 border-b border-lux-line">
             <button
               type="button"
               className="lux-icon-btn flex h-11 w-11 items-center justify-center text-lux-gold disabled:text-lux-text-muted/40"
@@ -256,7 +256,7 @@ export default function EventDateField({ error }: EventDateFieldProps) {
                         : today
                           ? 'text-lux-ivory border border-lux-gold/55'
                           : 'text-lux-secondary'
-                  } ${!cell.disabled && !selected ? 'hover:bg-white/[0.06] hover:text-lux-ivory' : ''}`}
+                  } ${!cell.disabled && !selected ? 'hover:bg-lux-elevated hover:text-lux-ivory' : ''}`}
                   onClick={() => pick(iso)}
                 >
                   {cell.day}
@@ -267,7 +267,7 @@ export default function EventDateField({ error }: EventDateFieldProps) {
         </div>
       ) : null}
       {error ? (
-        <p id="eventDate-error" className="text-lux-gold-deep text-xs mt-1" role="alert">
+        <p id="eventDate-error" className="text-lux-error text-xs mt-1 font-medium" role="alert">
           {error}
         </p>
       ) : (

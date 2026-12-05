@@ -259,7 +259,7 @@ export default async function LocationPage({ params }: LocationPageProps) {
         }))}
       />
       <div className="lux-page">
-        <div className="relative bg-lux-elevated border-b border-white/[0.06] text-lux-ivory py-12 md:py-28">
+        <div className="relative bg-lux-elevated border-b border-lux-line text-lux-ivory py-12 md:py-28">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <SiteBreadcrumbs
               className="mb-6 justify-center"
@@ -347,19 +347,19 @@ export default async function LocationPage({ params }: LocationPageProps) {
             The boxes went at the same time: hairline rules separate these as
             well as panels did, without a grid of floating cards.
           */}
-          <div className="grid grid-cols-1 border-t border-white/[0.08] md:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 border-t border-lux-line md:grid-cols-2 lg:grid-cols-3">
             {SERVICES.map((service) => {
               const servicePage = SERVICE_LINKS[service];
               const displayLabel = servicePage?.label ?? service;
               return (
                 <div
                   key={service}
-                  className="flex h-full flex-col border-b border-white/[0.08] py-7 md:border-r md:px-7 md:[&:nth-child(2n)]:border-r-0 lg:[&:nth-child(2n)]:border-r lg:[&:nth-child(3n)]:border-r-0"
+                  className="flex h-full flex-col border-b border-lux-line py-7 md:border-r md:px-7 md:[&:nth-child(2n)]:border-r-0 lg:[&:nth-child(2n)]:border-r lg:[&:nth-child(3n)]:border-r-0"
                 >
                   <div className="flex items-center justify-between gap-2 mb-3">
                     <h3 className="font-display text-xl text-lux-ivory">{displayLabel}</h3>
                     {servicePage?.price ? (
-                      <span className="text-xs font-semibold px-2.5 py-1 rounded bg-white/[0.06] text-lux-gold border border-lux-gold/20 shrink-0">
+                      <span className="text-xs font-semibold px-2.5 py-1 rounded bg-lux-elevated text-lux-gold border border-lux-gold/20 shrink-0">
                         {servicePage.price}
                       </span>
                     ) : null}
@@ -408,7 +408,7 @@ export default async function LocationPage({ params }: LocationPageProps) {
             <div className="max-w-4xl mx-auto">
               <dl className="space-y-6">
                 {combinedFaqs.map((faq, index) => (
-                  <div key={index} className="border-b border-white/10 pb-6 last:border-b-0">
+                  <div key={index} className="border-b border-lux-line pb-6 last:border-b-0">
                     <dt className="text-lg font-medium text-lux-ivory mb-3">{faq.q}</dt>
                     <dd className="text-lux-muted leading-relaxed">{faq.a}</dd>
                   </div>
@@ -425,11 +425,11 @@ export default async function LocationPage({ params }: LocationPageProps) {
                 between them does the separating. */}
             <div>
               <h2 className="lux-heading-sm mb-8">Landmarks near {area.name}</h2>
-              <div className="grid grid-cols-1 border-t border-white/[0.08] md:grid-cols-3">
+              <div className="grid grid-cols-1 border-t border-lux-line md:grid-cols-3">
                 {area.landmarks.map((landmark, index) => (
                   <div
                     key={index}
-                    className="border-b border-white/[0.08] py-7 md:border-b-0 md:border-r md:px-7 md:last:border-r-0"
+                    className="border-b border-lux-line py-7 md:border-b-0 md:border-r md:px-7 md:last:border-r-0"
                   >
                     <h3 className="text-lg font-medium text-lux-ivory mb-2">{landmark}</h3>
                     {/*
@@ -464,7 +464,7 @@ export default async function LocationPage({ params }: LocationPageProps) {
 
         {/* Explore more — consolidated internal linking */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
-          <div className="border-t border-white/[0.08] pt-12">
+          <div className="border-t border-lux-line pt-12">
             <h2 className="lux-heading-sm mb-8">Explore more</h2>
             <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
               <div>

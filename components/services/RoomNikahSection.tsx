@@ -6,7 +6,7 @@ export default function RoomNikahSection({ slug }: { slug: string }) {
   }
 
   return (
-    <section className="lux-section bg-lux-bg border-t border-white/[0.06]">
+    <section className="lux-section bg-lux-bg border-t border-lux-line">
       <div className="lux-container max-w-4xl">
         <h2 className="lux-heading-sm mb-5">Nikah room styling</h2>
         <p className="text-base md:text-lg text-lux-muted leading-relaxed">

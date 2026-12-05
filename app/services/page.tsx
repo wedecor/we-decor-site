@@ -253,11 +253,11 @@ export default function ServicesPage() {
             {/* The emoji that sat beside each of these (📷 🎥 🍽 💄 ✂️ 🌿) are
                 gone. Picture-font icons read as filler on a premium page, and
                 they carried nothing the label did not already say. */}
-            <ul className="grid list-none grid-cols-1 border-t border-white/[0.08] p-0 m-0 sm:grid-cols-2 lg:grid-cols-3">
+            <ul className="grid list-none grid-cols-1 border-t border-lux-line p-0 m-0 sm:grid-cols-2 lg:grid-cols-3">
               {partnerServices.map((s) => (
                 <li
                   key={s.name}
-                  className="border-b border-white/[0.08] py-6 sm:border-r sm:px-6 sm:[&:nth-child(2n)]:border-r-0 lg:[&:nth-child(2n)]:border-r lg:[&:nth-child(3n)]:border-r-0"
+                  className="border-b border-lux-line py-6 sm:border-r sm:px-6 sm:[&:nth-child(2n)]:border-r-0 lg:[&:nth-child(2n)]:border-r lg:[&:nth-child(3n)]:border-r-0"
                 >
                   <p className="font-medium text-lux-ivory">{s.name}</p>
                   <p className="text-lux-secondary text-sm mt-1.5 leading-relaxed">

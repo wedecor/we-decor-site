@@ -94,12 +94,4 @@ export interface CancellationPolicy {
   noticeDays?: number;
 }
 
-export const CANCELLATION_POLICY: CancellationPolicy | null = {
-  advancePercent: 10,
-  refundRules: [
-    '10% nominal advance to confirm your booking date (non-refundable).',
-    '40% payable one day before the event.',
-    'Remaining 50% balance payable after setup completion.',
-    'Rescheduling is available only for genuine reasons.',
-  ],
-};
+export const CANCELLATION_POLICY: CancellationPolicy | null = null;

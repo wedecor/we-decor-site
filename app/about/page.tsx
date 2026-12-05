@@ -71,7 +71,7 @@ export default function AboutPage() {
           aria-hidden
         />
 
-        <div className={`relative z-10 w-full ${GUTTER} pb-12 md:pb-14`}>
+        <div className={`lux-on-photo relative z-10 w-full ${GUTTER} pb-12 md:pb-14`}>
           <div className={COLUMN}>
             <p className="lux-eyebrow mb-5">Our story</p>
             <h1 className="font-display text-[2rem] md:text-[2.6rem] lg:text-[2.9rem] font-light text-lux-ivory leading-[1.18] tracking-tight">
@@ -163,7 +163,7 @@ export default function AboutPage() {
 
           {/* ── The three stories — each given its own room ── */}
           <h2 className="sr-only">Three celebrations we remember</h2>
-          <div className="mt-12 md:mt-14 divide-y divide-white/[0.08] border-y border-white/[0.08]">
+          <div className="mt-12 md:mt-14 divide-y divide-lux-line border-y border-lux-line">
             <p className={`py-12 md:py-14 ${BODY}`}>
               There was a{' '}
               <Link href="/services/proposal-decoration" className="text-lux-gold hover:underline">
@@ -234,7 +234,7 @@ export default function AboutPage() {
 
           {/* ── Stat break ── */}
           <h2 className="sr-only">We Decor in numbers</h2>
-          <div className="mt-14 md:mt-16 grid grid-cols-2 sm:grid-cols-4 gap-8 sm:gap-6 border-y border-white/[0.08] py-10">
+          <div className="mt-14 md:mt-16 grid grid-cols-2 sm:grid-cols-4 gap-8 sm:gap-6 border-y border-lux-line py-10">
             {[
               { value: '2022', label: 'Since' },
               { value: '500+', label: 'Celebrations' },
@@ -303,7 +303,7 @@ export default function AboutPage() {
 
       {/* ── CTA ── */}
       <section
-        className={`${GUTTER} py-16 md:py-20 border-y border-white/[0.08] lux-section-alt`}
+        className={`${GUTTER} py-16 md:py-20 border-y border-lux-line lux-section-alt`}
         aria-labelledby="about-cta"
       >
         <div className={COLUMN}>
