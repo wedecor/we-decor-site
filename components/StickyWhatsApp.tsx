@@ -1,33 +1,58 @@
 'use client';
 
 import { CONTACT } from '@/lib/contact';
+import TrackedPhoneLink from '@/components/analytics/TrackedPhoneLink';
 import TrackedWhatsAppLink from '@/components/analytics/TrackedWhatsAppLink';
 
 /**
- * Site-wide WhatsApp affordance.
+ * Site-wide quick-contact affordance.
  *
- * Phones get a full-width docked bar so the control cannot sit on
- * photographs and body copy. Desktop keeps a corner mark — 4px, flat,
- * no glow. Pages that render their own sticky bar (contact, decoration
- * service templates) set `data-has-sticky-wa` and hide this on mobile.
+ * Phones get a full-width docked bar with Call + WhatsApp so visitors can reach
+ * us in one tap without sitting on photographs and body copy. Desktop keeps a
+ * corner mark — 4px, flat, no glow. Pages that render their own sticky bar
+ * (contact, decoration service templates, blog guides) set `data-has-sticky-wa`
+ * and hide this on mobile.
  */
 export default function StickyWhatsApp() {
   const href = CONTACT.waUrlForHome();
 
   return (
     <aside
-      aria-label="WhatsApp contact"
-      className="sticky-wa-global fixed inset-x-0 bottom-0 z-50 border-t border-white/[0.06] bg-lux-bg px-6 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:inset-x-auto md:bottom-6 md:right-6 md:border-0 md:bg-transparent md:p-0"
+      aria-label="Quick contact"
+      className="sticky-wa-global fixed inset-x-0 bottom-0 z-50 border-t border-white/[0.06] bg-lux-bg px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:inset-x-auto md:bottom-6 md:right-6 md:border-0 md:bg-transparent md:p-0"
     >
-      <TrackedWhatsAppLink
-        href={href}
-        source="sticky_global"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="lux-btn-primary flex w-full md:hidden"
-      >
-        WhatsApp us
-      </TrackedWhatsAppLink>
+      <div className="grid grid-cols-2 gap-3 md:hidden">
+        <TrackedPhoneLink
+          href={`tel:${CONTACT.primary.phone}`}
+          source="sticky_global_call"
+          aria-label={`Call ${CONTACT.primary.display}`}
+          className="lux-btn-secondary flex w-full items-center justify-center gap-2 px-4 py-3 text-center text-sm"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.8"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            className="h-4 w-4 shrink-0"
+            aria-hidden="true"
+          >
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          Call now
+        </TrackedPhoneLink>
+        <TrackedWhatsAppLink
+          href={href}
+          source="sticky_global"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="lux-btn-primary flex w-full items-center justify-center px-4 py-3 text-center text-sm"
+        >
+          WhatsApp
+        </TrackedWhatsAppLink>
+      </div>
       <TrackedWhatsAppLink
         href={href}
         source="sticky_global"

@@ -301,6 +301,29 @@
       0 0 0 4px #e8d9b8;
   }
 
+  .lux-btn-whatsapp {
+    @apply inline-flex items-center justify-center rounded-[4px] px-8 py-3.5 text-sm font-medium tracking-wide transition-all duration-300 ease-out;
+    color: #071a0e;
+    background: #25d366;
+    border: 1px solid #25d366;
+  }
+
+  .lux-btn-whatsapp:hover {
+    background: #2ee070;
+    border-color: #2ee070;
+  }
+
+  .lux-btn-whatsapp:active {
+    transform: scale(0.98);
+  }
+
+  .lux-btn-whatsapp:focus-visible {
+    outline: none;
+    box-shadow:
+      0 0 0 2px var(--lux-bg),
+      0 0 0 4px #e8d9b8;
+  }
+
   /* 24px radius on a soft drop shadow was the floating-card look. Hairline
      rule, near-square corners: the photograph is the subject, not its frame. */
   .lux-card-image {
@@ -559,7 +582,8 @@
   }
 
   .lux-btn-primary:active,
-  .lux-btn-secondary:active {
+  .lux-btn-secondary:active,
+  .lux-btn-whatsapp:active {
     transform: none;
   }
 
